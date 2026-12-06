@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-05T15:49:18.742Z",
+  "lastUpdated": "2026-12-06T15:51:12.279Z",
   "applications": {
     "audacious": {
       "name": "Audacious",
-      "lastFetch": "2026-12-05T15:49:19.101Z",
+      "lastFetch": "2026-12-06T15:51:12.881Z",
       "sourceUrl": "https://api.github.com/repos/audacious-media-player/audacious/releases",
       "releases": [
         {
@@ -67,7 +67,7 @@
     },
     "audacity": {
       "name": "Audacity",
-      "lastFetch": "2026-12-05T15:49:19.706Z",
+      "lastFetch": "2026-12-06T15:51:13.593Z",
       "sourceUrl": "https://api.github.com/repos/audacity/audacity/releases",
       "releases": [
         {
@@ -214,7 +214,7 @@
     },
     "bespokesynth": {
       "name": "BespokeSynth",
-      "lastFetch": "2026-12-05T15:49:20.027Z",
+      "lastFetch": "2026-12-06T15:51:13.925Z",
       "sourceUrl": "https://api.github.com/repos/BespokeSynth/BespokeSynth/releases",
       "releases": [
         {
@@ -256,7 +256,7 @@
     },
     "cardinal": {
       "name": "Cardinal",
-      "lastFetch": "2026-12-05T15:49:20.466Z",
+      "lastFetch": "2026-12-06T15:51:14.460Z",
       "sourceUrl": "https://api.github.com/repos/DISTRHO/Cardinal/releases",
       "releases": [
         {
@@ -403,7 +403,7 @@
     },
     "carla": {
       "name": "Carla",
-      "lastFetch": "2026-12-05T15:49:20.940Z",
+      "lastFetch": "2026-12-06T15:51:14.816Z",
       "sourceUrl": "https://api.github.com/repos/falkTX/Carla/releases",
       "releases": [
         {
@@ -550,7 +550,7 @@
     },
     "clementine": {
       "name": "Clementine",
-      "lastFetch": "2026-12-05T15:49:23.804Z",
+      "lastFetch": "2026-12-06T15:51:20.515Z",
       "sourceUrl": "https://api.github.com/repos/clementine-player/Clementine/releases",
       "releases": [
         {
@@ -592,7 +592,7 @@
     },
     "cmus": {
       "name": "cmus",
-      "lastFetch": "2026-12-05T15:49:24.026Z",
+      "lastFetch": "2026-12-06T15:51:20.847Z",
       "sourceUrl": "https://api.github.com/repos/cmus/cmus/releases",
       "releases": [
         {
@@ -662,7 +662,7 @@
     },
     "giada": {
       "name": "Giada",
-      "lastFetch": "2026-12-05T15:49:24.435Z",
+      "lastFetch": "2026-12-06T15:51:21.519Z",
       "sourceUrl": "https://api.github.com/repos/monocasual/giada/releases",
       "releases": [
         {
@@ -809,7 +809,7 @@
     },
     "guitarix": {
       "name": "Guitarix",
-      "lastFetch": "2026-12-05T15:49:24.781Z",
+      "lastFetch": "2026-12-06T15:51:21.793Z",
       "sourceUrl": "https://api.github.com/repos/brummer10/guitarix/releases",
       "releases": [
         {
@@ -899,7 +899,7 @@
     },
     "hydrogen": {
       "name": "Hydrogen",
-      "lastFetch": "2026-12-05T15:49:25.472Z",
+      "lastFetch": "2026-12-06T15:51:22.455Z",
       "sourceUrl": "https://api.github.com/repos/hydrogen-music/hydrogen/releases",
       "releases": [
         {
@@ -1018,7 +1018,7 @@
     },
     "lmms": {
       "name": "LMMS",
-      "lastFetch": "2026-12-05T15:49:25.966Z",
+      "lastFetch": "2026-12-06T15:51:22.898Z",
       "sourceUrl": "https://api.github.com/repos/LMMS/lmms/releases",
       "releases": [
         {
@@ -1165,7 +1165,7 @@
     },
     "mixxx": {
       "name": "Mixxx",
-      "lastFetch": "2026-12-05T15:49:26.326Z",
+      "lastFetch": "2026-12-06T15:51:23.179Z",
       "sourceUrl": "https://api.github.com/repos/mixxxdj/mixxx/releases",
       "releases": [
         {
@@ -1312,7 +1312,7 @@
     },
     "muse": {
       "name": "MusE",
-      "lastFetch": "2026-12-05T15:49:26.627Z",
+      "lastFetch": "2026-12-06T15:51:23.579Z",
       "sourceUrl": "https://api.github.com/repos/muse-sequencer/muse/releases",
       "releases": [
         {
@@ -1375,7 +1375,7 @@
     },
     "musescore": {
       "name": "MuseScore",
-      "lastFetch": "2026-12-05T15:49:27.208Z",
+      "lastFetch": "2026-12-06T15:51:24.260Z",
       "sourceUrl": "https://api.github.com/repos/musescore/MuseScore/releases",
       "releases": [
         {
@@ -1522,7 +1522,7 @@
     },
     "picard": {
       "name": "MusicBrainz Picard",
-      "lastFetch": "2026-12-05T15:49:28.111Z",
+      "lastFetch": "2026-12-06T15:51:25.103Z",
       "sourceUrl": "https://api.github.com/repos/metabrainz/picard/releases",
       "releases": [
         {
@@ -1669,7 +1669,7 @@
     },
     "qmplay2": {
       "name": "QMPlay2",
-      "lastFetch": "2026-12-05T15:49:28.738Z",
+      "lastFetch": "2026-12-06T15:51:25.823Z",
       "sourceUrl": "https://api.github.com/repos/zaps166/QMPlay2/releases",
       "releases": [
         {
@@ -1816,7 +1816,7 @@
     },
     "strawberry": {
       "name": "Strawberry",
-      "lastFetch": "2026-12-05T15:49:30.428Z",
+      "lastFetch": "2026-12-06T15:51:27.670Z",
       "sourceUrl": "https://api.github.com/repos/strawberrymusicplayer/strawberry/releases",
       "releases": [
         {
@@ -1963,7 +1963,7 @@
     },
     "surge": {
       "name": "Surge",
-      "lastFetch": "2026-12-05T15:49:30.656Z",
+      "lastFetch": "2026-12-06T15:51:27.992Z",
       "sourceUrl": "https://api.github.com/repos/surge-synthesizer/surge/releases",
       "releases": [
         {
@@ -1977,7 +1977,7 @@
     },
     "zynaddsubfx": {
       "name": "ZynAddSubFX",
-      "lastFetch": "2026-12-05T15:49:30.910Z",
+      "lastFetch": "2026-12-06T15:51:28.260Z",
       "sourceUrl": "https://api.github.com/repos/zynaddsubfx/zynaddsubfx/releases",
       "releases": [
         {
@@ -1991,7 +1991,7 @@
     },
     "caddy": {
       "name": "Caddy",
-      "lastFetch": "2026-12-05T15:49:34.284Z",
+      "lastFetch": "2026-12-06T15:51:31.885Z",
       "sourceUrl": "https://api.github.com/repos/caddyserver/caddy/releases",
       "releases": [
         {
@@ -2138,7 +2138,7 @@
     },
     "casaos": {
       "name": "CasaOS",
-      "lastFetch": "2026-12-05T15:49:35.048Z",
+      "lastFetch": "2026-12-06T15:51:32.762Z",
       "sourceUrl": "https://api.github.com/repos/IceWhaleTech/CasaOS/releases",
       "releases": [
         {
@@ -2285,7 +2285,7 @@
     },
     "dockge": {
       "name": "Dockge",
-      "lastFetch": "2026-12-05T15:49:35.282Z",
+      "lastFetch": "2026-12-06T15:51:33.047Z",
       "sourceUrl": "https://api.github.com/repos/louislam/dockge/releases",
       "releases": [
         {
@@ -2390,7 +2390,7 @@
     },
     "forgejo": {
       "name": "Forgejo",
-      "lastFetch": "2026-12-05T15:49:36.657Z",
+      "lastFetch": "2026-12-06T15:51:34.363Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/forgejo/forgejo/releases",
       "releases": [
         {
@@ -2537,7 +2537,7 @@
     },
     "gitea": {
       "name": "Gitea",
-      "lastFetch": "2026-12-05T15:49:40.096Z",
+      "lastFetch": "2026-12-06T15:51:38.787Z",
       "sourceUrl": "https://api.github.com/repos/go-gitea/gitea/releases",
       "releases": [
         {
@@ -2684,7 +2684,7 @@
     },
     "home-assistant": {
       "name": "Home Assistant",
-      "lastFetch": "2026-12-05T15:49:40.599Z",
+      "lastFetch": "2026-12-06T15:51:39.206Z",
       "sourceUrl": "https://api.github.com/repos/home-assistant/core/releases",
       "releases": [
         {
@@ -2831,7 +2831,7 @@
     },
     "jellyfin": {
       "name": "Jellyfin",
-      "lastFetch": "2026-12-05T15:49:41.272Z",
+      "lastFetch": "2026-12-06T15:51:39.988Z",
       "sourceUrl": "https://api.github.com/repos/jellyfin/jellyfin/releases",
       "releases": [
         {
@@ -2978,7 +2978,7 @@
     },
     "memos": {
       "name": "Memos",
-      "lastFetch": "2026-12-05T15:49:41.773Z",
+      "lastFetch": "2026-12-06T15:51:40.727Z",
       "sourceUrl": "https://api.github.com/repos/usememos/memos/releases",
       "releases": [
         {
@@ -3125,7 +3125,7 @@
     },
     "minio": {
       "name": "MinIO",
-      "lastFetch": "2026-12-05T15:49:44.756Z",
+      "lastFetch": "2026-12-06T15:51:43.068Z",
       "sourceUrl": "https://api.github.com/repos/minio/minio/releases",
       "releases": [
         {
@@ -3272,7 +3272,7 @@
     },
     "nextcloud-server": {
       "name": "Nextcloud Server",
-      "lastFetch": "2026-12-05T15:49:45.102Z",
+      "lastFetch": "2026-12-06T15:51:43.474Z",
       "sourceUrl": "https://api.github.com/repos/nextcloud/server/releases",
       "releases": [
         {
@@ -3419,7 +3419,7 @@
     },
     "openproject": {
       "name": "OpenProject",
-      "lastFetch": "2026-12-05T15:49:45.832Z",
+      "lastFetch": "2026-12-06T15:51:43.979Z",
       "sourceUrl": "https://api.github.com/repos/opf/openproject/releases",
       "releases": [
         {
@@ -3566,7 +3566,7 @@
     },
     "owncast": {
       "name": "Owncast",
-      "lastFetch": "2026-12-05T15:49:46.145Z",
+      "lastFetch": "2026-12-06T15:51:44.379Z",
       "sourceUrl": "https://api.github.com/repos/owncast/owncast/releases",
       "releases": [
         {
@@ -3713,7 +3713,7 @@
     },
     "owncloud-ocis": {
       "name": "ownCloud oCIS",
-      "lastFetch": "2026-12-05T15:49:47.473Z",
+      "lastFetch": "2026-12-06T15:51:45.702Z",
       "sourceUrl": "https://api.github.com/repos/owncloud/ocis/releases",
       "releases": [
         {
@@ -3860,7 +3860,7 @@
     },
     "peertube": {
       "name": "PeerTube",
-      "lastFetch": "2026-12-05T15:49:48.260Z",
+      "lastFetch": "2026-12-06T15:51:46.372Z",
       "sourceUrl": "https://api.github.com/repos/Chocobozzz/PeerTube/releases",
       "releases": [
         {
@@ -4007,7 +4007,7 @@
     },
     "pixelfed": {
       "name": "Pixelfed",
-      "lastFetch": "2026-12-05T15:49:48.658Z",
+      "lastFetch": "2026-12-06T15:51:46.735Z",
       "sourceUrl": "https://api.github.com/repos/pixelfed/pixelfed/releases",
       "releases": [
         {
@@ -4154,7 +4154,7 @@
     },
     "runtipi": {
       "name": "Runtipi",
-      "lastFetch": "2026-12-05T15:49:49.520Z",
+      "lastFetch": "2026-12-06T15:51:47.467Z",
       "sourceUrl": "https://api.github.com/repos/meienberger/runtipi/releases",
       "releases": [
         {
@@ -4301,7 +4301,7 @@
     },
     "seafile": {
       "name": "Seafile",
-      "lastFetch": "2026-12-05T15:49:49.783Z",
+      "lastFetch": "2026-12-06T15:51:47.765Z",
       "sourceUrl": "https://api.github.com/repos/haiwen/seafile/releases",
       "releases": [
         {
@@ -4448,7 +4448,7 @@
     },
     "traefik": {
       "name": "Traefik",
-      "lastFetch": "2026-12-05T15:49:51.327Z",
+      "lastFetch": "2026-12-06T15:51:49.052Z",
       "sourceUrl": "https://api.github.com/repos/traefik/traefik/releases",
       "releases": [
         {
@@ -4595,7 +4595,7 @@
     },
     "vikunja": {
       "name": "Vikunja",
-      "lastFetch": "2026-12-05T15:49:51.927Z",
+      "lastFetch": "2026-12-06T15:51:49.701Z",
       "sourceUrl": "https://api.github.com/repos/go-vikunja/vikunja/releases",
       "releases": [
         {
@@ -4693,7 +4693,7 @@
     },
     "wallabag": {
       "name": "Wallabag",
-      "lastFetch": "2026-12-05T15:49:52.327Z",
+      "lastFetch": "2026-12-06T15:51:50.357Z",
       "sourceUrl": "https://api.github.com/repos/wallabag/wallabag/releases",
       "releases": [
         {
@@ -4840,7 +4840,7 @@
     },
     "akkoma": {
       "name": "Akkoma",
-      "lastFetch": "2026-12-05T15:49:52.950Z",
+      "lastFetch": "2026-12-06T15:51:50.962Z",
       "sourceUrl": "https://akkoma.dev/api/v1/repos/AkkomaGang/akkoma/releases",
       "releases": [
         {
@@ -4987,7 +4987,7 @@
     },
     "bigbluebutton": {
       "name": "BigBlueButton",
-      "lastFetch": "2026-12-05T15:49:53.461Z",
+      "lastFetch": "2026-12-06T15:51:51.811Z",
       "sourceUrl": "https://api.github.com/repos/bigbluebutton/bigbluebutton/releases",
       "releases": [
         {
@@ -5134,7 +5134,7 @@
     },
     "chatwoot": {
       "name": "Chatwoot",
-      "lastFetch": "2026-12-05T15:49:53.960Z",
+      "lastFetch": "2026-12-06T15:51:52.223Z",
       "sourceUrl": "https://api.github.com/repos/chatwoot/chatwoot/releases",
       "releases": [
         {
@@ -5281,7 +5281,7 @@
     },
     "conversations": {
       "name": "Conversations",
-      "lastFetch": "2026-12-05T15:49:54.441Z",
+      "lastFetch": "2026-12-06T15:51:52.766Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/iNPUTmice/Conversations/releases",
       "releases": [
         {
@@ -5330,7 +5330,7 @@
     },
     "element": {
       "name": "Element",
-      "lastFetch": "2026-12-05T15:49:55.090Z",
+      "lastFetch": "2026-12-06T15:51:53.474Z",
       "sourceUrl": "https://api.github.com/repos/element-hq/element-desktop/releases",
       "releases": [
         {
@@ -5477,7 +5477,7 @@
     },
     "firefish": {
       "name": "Firefish",
-      "lastFetch": "2026-12-05T15:49:55.626Z",
+      "lastFetch": "2026-12-06T15:51:53.953Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/firefish/firefish/releases",
       "releases": [
         {
@@ -5624,7 +5624,7 @@
     },
     "gotify": {
       "name": "Gotify",
-      "lastFetch": "2026-12-05T15:49:56.149Z",
+      "lastFetch": "2026-12-06T15:51:54.577Z",
       "sourceUrl": "https://api.github.com/repos/gotify/server/releases",
       "releases": [
         {
@@ -5771,7 +5771,7 @@
     },
     "jitsi-meet": {
       "name": "Jitsi Meet",
-      "lastFetch": "2026-12-05T15:49:56.598Z",
+      "lastFetch": "2026-12-06T15:51:55.066Z",
       "sourceUrl": "https://api.github.com/repos/jitsi/jitsi-meet/releases",
       "releases": [
         {
@@ -5918,7 +5918,7 @@
     },
     "mastodon": {
       "name": "Mastodon",
-      "lastFetch": "2026-12-05T15:49:57.095Z",
+      "lastFetch": "2026-12-06T15:51:55.497Z",
       "sourceUrl": "https://api.github.com/repos/mastodon/mastodon/releases",
       "releases": [
         {
@@ -6065,7 +6065,7 @@
     },
     "mattermost": {
       "name": "Mattermost",
-      "lastFetch": "2026-12-05T15:49:57.518Z",
+      "lastFetch": "2026-12-06T15:51:55.957Z",
       "sourceUrl": "https://api.github.com/repos/mattermost/mattermost/releases",
       "releases": [
         {
@@ -6212,7 +6212,7 @@
     },
     "misskey": {
       "name": "Misskey",
-      "lastFetch": "2026-12-05T15:49:57.920Z",
+      "lastFetch": "2026-12-06T15:51:56.398Z",
       "sourceUrl": "https://api.github.com/repos/misskey-dev/misskey/releases",
       "releases": [
         {
@@ -6220,7 +6220,7 @@
           "name": "2026.11.1",
           "releaseDate": "2026-11-26T10:16:00Z",
           "releaseUrl": "https://github.com/misskey-dev/misskey/releases/tag/2026.11.1",
-          "releaseNotes": "> [!IMPORTANT]\r\n> 今回のアップデートでは重大な脆弱性を修正しています。可及的速やかにアップデートしてください。\r\n>\r\n> This update contains serious vulnerability fixes. Please update to this or the latest version of Misskey as soon as possible.\r\n\r\n### General\r\n- Enhance: 依存関係の更新\r\n- Enhance: 翻訳の更新\r\n- Fix: Windows で開発環境が起動できない問題を修正\r\n\r\n### Client\r\n- Enhance: アンテナのタイムラインページから他のアンテナに切り替えられるように\r\n- Enhance: 画像・動画ビューワーで画像や動画の範囲外をタップすると閉じるように（拡大中は元の大きさに戻ります）\r\n- Enhance: URLプレビューを自動展開できるオプションを追加\r\n- Fix: みつけるのリモートのユーザー一覧にローカルのユーザーが表示される問題を修正\r\n- Fix: ログイントークン再生成後のログアウトに失敗する問題を修正\r\n- Fix: AiScript の UI API でのメモリリークを修正\r\n\r\n### Server\r\n- Fix: チャット履歴の取得時に必要ない情報の取得が行われていた問題を修正\r\n- Fix: HTTP/HTTPSプロキシにIPv6アドレスを指定すると接続できない問題を修正\r\n- Fix: フォロー解除やフォローリクエストの取り消しを行った時に相手サーバー側に反映されないことがある問題を修正\r\n- Fix: リストのタイムラインのリアルタイム更新で、メンバーごとの「TLに他の人への返信を含める」設定が反映されない問題を修正\r\n- Fix: 通知の受信設定を「リスト」にしている場合に、リストのメンバーの変更がすぐに反映されないことがある問題を修正\r\n- Fix: サーバー管理コマンド（`pnpm cli`）が起動直後にエラーで終了する問題を修正\r\n- Fix: 管理者がユーザーのアイコン・バナーを強制リセットした際に、ユーザー情報の更新が反映・配信されない問題を修正\r\n- Fix: セキュリティに関する修正\r\n\r\n"
+          "releaseNotes": "> [!IMPORTANT]\r\n> 今回のアップデートでは重大な脆弱性を修正しています。可及的速やかにアップデートしてください。\r\n>\r\n> This update contains serious vulnerability fixes. Please update to this or the latest version of Misskey as soon as possible.\r\n\r\n### General\r\n- Enhance: 依存関係の更新\r\n- Enhance: 翻訳の更新\r\n- Fix: Windows で開発環境が起動できない問題を修正\r\n\r\n### Client\r\n- Enhance: アンテナのタイムラインページから他のアンテナに切り替えられるように\r\n- Enhance: 画像・動画ビューワーで画像や動画の範囲外をタップすると閉じるように（拡大中は元の大きさに戻ります）\r\n- Enhance: URLプレビューを自動展開できるオプションを追加\r\n- Fix: みつけるのリモートのユーザー一覧にローカルのユーザーが表示される問題を修正\r\n- Fix: ログイントークン再生成後のログアウトに失敗する問題を修正\r\n- Fix: AiScript の UI API でのメモリリークを修正\r\n\r\n### Server\r\n- Fix: チャット履歴の取得時に必要ない情報の取得が行われていた問題を修正\r\n- Fix: HTTP/HTTPSプロキシにIPv6アドレスを指定すると接続できない問題を修正\r\n- Fix: フォロー解除やフォローリクエストの取り消しを行った時に相手サーバー側に反映されないことがある問題を修正\r\n- Fix: リストのタイムラインのリアルタイム更新で、メンバーごとの「TLに他の人への返信を含める」設定が反映されない問題を修正\r\n- Fix: 通知の受信設定を「リスト」にしている場合に、リストのメンバーの変更がすぐに反映されないことがある問題を修正\r\n- Fix: サーバー管理コマンド（`pnpm cli`）が起動直後にエラーで終了する問題を修正\r\n- Fix: 管理者がユーザーのアイコン・バナーを強制リセットした際に、ユーザー情報の更新が反映・配信されない問題を修正\r\n- Fix: セキュリティに関する修正\r\n  - https://github.com/misskey-dev/misskey/security/advisories/GHSA-w5mg-rcr5-xgh5\r\n  - https://github.com/misskey-dev/misskey/security/advisories/GHSA-jhp7-h62x-pr6h\r\n  - https://github.com/misskey-dev/misskey/security/advisories/GHSA-2vrr-9j4g-mpg4\r\n  - https://github.com/misskey-dev/misskey/security/advisories/GHSA-934r-hg9g-w338\r\n  - https://github.com/misskey-dev/misskey/security/advisories/GHSA-98rq-9m9r-mx5c\r\n  - https://github.com/misskey-dev/misskey/security/advisories/GHSA-r677-q5cf-7m3f\r\n\r\n"
         },
         {
           "version": "2026.11.0",
@@ -6326,19 +6326,12 @@
           "releaseDate": "2026-03-05T10:56:48Z",
           "releaseUrl": "https://github.com/misskey-dev/misskey/releases/tag/2026.3.0",
           "releaseNotes": "\n### Note\n- `users/following` の `birthday` プロパティは非推奨になりました。代わりに `users/get-following-users-by-birthday` をご利用ください。\n\n### General\n- Enhance: 「もうすぐ誕生日のユーザー」ウィジェットで、誕生日が至近のユーザーも表示できるように  \n  (Cherry-picked from https://github.com/MisskeyIO/misskey)\n\t- 「今日誕生日のユーザー」は「もうすぐ誕生日のユーザー」に名称変更されました\n- Fix: ユーザーハッシュタグページでユーザーの読み込みが重複する問題を修正\n- 依存関係の更新\n\n### Client\n- Enhance: ドライブのファイル一覧で自動でもっと見るを利用可能に\n- Enhance: ウィジェットの表示設定をプレビューを見ながら行えるように\n- Enhance: ウィジェットの設定項目のラベルの多言語対応\n- Enhance: 画面幅が広いときにメディアを横並びで表示できるようにするオプションを追加\n- Enhance: パフォーマンスの向上\n- Fix: ドライブクリーナーでファイルを削除しても画面に反映されない問題を修正 #16061\n- Fix: 非ログイン時にログインを求めるダイアログが表示された後にダイアログのぼかしが解除されず操作不能になることがある問題を修正\n- Fix: ドライブのソートが「登録日（昇順）」の場合に正しく動作しない問題を修正\n- Fix: 高度なMFMのピッカーを使用する際の挙動を改善\n- Fix: 管理画面でアーカイブ済のお知らせを表示した際にアクティブなお知らせが多い旨の警告が出る問題を修正\n- Fix: ファイルタブのセンシティブメディアを開く際に確認ダイアログを出す設定が適用されない問題を修正\n- Fix: 2月29日を誕生日に設定している場合、閏年以外は3月1日を誕生日として扱うように修正\n- Fix: `Mk:C:container` の `borderWidth` が正しく反映されない問題を修正\n- Fix: mCaptchaが正しく動作しない問題を修正\n- Fix: 非ログイン時にリバーシの対局が表示されない問題を修正\n- Fix: ノートの詳細表示でリアクションが全件表示されない問題を修正\n- Fix: 動画埋め込みプレイヤーなどの一部ウィンドウで、ウィンドウのサイズ変更や移動が正常に行えない問題を修正\n- Fix: 画像エフェクトの修正\n  - 塗りつぶし・モザイク・ぼかしエフェクトを回転させると歪む問題を修正\n  - モザイクの格子のサイズが画像の縦横比によって長方形となる問題を修正\n  - モザイクの色味がより自然になるように修正\n  - ぼかしに不自然な縦線が入る問題を修正\n- Fix: フォロー承認通知でフォローされた際のメッセージの絵文字が表示されない問題を修正\n- Fix: HTTP環境など（Secure Contextのない環境）で、設定画面が閲覧できない問題を修正\n\n### Server\n- Enhance: OAuthのクライアント情報取得（Client Information Discovery）において、IndieWeb Living Standard 11 July 2024で定義されているJSONドキュメント形式に対応しました\n  - JSONによるClient Information Discoveryを行うには、レスポンスの`Content-Type`ヘッダーが`application/json`である必要があります\n  - 従来の実装（12 February 2022版・HTML Microformat形式）も引き続きサポートされます\n- Enhance: メモリ使用量を削減\n- Fix: `/admin/get-user-ips` エンドポイントのアクセス権限を管理者のみに修正\n"
-        },
-        {
-          "version": "2025.12.2",
-          "name": "2025.12.2",
-          "releaseDate": "2025-12-22T05:30:43Z",
-          "releaseUrl": "https://github.com/misskey-dev/misskey/releases/tag/2025.12.2",
-          "releaseNotes": "\n### Note\nv2025.12.0で行われた「configの`trustProxy`のデフォルト値を`false`に変更」について、正しく環境に応じた設定を行わないとサインインが困難になるといった状態を緩和するために、以下の対応を行いました。\n\n**正しく設定しないと、上記のような不具合の原因となったり、セキュリティリスクが高まったりする可能性があります。必ず現在のconfigをご確認の上、必要に応じて値を変更してください。**\n\n- `trustProxy`について、デフォルト（configに値が設定されていない状態）ではループバックアドレスとローカルIPアドレス空間を信頼するようにしました。\n- `trustProxy`の設定方法について、より詳細に記述しました。\n- リバースプロキシやCDNなどのより上流のレイヤでレートリミットを設定したい場合や、緊急時の一時的な緩和策として、Misskey内部でのIPアドレスペースでのレートリミットを無効化できるようにしました。\n\n### General\n- 依存関係の更新\n\n### Client\n- Enhance: デッキのUI説明を追加\n- Enhance: 設定がブラウザによって消去されないようにするオプションを追加\n- Fix: バージョン表記のないPlayが正しく動作しない問題を修正  \n  バージョン表記のないものは v0.x 系として実行されます。v1.x 系で動作させたい場合は必ずバージョン表記を含めてください。\n- Fix: デッキUIでメニュー位置を下にしているとプロファイル削除ボタンが表示されないのを修正  \n- Fix: 一部のUnicode絵文字のリアクションがボタンにならない問題を修正\n\n### Server\n- Enhance: Misskey内部でのIPアドレスペースでのレートリミットを無効化できるように\n  - リバースプロキシやCDNなど別のレイヤで別途レートリミットを設定する場合や、ローカルでのテスト用途等として利用することを想定しています。\n  - デフォルトは `enableIpRateLimit: true`（Misskey内部でのIPアドレスペースでのレートリミットは有効）です。\n- Fix: コントロールパネルのジョブキューページで使用される一部APIの応答速度を改善\n"
         }
       ]
     },
     "movim": {
       "name": "Movim",
-      "lastFetch": "2026-12-05T15:49:58.248Z",
+      "lastFetch": "2026-12-06T15:51:56.703Z",
       "sourceUrl": "https://api.github.com/repos/movim/movim/releases",
       "releases": [
         {
@@ -6485,7 +6478,7 @@
     },
     "nextcloud-talk": {
       "name": "Nextcloud Talk",
-      "lastFetch": "2026-12-05T15:49:58.856Z",
+      "lastFetch": "2026-12-06T15:51:57.270Z",
       "sourceUrl": "https://api.github.com/repos/nextcloud/spreed/releases",
       "releases": [
         {
@@ -6632,7 +6625,7 @@
     },
     "openfire": {
       "name": "Openfire",
-      "lastFetch": "2026-12-05T15:49:59.570Z",
+      "lastFetch": "2026-12-06T15:51:58.416Z",
       "sourceUrl": "https://api.github.com/repos/igniterealtime/Openfire/releases",
       "releases": [
         {
@@ -6779,7 +6772,7 @@
     },
     "profanity": {
       "name": "Profanity",
-      "lastFetch": "2026-12-05T15:49:59.946Z",
+      "lastFetch": "2026-12-06T15:51:58.750Z",
       "sourceUrl": "https://api.github.com/repos/profanity-im/profanity/releases",
       "releases": [
         {
@@ -6926,7 +6919,7 @@
     },
     "rocket-chat": {
       "name": "Rocket.Chat",
-      "lastFetch": "2026-12-05T15:50:00.372Z",
+      "lastFetch": "2026-12-06T15:51:59.324Z",
       "sourceUrl": "https://api.github.com/repos/RocketChat/Rocket.Chat/releases",
       "releases": [
         {
@@ -7073,7 +7066,7 @@
     },
     "signal": {
       "name": "Signal",
-      "lastFetch": "2026-12-05T15:50:00.795Z",
+      "lastFetch": "2026-12-06T15:51:59.706Z",
       "sourceUrl": "https://api.github.com/repos/signalapp/Signal-Desktop/releases",
       "releases": [
         {
@@ -7220,7 +7213,7 @@
     },
     "telegram-desktop": {
       "name": "Telegram Desktop",
-      "lastFetch": "2026-12-05T15:50:01.805Z",
+      "lastFetch": "2026-12-06T15:52:00.394Z",
       "sourceUrl": "https://api.github.com/repos/telegramdesktop/tdesktop/releases",
       "releases": [
         {
@@ -7367,7 +7360,7 @@
     },
     "wire": {
       "name": "Wire",
-      "lastFetch": "2026-12-05T15:50:02.490Z",
+      "lastFetch": "2026-12-06T15:52:00.950Z",
       "sourceUrl": "https://api.github.com/repos/wireapp/wire-desktop/releases",
       "releases": [
         {
@@ -7514,7 +7507,7 @@
     },
     "zulip": {
       "name": "Zulip",
-      "lastFetch": "2026-12-05T15:50:02.895Z",
+      "lastFetch": "2026-12-06T15:52:01.400Z",
       "sourceUrl": "https://api.github.com/repos/zulip/zulip/releases",
       "releases": [
         {
@@ -7661,7 +7654,7 @@
     },
     "brl-cad": {
       "name": "BRL-CAD",
-      "lastFetch": "2026-12-05T15:50:03.381Z",
+      "lastFetch": "2026-12-06T15:52:02.200Z",
       "sourceUrl": "https://api.github.com/repos/BRL-CAD/brlcad/releases",
       "releases": [
         {
@@ -7808,7 +7801,7 @@
     },
     "freecad": {
       "name": "FreeCAD",
-      "lastFetch": "2026-12-05T15:50:04.609Z",
+      "lastFetch": "2026-12-06T15:52:03.499Z",
       "sourceUrl": "https://api.github.com/repos/FreeCAD/FreeCAD/releases",
       "releases": [
         {
@@ -7870,7 +7863,7 @@
     },
     "ghdl": {
       "name": "GHDL",
-      "lastFetch": "2026-12-05T15:50:05.338Z",
+      "lastFetch": "2026-12-06T15:52:04.278Z",
       "sourceUrl": "https://api.github.com/repos/ghdl/ghdl/releases",
       "releases": [
         {
@@ -7982,7 +7975,7 @@
     },
     "horizon-eda": {
       "name": "Horizon EDA",
-      "lastFetch": "2026-12-05T15:50:05.622Z",
+      "lastFetch": "2026-12-06T15:52:04.553Z",
       "sourceUrl": "https://api.github.com/repos/horizon-eda/horizon/releases",
       "releases": [
         {
@@ -8115,7 +8108,7 @@
     },
     "iverilog": {
       "name": "Icarus Verilog",
-      "lastFetch": "2026-12-05T15:50:05.831Z",
+      "lastFetch": "2026-12-06T15:52:04.829Z",
       "sourceUrl": "https://api.github.com/repos/steveicarus/iverilog/releases",
       "releases": [
         {
@@ -8143,7 +8136,7 @@
     },
     "klayout": {
       "name": "KLayout",
-      "lastFetch": "2026-12-05T15:50:06.334Z",
+      "lastFetch": "2026-12-06T15:52:05.235Z",
       "sourceUrl": "https://api.github.com/repos/KLayout/klayout/releases",
       "releases": [
         {
@@ -8290,7 +8283,7 @@
     },
     "librecad": {
       "name": "LibreCAD",
-      "lastFetch": "2026-12-05T15:50:06.673Z",
+      "lastFetch": "2026-12-06T15:52:05.609Z",
       "sourceUrl": "https://api.github.com/repos/LibreCAD/LibreCAD/releases",
       "releases": [
         {
@@ -8388,7 +8381,7 @@
     },
     "librepcb": {
       "name": "LibrePCB",
-      "lastFetch": "2026-12-05T15:50:06.923Z",
+      "lastFetch": "2026-12-06T15:52:05.938Z",
       "sourceUrl": "https://api.github.com/repos/LibrePCB/LibrePCB/releases",
       "releases": [
         {
@@ -8507,7 +8500,7 @@
     },
     "linuxcnc": {
       "name": "LinuxCNC",
-      "lastFetch": "2026-12-05T15:50:07.305Z",
+      "lastFetch": "2026-12-06T15:52:06.310Z",
       "sourceUrl": "https://api.github.com/repos/LinuxCNC/linuxcnc/releases",
       "releases": [
         {
@@ -8549,7 +8542,7 @@
     },
     "nextpnr": {
       "name": "nextpnr",
-      "lastFetch": "2026-12-05T15:50:07.554Z",
+      "lastFetch": "2026-12-06T15:52:06.542Z",
       "sourceUrl": "https://api.github.com/repos/YosysHQ/nextpnr/releases",
       "releases": [
         {
@@ -8640,7 +8633,7 @@
     },
     "octoprint": {
       "name": "OctoPrint",
-      "lastFetch": "2026-12-05T15:50:08.086Z",
+      "lastFetch": "2026-12-06T15:52:07.089Z",
       "sourceUrl": "https://api.github.com/repos/OctoPrint/OctoPrint/releases",
       "releases": [
         {
@@ -8793,7 +8786,7 @@
     },
     "openscad": {
       "name": "OpenSCAD",
-      "lastFetch": "2026-12-05T15:50:08.566Z",
+      "lastFetch": "2026-12-06T15:52:07.651Z",
       "sourceUrl": "https://api.github.com/repos/openscad/openscad/releases",
       "releases": [
         {
@@ -8877,7 +8870,7 @@
     },
     "prusaslicer": {
       "name": "PrusaSlicer",
-      "lastFetch": "2026-12-05T15:50:09.329Z",
+      "lastFetch": "2026-12-06T15:52:08.606Z",
       "sourceUrl": "https://api.github.com/repos/prusa3d/PrusaSlicer/releases",
       "releases": [
         {
@@ -9024,7 +9017,7 @@
     },
     "qucs-s": {
       "name": "Qucs-S",
-      "lastFetch": "2026-12-05T15:50:09.720Z",
+      "lastFetch": "2026-12-06T15:52:09.162Z",
       "sourceUrl": "https://api.github.com/repos/ra3xdh/qucs_s/releases",
       "releases": [
         {
@@ -9171,7 +9164,7 @@
     },
     "slic3r": {
       "name": "Slic3r",
-      "lastFetch": "2026-12-05T15:50:09.947Z",
+      "lastFetch": "2026-12-06T15:52:09.395Z",
       "sourceUrl": "https://api.github.com/repos/slic3r/Slic3r/releases",
       "releases": [
         {
@@ -9185,7 +9178,7 @@
     },
     "solvespace": {
       "name": "SolveSpace",
-      "lastFetch": "2026-12-05T15:50:10.225Z",
+      "lastFetch": "2026-12-06T15:52:09.868Z",
       "sourceUrl": "https://api.github.com/repos/solvespace/solvespace/releases",
       "releases": [
         {
@@ -9254,7 +9247,7 @@
     },
     "yosys": {
       "name": "Yosys",
-      "lastFetch": "2026-12-05T15:50:10.867Z",
+      "lastFetch": "2026-12-06T15:52:10.677Z",
       "sourceUrl": "https://api.github.com/repos/YosysHQ/yosys/releases",
       "releases": [
         {
@@ -9401,7 +9394,7 @@
     },
     "bat": {
       "name": "bat",
-      "lastFetch": "2026-12-05T15:50:11.459Z",
+      "lastFetch": "2026-12-06T15:52:11.389Z",
       "sourceUrl": "https://api.github.com/repos/sharkdp/bat/releases",
       "releases": [
         {
@@ -9548,7 +9541,7 @@
     },
     "curl": {
       "name": "curl",
-      "lastFetch": "2026-12-05T15:50:12.124Z",
+      "lastFetch": "2026-12-06T15:52:12.153Z",
       "sourceUrl": "https://api.github.com/repos/curl/curl/releases",
       "releases": [
         {
@@ -9695,7 +9688,7 @@
     },
     "eza": {
       "name": "eza",
-      "lastFetch": "2026-12-05T15:50:12.896Z",
+      "lastFetch": "2026-12-06T15:52:13.056Z",
       "sourceUrl": "https://api.github.com/repos/eza-community/eza/releases",
       "releases": [
         {
@@ -9842,7 +9835,7 @@
     },
     "fd": {
       "name": "fd",
-      "lastFetch": "2026-12-05T15:50:13.587Z",
+      "lastFetch": "2026-12-06T15:52:13.744Z",
       "sourceUrl": "https://api.github.com/repos/sharkdp/fd/releases",
       "releases": [
         {
@@ -9989,7 +9982,7 @@
     },
     "fzf": {
       "name": "fzf",
-      "lastFetch": "2026-12-05T15:50:14.465Z",
+      "lastFetch": "2026-12-06T15:52:14.784Z",
       "sourceUrl": "https://api.github.com/repos/junegunn/fzf/releases",
       "releases": [
         {
@@ -10136,7 +10129,7 @@
     },
     "geany": {
       "name": "Geany",
-      "lastFetch": "2026-12-05T15:50:14.765Z",
+      "lastFetch": "2026-12-06T15:52:15.106Z",
       "sourceUrl": "https://api.github.com/repos/geany/geany/releases",
       "releases": [
         {
@@ -10283,7 +10276,7 @@
     },
     "helix": {
       "name": "Helix",
-      "lastFetch": "2026-12-05T15:50:15.116Z",
+      "lastFetch": "2026-12-06T15:52:15.564Z",
       "sourceUrl": "https://api.github.com/repos/helix-editor/helix/releases",
       "releases": [
         {
@@ -10430,7 +10423,7 @@
     },
     "kakoune": {
       "name": "Kakoune",
-      "lastFetch": "2026-12-05T15:50:15.369Z",
+      "lastFetch": "2026-12-06T15:52:15.930Z",
       "sourceUrl": "https://api.github.com/repos/mawww/kakoune/releases",
       "releases": [
         {
@@ -10577,7 +10570,7 @@
     },
     "lapce": {
       "name": "Lapce",
-      "lastFetch": "2026-12-05T15:50:15.852Z",
+      "lastFetch": "2026-12-06T15:52:16.514Z",
       "sourceUrl": "https://api.github.com/repos/lapce/lapce/releases",
       "releases": [
         {
@@ -10724,7 +10717,7 @@
     },
     "lazydocker": {
       "name": "lazydocker",
-      "lastFetch": "2026-12-05T15:50:16.325Z",
+      "lastFetch": "2026-12-06T15:52:17.237Z",
       "sourceUrl": "https://api.github.com/repos/jesseduffield/lazydocker/releases",
       "releases": [
         {
@@ -10871,7 +10864,7 @@
     },
     "lazygit": {
       "name": "lazygit",
-      "lastFetch": "2026-12-05T15:50:17.389Z",
+      "lastFetch": "2026-12-06T15:52:18.121Z",
       "sourceUrl": "https://api.github.com/repos/jesseduffield/lazygit/releases",
       "releases": [
         {
@@ -11018,7 +11011,7 @@
     },
     "lite-xl": {
       "name": "Lite XL",
-      "lastFetch": "2026-12-05T15:50:18.196Z",
+      "lastFetch": "2026-12-06T15:52:19.041Z",
       "sourceUrl": "https://api.github.com/repos/lite-xl/lite-xl/releases",
       "releases": [
         {
@@ -11165,7 +11158,7 @@
     },
     "micro": {
       "name": "micro",
-      "lastFetch": "2026-12-05T15:50:19.058Z",
+      "lastFetch": "2026-12-06T15:52:19.856Z",
       "sourceUrl": "https://api.github.com/repos/zyedidia/micro/releases",
       "releases": [
         {
@@ -11312,7 +11305,7 @@
     },
     "neovim": {
       "name": "Neovim",
-      "lastFetch": "2026-12-05T15:50:20.024Z",
+      "lastFetch": "2026-12-06T15:52:20.696Z",
       "sourceUrl": "https://api.github.com/repos/neovim/neovim/releases",
       "releases": [
         {
@@ -11459,7 +11452,7 @@
     },
     "ripgrep": {
       "name": "ripgrep",
-      "lastFetch": "2026-12-05T15:50:20.659Z",
+      "lastFetch": "2026-12-06T15:52:21.333Z",
       "sourceUrl": "https://api.github.com/repos/BurntSushi/ripgrep/releases",
       "releases": [
         {
@@ -11606,7 +11599,7 @@
     },
     "spyder": {
       "name": "Spyder",
-      "lastFetch": "2026-12-05T15:50:21.383Z",
+      "lastFetch": "2026-12-06T15:52:22.056Z",
       "sourceUrl": "https://api.github.com/repos/spyder-ide/spyder/releases",
       "releases": [
         {
@@ -11753,7 +11746,7 @@
     },
     "tmux": {
       "name": "tmux",
-      "lastFetch": "2026-12-05T15:50:21.678Z",
+      "lastFetch": "2026-12-06T15:52:22.352Z",
       "sourceUrl": "https://api.github.com/repos/tmux/tmux/releases",
       "releases": [
         {
@@ -11906,7 +11899,7 @@
     },
     "vscodium": {
       "name": "VSCodium",
-      "lastFetch": "2026-12-05T15:50:31.015Z",
+      "lastFetch": "2026-12-06T15:52:31.691Z",
       "sourceUrl": "https://api.github.com/repos/VSCodium/vscodium/releases",
       "releases": [
         {
@@ -12053,7 +12046,7 @@
     },
     "zoxide": {
       "name": "zoxide",
-      "lastFetch": "2026-12-05T15:50:31.730Z",
+      "lastFetch": "2026-12-06T15:52:32.324Z",
       "sourceUrl": "https://api.github.com/repos/ajeetdsouza/zoxide/releases",
       "releases": [
         {
@@ -12200,7 +12193,7 @@
     },
     "actual-budget": {
       "name": "Actual Budget",
-      "lastFetch": "2026-12-05T15:50:32.439Z",
+      "lastFetch": "2026-12-06T15:52:32.856Z",
       "sourceUrl": "https://api.github.com/repos/actualbudget/actual/releases",
       "releases": [
         {
@@ -12353,7 +12346,7 @@
     },
     "bisq": {
       "name": "Bisq",
-      "lastFetch": "2026-12-05T15:50:33.744Z",
+      "lastFetch": "2026-12-06T15:52:34.272Z",
       "sourceUrl": "https://api.github.com/repos/bisq-network/bisq/releases",
       "releases": [
         {
@@ -12500,7 +12493,7 @@
     },
     "bitcoin-core": {
       "name": "Bitcoin Core",
-      "lastFetch": "2026-12-05T15:50:34.104Z",
+      "lastFetch": "2026-12-06T15:52:34.597Z",
       "sourceUrl": "https://api.github.com/repos/bitcoin/bitcoin/releases",
       "releases": [
         {
@@ -12647,7 +12640,7 @@
     },
     "btcpay-server": {
       "name": "BTCPay Server",
-      "lastFetch": "2026-12-05T15:50:34.613Z",
+      "lastFetch": "2026-12-06T15:52:35.117Z",
       "sourceUrl": "https://api.github.com/repos/btcpayserver/btcpayserver/releases",
       "releases": [
         {
@@ -12794,7 +12787,7 @@
     },
     "decred": {
       "name": "Decred",
-      "lastFetch": "2026-12-05T15:50:35.087Z",
+      "lastFetch": "2026-12-06T15:52:35.726Z",
       "sourceUrl": "https://api.github.com/repos/decred/dcrd/releases",
       "releases": [
         {
@@ -12947,7 +12940,7 @@
     },
     "gnucash": {
       "name": "GnuCash",
-      "lastFetch": "2026-12-05T15:50:36.147Z",
+      "lastFetch": "2026-12-06T15:52:36.837Z",
       "sourceUrl": "https://api.github.com/repos/GnuCash/gnucash/releases",
       "releases": [
         {
@@ -13094,7 +13087,7 @@
     },
     "go-ethereum": {
       "name": "Go-Ethereum",
-      "lastFetch": "2026-12-05T15:50:36.713Z",
+      "lastFetch": "2026-12-06T15:52:37.287Z",
       "sourceUrl": "https://api.github.com/repos/ethereum/go-ethereum/releases",
       "releases": [
         {
@@ -13241,7 +13234,7 @@
     },
     "hledger": {
       "name": "hledger",
-      "lastFetch": "2026-12-05T15:50:37.478Z",
+      "lastFetch": "2026-12-06T15:52:38.143Z",
       "sourceUrl": "https://api.github.com/repos/simonmichael/hledger/releases",
       "releases": [
         {
@@ -13388,7 +13381,7 @@
     },
     "joinmarket": {
       "name": "JoinMarket",
-      "lastFetch": "2026-12-05T15:50:37.928Z",
+      "lastFetch": "2026-12-06T15:52:38.638Z",
       "sourceUrl": "https://api.github.com/repos/JoinMarket-Org/joinmarket-clientserver/releases",
       "releases": [
         {
@@ -13535,7 +13528,7 @@
     },
     "kmymoney": {
       "name": "KMyMoney",
-      "lastFetch": "2026-12-05T15:50:38.649Z",
+      "lastFetch": "2026-12-06T15:52:39.332Z",
       "sourceUrl": "https://invent.kde.org/api/v4/projects/office%2Fkmymoney/releases",
       "releases": [
         {
@@ -13563,7 +13556,7 @@
     },
     "ledger": {
       "name": "Ledger",
-      "lastFetch": "2026-12-05T15:50:38.927Z",
+      "lastFetch": "2026-12-06T15:52:39.614Z",
       "sourceUrl": "https://api.github.com/repos/ledger/ledger/releases",
       "releases": [
         {
@@ -13710,7 +13703,7 @@
     },
     "lighthouse": {
       "name": "Lighthouse",
-      "lastFetch": "2026-12-05T15:50:40.067Z",
+      "lastFetch": "2026-12-06T15:52:40.727Z",
       "sourceUrl": "https://api.github.com/repos/sigp/lighthouse/releases",
       "releases": [
         {
@@ -13857,7 +13850,7 @@
     },
     "monero-gui": {
       "name": "Monero GUI Wallet",
-      "lastFetch": "2026-12-05T15:50:40.508Z",
+      "lastFetch": "2026-12-06T15:52:41.116Z",
       "sourceUrl": "https://api.github.com/repos/monero-project/monero-gui/releases",
       "releases": [
         {
@@ -14004,7 +13997,7 @@
     },
     "money-manager-ex": {
       "name": "Money Manager Ex",
-      "lastFetch": "2026-12-05T15:50:40.978Z",
+      "lastFetch": "2026-12-06T15:52:41.577Z",
       "sourceUrl": "https://api.github.com/repos/moneymanagerex/moneymanagerex/releases",
       "releases": [
         {
@@ -14151,7 +14144,7 @@
     },
     "skrooge": {
       "name": "Skrooge",
-      "lastFetch": "2026-12-05T15:50:41.245Z",
+      "lastFetch": "2026-12-06T15:52:41.850Z",
       "sourceUrl": "https://invent.kde.org/api/v4/projects/office%2Fskrooge/releases",
       "releases": [
         {
@@ -14200,7 +14193,7 @@
     },
     "sparrow-wallet": {
       "name": "Sparrow Wallet",
-      "lastFetch": "2026-12-05T15:50:42.118Z",
+      "lastFetch": "2026-12-06T15:52:42.710Z",
       "sourceUrl": "https://api.github.com/repos/sparrowwallet/sparrow/releases",
       "releases": [
         {
@@ -14347,7 +14340,7 @@
     },
     "specter-desktop": {
       "name": "Specter Desktop",
-      "lastFetch": "2026-12-05T15:50:43.155Z",
+      "lastFetch": "2026-12-06T15:52:43.576Z",
       "sourceUrl": "https://api.github.com/repos/cryptoadvance/specter-desktop/releases",
       "releases": [
         {
@@ -14494,7 +14487,7 @@
     },
     "zcash": {
       "name": "Zcash",
-      "lastFetch": "2026-12-05T15:50:43.503Z",
+      "lastFetch": "2026-12-06T15:52:43.966Z",
       "sourceUrl": "https://api.github.com/repos/zcash/zcash/releases",
       "releases": [
         {
@@ -14641,7 +14634,7 @@
     },
     "blender": {
       "name": "Blender",
-      "lastFetch": "2026-12-05T15:50:54.851Z",
+      "lastFetch": "2026-12-06T15:52:55.825Z",
       "sourceUrl": "https://www.blender.org/feed/",
       "releases": [
         {
@@ -14781,7 +14774,7 @@
     },
     "darktable": {
       "name": "darktable",
-      "lastFetch": "2026-12-05T15:50:55.564Z",
+      "lastFetch": "2026-12-06T15:52:56.588Z",
       "sourceUrl": "https://api.github.com/repos/darktable-org/darktable/releases",
       "releases": [
         {
@@ -14928,7 +14921,7 @@
     },
     "flameshot": {
       "name": "Flameshot",
-      "lastFetch": "2026-12-05T15:50:56.166Z",
+      "lastFetch": "2026-12-06T15:52:57.248Z",
       "sourceUrl": "https://api.github.com/repos/flameshot-org/flameshot/releases",
       "releases": [
         {
@@ -15075,7 +15068,7 @@
     },
     "gimp": {
       "name": "GIMP",
-      "lastFetch": "2026-12-05T15:50:57.073Z",
+      "lastFetch": "2026-12-06T15:52:57.968Z",
       "sourceUrl": "https://gitlab.gnome.org/api/v4/projects/GNOME%2Fgimp/releases",
       "releases": [
         {
@@ -15222,7 +15215,7 @@
     },
     "gpick": {
       "name": "GPick",
-      "lastFetch": "2026-12-05T15:50:57.333Z",
+      "lastFetch": "2026-12-06T15:52:58.211Z",
       "sourceUrl": "https://api.github.com/repos/thezbyg/gpick/releases",
       "releases": [
         {
@@ -15243,7 +15236,7 @@
     },
     "inkscape": {
       "name": "Inkscape",
-      "lastFetch": "2026-12-05T15:50:57.718Z",
+      "lastFetch": "2026-12-06T15:52:58.823Z",
       "sourceUrl": "https://gitlab.com/api/v4/projects/inkscape%2Finkscape/releases",
       "releases": [
         {
@@ -15354,7 +15347,7 @@
     },
     "ksnip": {
       "name": "ksnip",
-      "lastFetch": "2026-12-05T15:50:58.620Z",
+      "lastFetch": "2026-12-06T15:52:59.776Z",
       "sourceUrl": "https://api.github.com/repos/ksnip/ksnip/releases",
       "releases": [
         {
@@ -15501,7 +15494,7 @@
     },
     "makehuman": {
       "name": "MakeHuman",
-      "lastFetch": "2026-12-05T15:50:58.864Z",
+      "lastFetch": "2026-12-06T15:52:59.996Z",
       "sourceUrl": "https://api.github.com/repos/makehumancommunity/makehuman/releases",
       "releases": [
         {
@@ -15522,7 +15515,7 @@
     },
     "mypaint": {
       "name": "MyPaint",
-      "lastFetch": "2026-12-05T15:50:59.249Z",
+      "lastFetch": "2026-12-06T15:53:00.414Z",
       "sourceUrl": "https://api.github.com/repos/mypaint/mypaint/releases",
       "releases": [
         {
@@ -15669,7 +15662,7 @@
     },
     "nomacs": {
       "name": "nomacs",
-      "lastFetch": "2026-12-05T15:50:59.637Z",
+      "lastFetch": "2026-12-06T15:53:00.792Z",
       "sourceUrl": "https://api.github.com/repos/nomacs/nomacs/releases",
       "releases": [
         {
@@ -15816,7 +15809,7 @@
     },
     "opentoonz": {
       "name": "OpenToonz",
-      "lastFetch": "2026-12-05T15:50:59.947Z",
+      "lastFetch": "2026-12-06T15:53:01.135Z",
       "sourceUrl": "https://api.github.com/repos/opentoonz/opentoonz/releases",
       "releases": [
         {
@@ -15963,7 +15956,7 @@
     },
     "pencil2d": {
       "name": "Pencil2D",
-      "lastFetch": "2026-12-05T15:51:00.276Z",
+      "lastFetch": "2026-12-06T15:53:01.413Z",
       "sourceUrl": "https://api.github.com/repos/pencil2d/pencil/releases",
       "releases": [
         {
@@ -16047,7 +16040,7 @@
     },
     "penpot": {
       "name": "Penpot",
-      "lastFetch": "2026-12-05T15:51:00.699Z",
+      "lastFetch": "2026-12-06T15:53:01.915Z",
       "sourceUrl": "https://api.github.com/repos/penpot/penpot/releases",
       "releases": [
         {
@@ -16194,7 +16187,7 @@
     },
     "photoflare": {
       "name": "PhotoFlare",
-      "lastFetch": "2026-12-05T15:51:01.077Z",
+      "lastFetch": "2026-12-06T15:53:02.370Z",
       "sourceUrl": "https://api.github.com/repos/PhotoFlare/photoflare/releases",
       "releases": [
         {
@@ -16341,7 +16334,7 @@
     },
     "pinta": {
       "name": "Pinta",
-      "lastFetch": "2026-12-05T15:51:01.418Z",
+      "lastFetch": "2026-12-06T15:53:02.681Z",
       "sourceUrl": "https://api.github.com/repos/PintaProject/Pinta/releases",
       "releases": [
         {
@@ -16481,7 +16474,7 @@
     },
     "qview": {
       "name": "qView",
-      "lastFetch": "2026-12-05T15:51:01.696Z",
+      "lastFetch": "2026-12-06T15:53:03.048Z",
       "sourceUrl": "https://api.github.com/repos/jurplel/qView/releases",
       "releases": [
         {
@@ -16551,7 +16544,7 @@
     },
     "rawtherapee": {
       "name": "RawTherapee",
-      "lastFetch": "2026-12-05T15:51:02.369Z",
+      "lastFetch": "2026-12-06T15:53:03.828Z",
       "sourceUrl": "https://api.github.com/repos/Beep6581/RawTherapee/releases",
       "releases": [
         {
@@ -16690,7 +16683,7 @@
     },
     "synfig": {
       "name": "Synfig Studio",
-      "lastFetch": "2026-12-05T15:51:03.096Z",
+      "lastFetch": "2026-12-06T15:53:04.539Z",
       "sourceUrl": "https://api.github.com/repos/synfig/synfig/releases",
       "releases": [
         {
@@ -16837,7 +16830,7 @@
     },
     "aria2": {
       "name": "aria2",
-      "lastFetch": "2026-12-05T15:51:03.397Z",
+      "lastFetch": "2026-12-06T15:53:04.918Z",
       "sourceUrl": "https://api.github.com/repos/aria2/aria2/releases",
       "releases": [
         {
@@ -16984,7 +16977,7 @@
     },
     "firefox": {
       "name": "Firefox",
-      "lastFetch": "2026-12-05T15:51:03.535Z",
+      "lastFetch": "2026-12-06T15:53:04.990Z",
       "sourceUrl": "https://product-details.mozilla.org/1.0/firefox.json",
       "releases": [
         {
@@ -17131,7 +17124,7 @@
     },
     "fluent-reader": {
       "name": "Fluent Reader",
-      "lastFetch": "2026-12-05T15:51:03.902Z",
+      "lastFetch": "2026-12-06T15:53:05.354Z",
       "sourceUrl": "https://api.github.com/repos/yang991178/fluent-reader/releases",
       "releases": [
         {
@@ -17284,7 +17277,7 @@
     },
     "freshrss": {
       "name": "FreshRSS",
-      "lastFetch": "2026-12-05T15:51:05.437Z",
+      "lastFetch": "2026-12-06T15:53:07.106Z",
       "sourceUrl": "https://api.github.com/repos/FreshRSS/FreshRSS/releases",
       "releases": [
         {
@@ -17431,7 +17424,7 @@
     },
     "gallery-dl": {
       "name": "gallery-dl",
-      "lastFetch": "2026-12-05T15:51:06.223Z",
+      "lastFetch": "2026-12-06T15:53:07.796Z",
       "sourceUrl": "https://api.github.com/repos/mikf/gallery-dl/releases",
       "releases": [
         {
@@ -17578,7 +17571,7 @@
     },
     "hexchat": {
       "name": "Hexchat",
-      "lastFetch": "2026-12-05T15:51:06.495Z",
+      "lastFetch": "2026-12-06T15:53:08.064Z",
       "sourceUrl": "https://api.github.com/repos/hexchat/hexchat/releases",
       "releases": [
         {
@@ -17690,7 +17683,7 @@
     },
     "invidious": {
       "name": "Invidious",
-      "lastFetch": "2026-12-05T15:51:06.794Z",
+      "lastFetch": "2026-12-06T15:53:08.420Z",
       "sourceUrl": "https://api.github.com/repos/iv-org/invidious/releases",
       "releases": [
         {
@@ -17837,7 +17830,7 @@
     },
     "min-browser": {
       "name": "Min Browser",
-      "lastFetch": "2026-12-05T15:51:07.593Z",
+      "lastFetch": "2026-12-06T15:53:09.047Z",
       "sourceUrl": "https://api.github.com/repos/minbrowser/min/releases",
       "releases": [
         {
@@ -17984,7 +17977,7 @@
     },
     "miniflux": {
       "name": "Miniflux",
-      "lastFetch": "2026-12-05T15:51:08.394Z",
+      "lastFetch": "2026-12-06T15:53:09.937Z",
       "sourceUrl": "https://api.github.com/repos/miniflux/v2/releases",
       "releases": [
         {
@@ -18131,7 +18124,7 @@
     },
     "newpipe": {
       "name": "NewPipe",
-      "lastFetch": "2026-12-05T15:51:08.789Z",
+      "lastFetch": "2026-12-06T15:53:10.466Z",
       "sourceUrl": "https://api.github.com/repos/TeamNewPipe/NewPipe/releases",
       "releases": [
         {
@@ -18278,7 +18271,7 @@
     },
     "nyxt": {
       "name": "Nyxt",
-      "lastFetch": "2026-12-05T15:51:09.279Z",
+      "lastFetch": "2026-12-06T15:53:10.991Z",
       "sourceUrl": "https://api.github.com/repos/atlas-engineer/nyxt/releases",
       "releases": [
         {
@@ -18425,7 +18418,7 @@
     },
     "qbittorrent": {
       "name": "qBittorrent",
-      "lastFetch": "2026-12-05T15:51:09.540Z",
+      "lastFetch": "2026-12-06T15:53:11.352Z",
       "sourceUrl": "https://api.github.com/repos/qbittorrent/qBittorrent/releases",
       "releases": [
         {
@@ -18481,7 +18474,7 @@
     },
     "qutebrowser": {
       "name": "qutebrowser",
-      "lastFetch": "2026-12-05T15:51:10.507Z",
+      "lastFetch": "2026-12-06T15:53:12.274Z",
       "sourceUrl": "https://api.github.com/repos/qutebrowser/qutebrowser/releases",
       "releases": [
         {
@@ -18628,7 +18621,7 @@
     },
     "rss-guard": {
       "name": "RSS Guard",
-      "lastFetch": "2026-12-05T15:51:11.395Z",
+      "lastFetch": "2026-12-06T15:53:13.360Z",
       "sourceUrl": "https://api.github.com/repos/martinrotter/rssguard/releases",
       "releases": [
         {
@@ -18775,7 +18768,7 @@
     },
     "thunderbird-android": {
       "name": "Thunderbird for Android",
-      "lastFetch": "2026-12-05T15:51:13.943Z",
+      "lastFetch": "2026-12-06T15:53:13.916Z",
       "sourceUrl": "https://api.github.com/repos/thunderbird/thunderbird-android/releases",
       "releases": [
         {
@@ -18922,7 +18915,7 @@
     },
     "transmission": {
       "name": "Transmission",
-      "lastFetch": "2026-12-05T15:51:14.452Z",
+      "lastFetch": "2026-12-06T15:53:14.402Z",
       "sourceUrl": "https://api.github.com/repos/transmission/transmission/releases",
       "releases": [
         {
@@ -19069,7 +19062,7 @@
     },
     "tusky": {
       "name": "Tusky",
-      "lastFetch": "2026-12-05T15:51:14.882Z",
+      "lastFetch": "2026-12-06T15:53:15.059Z",
       "sourceUrl": "https://api.github.com/repos/tuskyapp/Tusky/releases",
       "releases": [
         {
@@ -19216,7 +19209,7 @@
     },
     "weechat": {
       "name": "WeeChat",
-      "lastFetch": "2026-12-05T15:51:15.386Z",
+      "lastFetch": "2026-12-06T15:53:15.450Z",
       "sourceUrl": "https://api.github.com/repos/weechat/weechat/releases",
       "releases": [
         {
@@ -19363,9 +19356,16 @@
     },
     "yt-dlp": {
       "name": "yt-dlp",
-      "lastFetch": "2026-12-05T15:51:16.840Z",
+      "lastFetch": "2026-12-06T15:53:16.940Z",
       "sourceUrl": "https://api.github.com/repos/yt-dlp/yt-dlp/releases",
       "releases": [
+        {
+          "version": "2026.12.06",
+          "name": "yt-dlp 2026.12.06",
+          "releaseDate": "2026-12-06T01:09:05Z",
+          "releaseUrl": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06",
+          "releaseNotes": "[![Installation](https://img.shields.io/badge/-Which%20file%20to%20download%3F-white.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp#installation \"Installation instructions\") [![Discord](https://img.shields.io/discord/807245652072857610?color=blue&labelColor=555555&label=&logo=discord&style=for-the-badge)](https://discord.gg/H5MNcFW63r \"Discord\") [![Donate](https://img.shields.io/badge/_-Donate-red.svg?logo=githubsponsors&labelColor=555555&style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/master/Maintainers.md#maintainers \"Donate\") [![Documentation](https://img.shields.io/badge/-Docs-brightgreen.svg?style=for-the-badge&logo=GitBook&labelColor=555555)](https://github.com/yt-dlp/yt-dlp/tree/2026.12.06#readme \"Documentation\") [![Nightly](https://img.shields.io/badge/Nightly%20builds-purple.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/latest \"Nightly builds\") [![Master](https://img.shields.io/badge/Master%20builds-lightblue.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp-master-builds/releases/latest \"Master builds\")\n\n#### A description of the various files is in the [README](https://github.com/yt-dlp/yt-dlp#release-files)\n\nThe zipimport Unix executable and release tarball contain code licensed under ISC and MIT. The PyInstaller-bundled executables are subject to these and other licenses, all of which are compiled in [THIRD_PARTY_LICENSES.txt](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/THIRD_PARTY_LICENSES.txt)\n\n---\n\n<details><summary><h3>Changelog</h3></summary>\n\n\n#### Core changes\n- **utils**\n    - [Deprecate `encodeArgument`](https://github.com/yt-dlp/yt-dlp/commit/7b9efbd9a908c2fb4ea983bc5ebb69bcde9c3f35) ([#17621](https://github.com/yt-dlp/yt-dlp/issues/17621)) by [doe1080](https://github.com/doe1080)\n    - [Deprecate `long_to_bytes` and `bytes_to_long`](https://github.com/yt-dlp/yt-dlp/commit/c07411aa7533f96c5d7a31aeb16d92fdfc91022d) ([#17630](https://github.com/yt-dlp/yt-dlp/issues/17630)) by [doe1080](https://github.com/doe1080)\n    - `LenientJSONDecoder`: [Fix error reporting](https://github.com/yt-dlp/yt-dlp/commit/e59e80adb4ed1662b182d81858b734e19fe22918) ([#17840](https://github.com/yt-dlp/yt-dlp/issues/17840)) by [doe1080](https://github.com/doe1080)\n    - `PagedList`: [Fix empty slices](https://github.com/yt-dlp/yt-dlp/commit/573de1547027bf2d432729b7152032a4fd804537) ([#17843](https://github.com/yt-dlp/yt-dlp/issues/17843)) by [doe1080](https://github.com/doe1080)\n    - `fix_xml_ampersands`: [Fix numeric character references](https://github.com/yt-dlp/yt-dlp/commit/38a11b23d70dd6fdf20a25f358e2fa89d0fc601e) ([#17842](https://github.com/yt-dlp/yt-dlp/issues/17842)) by [doe1080](https://github.com/doe1080)\n    - `js_to_json`: [Fix line comment removal](https://github.com/yt-dlp/yt-dlp/commit/0e4dc0b04154d989a81845c4fb77b4eff7bf5c14) ([#17845](https://github.com/yt-dlp/yt-dlp/issues/17845)) by [doe1080](https://github.com/doe1080)\n    - `random_user_agent`: [Bump version range 151-157 => 152-158](https://github.com/yt-dlp/yt-dlp/commit/91171a9d1a749875078cfa20a68be790604da0f7) ([#18100](https://github.com/yt-dlp/yt-dlp/issues/18100)) by [dlp-bot](https://github.com/dlp-bot)\n    - `remove_dot_segments`: [Fix missing leading slashes](https://github.com/yt-dlp/yt-dlp/commit/da452a569fb3d04091468d920f9b9e68512e0373) ([#17937](https://github.com/yt-dlp/yt-dlp/issues/17937)) by [doe1080](https://github.com/doe1080)\n    - `smuggle_url`: [Prevent input data mutation](https://github.com/yt-dlp/yt-dlp/commit/6bc92c0366a06c0b87f05348155243be7a0e2207) ([#17851](https://github.com/yt-dlp/yt-dlp/issues/17851)) by [doe1080](https://github.com/doe1080)\n    - `unified_timestamp`: [Fix AM/PM and timezone parsing](https://github.com/yt-dlp/yt-dlp/commit/72a28cf0ef9e4d7a73af4baaa8c33fce63f6c3a5) ([#17854](https://github.com/yt-dlp/yt-dlp/issues/17854)) by [doe1080](https://github.com/doe1080)\n    - `xpath_element`: [Fix empty XPath list errors](https://github.com/yt-dlp/yt-dlp/commit/0dfab12e758d0b5a72f781b0def3870b6eb90d89) ([#17841](https://github.com/yt-dlp/yt-dlp/issues/17841)) by [doe1080](https://github.com/doe1080)\n\n#### Extractor changes\n- [Calculate aspect ratio for DASH formats using SAR](https://github.com/yt-dlp/yt-dlp/commit/5f19e76f436b515675957dcbf2dd66409e745fa3) ([#17868](https://github.com/yt-dlp/yt-dlp/issues/17868)) by [doe1080](https://github.com/doe1080)\n- [Consider byte ranges when deduplicating formats](https://github.com/yt-dlp/yt-dlp/commit/cb97503d9222e4328f2dfd86e2bca1cb1d31c185) ([#17923](https://github.com/yt-dlp/yt-dlp/issues/17923)) by [doe1080](https://github.com/doe1080)\n- [Fix parsing of ISM timestamp and duration](https://github.com/yt-dlp/yt-dlp/commit/3a80322239eca1951de7d1aa39c507f8fbbaadaf) ([#17862](https://github.com/yt-dlp/yt-dlp/issues/17862)) by [doe1080](https://github.com/doe1080)\n- [Pass HTTP headers when checking formats](https://github.com/yt-dlp/yt-dlp/commit/356d300e44da7dbb3b5616cc5811103da71ac74b) ([#17858](https://github.com/yt-dlp/yt-dlp/issues/17858)) by [doe1080](https://github.com/doe1080)\n- **ebay**: live: [Add extractor](https://github.com/yt-dlp/yt-dlp/commit/80f64ae73acab71cfdc967e4b9c8cfe682abb394) ([#15932](https://github.com/yt-dlp/yt-dlp/issues/15932)) by [doe1080](https://github.com/doe1080)\n- **facebook**\n    - [Fix description extraction when logged-in](https://github.com/yt-dlp/yt-dlp/commit/d284ba0275e4b21f1989bccc154f24cefe662497) ([#18130](https://github.com/yt-dlp/yt-dlp/issues/18130)) by [benitko](https://github.com/benitko)\n    - [Support browser impersonation](https://github.com/yt-dlp/yt-dlp/commit/a27c7d406f6f1fb97a5940c078e06dda0367c539) ([#18170](https://github.com/yt-dlp/yt-dlp/issues/18170)) by [bashonly](https://github.com/bashonly)\n- **mgtv**: [Support share URLs](https://github.com/yt-dlp/yt-dlp/commit/a09bdc57e3f0768240c4475192d1559a52285edd) ([#17224](https://github.com/yt-dlp/yt-dlp/issues/17224)) by [InvalidUsernameException](https://github.com/InvalidUsernameException)\n- **niconico**: [Extract `heatmap`](https://github.com/yt-dlp/yt-dlp/commit/7cc9b9b5426bd979450dee120a0b7a8a8b39027f) ([#17512](https://github.com/yt-dlp/yt-dlp/issues/17512)) by [doe1080](https://github.com/doe1080)\n- **rutube**: [Surface error messages given by the site](https://github.com/yt-dlp/yt-dlp/commit/22d4842c0ff5ea1a7a686d7f3467626cdb6f648d) ([#17579](https://github.com/yt-dlp/yt-dlp/issues/17579)) by [InvalidUsernameException](https://github.com/InvalidUsernameException)\n- **screenrec**: [Fix m3u8 formats extraction](https://github.com/yt-dlp/yt-dlp/commit/7986d4ab8bc6437cad03d20c86013c9c9dc7514b) ([#18132](https://github.com/yt-dlp/yt-dlp/issues/18132)) by [LillieH1000](https://github.com/LillieH1000)\n- **servus**: [Fix DASH formats extraction](https://github.com/yt-dlp/yt-dlp/commit/cf8ce41aae220a49bb23194afb7785059a1aa523) ([#18190](https://github.com/yt-dlp/yt-dlp/issues/18190)) by [bashonly](https://github.com/bashonly)\n- **studyflix**: [Add extractor](https://github.com/yt-dlp/yt-dlp/commit/185c7ac6edf98a09afddb66a2a5f6bc4bf87cb9a) ([#17867](https://github.com/yt-dlp/yt-dlp/issues/17867)) by [LillieH1000](https://github.com/LillieH1000)\n- **whowatch**: [Rework extractor](https://github.com/yt-dlp/yt-dlp/commit/99629786d9e4dc7d7ebc77e9ec46d2a86b06864e) ([#17217](https://github.com/yt-dlp/yt-dlp/issues/17217)) by [doe1080](https://github.com/doe1080)\n- **youtube**\n    - [Add another `web_embedded` fallback](https://github.com/yt-dlp/yt-dlp/commit/29fd6035d06894671b0335471468703578763c31) ([#18188](https://github.com/yt-dlp/yt-dlp/issues/18188)) by [bashonly](https://github.com/bashonly)\n    - [Adjust default player clients](https://github.com/yt-dlp/yt-dlp/commit/7912b5ffb83f2ec6781f7945c295edd493522224) ([#18187](https://github.com/yt-dlp/yt-dlp/issues/18187)) by [bashonly](https://github.com/bashonly)\n    - [Rework player JS handling](https://github.com/yt-dlp/yt-dlp/commit/129be0853796361af82ee5ac3f8b4d8e4905a99f) ([#18135](https://github.com/yt-dlp/yt-dlp/issues/18135)) by [bashonly](https://github.com/bashonly)\n    - [Update ejs to 0.9.0](https://github.com/yt-dlp/yt-dlp/commit/01e25cf591c18dc7561f16eec44debdd7fb85348) ([#18193](https://github.com/yt-dlp/yt-dlp/issues/18193)) by [ashton045](https://github.com/ashton045), [bashonly](https://github.com/bashonly), [dlp-bot](https://github.com/dlp-bot), [Grub4K](https://github.com/Grub4K)\n    - tab: [Support show and course lockups](https://github.com/yt-dlp/yt-dlp/commit/dd60cf8fa3843279fb0286ffdadd60a8da78ffea) ([#18192](https://github.com/yt-dlp/yt-dlp/issues/18192)) by [awss1i](https://github.com/awss1i)\n- **zdf**: channel: [Fix extraction for certain shows](https://github.com/yt-dlp/yt-dlp/commit/92976737e2cbc7a18438c269e2a497815bf95cf6) ([#17963](https://github.com/yt-dlp/yt-dlp/issues/17963)) by [InvalidUsernameException](https://github.com/InvalidUsernameException)\n\n#### Postprocessor changes\n- **ffmpeg**: [Fix `ffprobe` debug label](https://github.com/yt-dlp/yt-dlp/commit/e53630e9d01d039537faadea6d40efe357330adc) ([#17783](https://github.com/yt-dlp/yt-dlp/issues/17783)) by [doe1080](https://github.com/doe1080) (With fixes in [f1e037e](https://github.com/yt-dlp/yt-dlp/commit/f1e037e988d331c9f8cef2c895d53cec542063df) by [bashonly](https://github.com/bashonly))\n\n#### Networking changes\n- **Request Handler**\n    - urllib\n        - [Avoid buffer copies when checking EOF](https://github.com/yt-dlp/yt-dlp/commit/971d8790d0001091ff10f65c575074073d837fa7) ([#17824](https://github.com/yt-dlp/yt-dlp/issues/17824)) by [doe1080](https://github.com/doe1080)\n        - [Close file responses after `read(-1)`](https://github.com/yt-dlp/yt-dlp/commit/6f132dc1cedc22e6349cfb42442b727f3f9a3148) ([#17827](https://github.com/yt-dlp/yt-dlp/issues/17827)) by [doe1080](https://github.com/doe1080)\n        - [Preserve reasons in compressed responses](https://github.com/yt-dlp/yt-dlp/commit/a93088192c70b7c3238d2c7a5f7d786d85aebe59) ([#17828](https://github.com/yt-dlp/yt-dlp/issues/17828)) by [doe1080](https://github.com/doe1080)\n        - [Remove `Authorization` header on HTTP redirect](https://github.com/yt-dlp/yt-dlp/commit/74783ff0fa868813bbecce7f9ba6e1c964e4ca8d) ([#18175](https://github.com/yt-dlp/yt-dlp/issues/18175)) by [bashonly](https://github.com/bashonly) (With fixes in [6ec0efa](https://github.com/yt-dlp/yt-dlp/commit/6ec0efa13776281ec417469a220a102d0dc8d529))\n        - [Remove `Proxy-Authorization` header on HTTP redirect](https://github.com/yt-dlp/yt-dlp/commit/2cae166fe498a2eddf93ce2b363cc171f40612ea) ([#18179](https://github.com/yt-dlp/yt-dlp/issues/18179)) by [bashonly](https://github.com/bashonly)\n        - [Simplify connection setup](https://github.com/yt-dlp/yt-dlp/commit/c94b12cfca51865df354335706c0db0a7983e2c9) ([#17816](https://github.com/yt-dlp/yt-dlp/issues/17816)) by [doe1080](https://github.com/doe1080)\n    - websockets: [Fix connection context handling](https://github.com/yt-dlp/yt-dlp/commit/f78716ab9804086ea2c24af78f898ed04c63e4e8) ([#17793](https://github.com/yt-dlp/yt-dlp/issues/17793)) by [doe1080](https://github.com/doe1080)\n\n#### Misc. changes\n- **build**\n    - [Downgrade PyInstaller to 6.22.0 for win32](https://github.com/yt-dlp/yt-dlp/commit/d305c58e7209b36465811551ee2fa0c5ff9ca669) ([#18158](https://github.com/yt-dlp/yt-dlp/issues/18158)) by [bashonly](https://github.com/bashonly)\n    - [Update 12 dependencies](https://github.com/yt-dlp/yt-dlp/commit/01e0f23ea7176349d62845f32a6e06a8974bfa27) ([#18099](https://github.com/yt-dlp/yt-dlp/issues/18099)) by [dlp-bot](https://github.com/dlp-bot)\n- **ci**\n    - [Bump zizmorcore/zizmor-action v0.8.1 => v0.9.2](https://github.com/yt-dlp/yt-dlp/commit/3345986010358b98f4f702db4ee530aa5d2fd9dc) ([#18098](https://github.com/yt-dlp/yt-dlp/issues/18098)) by [dlp-bot](https://github.com/dlp-bot)\n    - [Cleanup](https://github.com/yt-dlp/yt-dlp/commit/5c5fdc15fae8003466ec2e863474f098b8b68b9d) ([#18155](https://github.com/yt-dlp/yt-dlp/issues/18155)) by [bashonly](https://github.com/bashonly)\n    - [Remove CodeQL](https://github.com/yt-dlp/yt-dlp/commit/7793ef4fa16aa8b8e895f5319eabe3be53e1a6bc) ([#18105](https://github.com/yt-dlp/yt-dlp/issues/18105)) by [bashonly](https://github.com/bashonly)\n- **cleanup**\n    - [Deprecate `compat_etree_fromstring`](https://github.com/yt-dlp/yt-dlp/commit/9370822e3be8bbc60961722f1e75a3781095eca4) ([#17625](https://github.com/yt-dlp/yt-dlp/issues/17625)) by [doe1080](https://github.com/doe1080)\n    - [Simplify exception reraising](https://github.com/yt-dlp/yt-dlp/commit/3b969ea45e84a929b81bb1ffaf5f553016af155e) ([#17810](https://github.com/yt-dlp/yt-dlp/issues/17810)) by [doe1080](https://github.com/doe1080)\n- **docs**: [Add a security policy](https://github.com/yt-dlp/yt-dlp/commit/d72808cbcc05abf36a4090c07b5bcbc1e7eaae4e) ([#18145](https://github.com/yt-dlp/yt-dlp/issues/18145)) by [bashonly](https://github.com/bashonly)\n\n</details>\n"
+        },
         {
           "version": "2026.11.23",
           "name": "yt-dlp 2026.11.23",
@@ -19498,19 +19498,12 @@
           "releaseDate": "2025-09-23T06:54:15Z",
           "releaseUrl": "https://github.com/yt-dlp/yt-dlp/releases/tag/2025.09.23",
           "releaseNotes": "[![Installation](https://img.shields.io/badge/-Which%20file%20to%20download%3F-white.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp#installation \"Installation instructions\") [![Discord](https://img.shields.io/discord/807245652072857610?color=blue&labelColor=555555&label=&logo=discord&style=for-the-badge)](https://discord.gg/H5MNcFW63r \"Discord\") [![Donate](https://img.shields.io/badge/_-Donate-red.svg?logo=githubsponsors&labelColor=555555&style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/master/Maintainers.md#maintainers \"Donate\") [![Documentation](https://img.shields.io/badge/-Docs-brightgreen.svg?style=for-the-badge&logo=GitBook&labelColor=555555)](https://github.com/yt-dlp/yt-dlp/tree/2025.09.23#readme \"Documentation\") [![Nightly](https://img.shields.io/badge/Nightly%20builds-purple.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/latest \"Nightly builds\") [![Master](https://img.shields.io/badge/Master%20builds-lightblue.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp-master-builds/releases/latest \"Master builds\")\r\n\r\n#### A description of the various files is in the [README](https://github.com/yt-dlp/yt-dlp#release-files)\r\n\r\nThe PyInstaller-bundled executables are subject to the licenses described in [THIRD_PARTY_LICENSES.txt](https://github.com/yt-dlp/yt-dlp/blob/4429fd0450a3fbd5e89573e06533c1a0874fae42/THIRD_PARTY_LICENSES.txt)\r\n\r\n---\r\n\r\n#### Important changes\r\n- **Several options have been deprecated**\r\nIn order to simplify the codebase and reduce maintenance burden, various options have been deprecated. Please remove them from your commands/configurations. [Read more](https://github.com/yt-dlp/yt-dlp/issues/14198)\r\n\r\n<details><summary><h3>Changelog</h3></summary>\r\n\r\n\r\n#### Core changes\r\n- **compat**: [Add `compat_datetime_from_timestamp`](https://github.com/yt-dlp/yt-dlp/commit/6a763a55d8a93b2a964ecf7699248ad342485412) ([#11902](https://github.com/yt-dlp/yt-dlp/issues/11902)) by [pzhlkj6612](https://github.com/pzhlkj6612), [seproDev](https://github.com/seproDev)\r\n- **utils**\r\n    - `mimetype2ext`: [Recognize `vnd.dlna.mpeg-tts`](https://github.com/yt-dlp/yt-dlp/commit/98b6b0d339130e955f9d45ce67c0357c633c1627) ([#14388](https://github.com/yt-dlp/yt-dlp/issues/14388)) by [seproDev](https://github.com/seproDev)\r\n    - `random_user_agent`: [Bump versions](https://github.com/yt-dlp/yt-dlp/commit/f3829463c728a5b5e62b3fc157e71c99b26edac7) ([#14317](https://github.com/yt-dlp/yt-dlp/issues/14317)) by [seproDev](https://github.com/seproDev)\r\n\r\n#### Extractor changes\r\n- **10play**: [Fix extractor](https://github.com/yt-dlp/yt-dlp/commit/067062bb87ac057e453ce9efdac7ca117a6a7da0) ([#14242](https://github.com/yt-dlp/yt-dlp/issues/14242)) by [Sipherdrakon](https://github.com/Sipherdrakon)\r\n- **applepodcast**: [Fix extractor](https://github.com/yt-dlp/yt-dlp/commit/b2c01d0498653e0239c7226c5a7fcb614dd4dbc8) ([#14372](https://github.com/yt-dlp/yt-dlp/issues/14372)) by [seproDev](https://github.com/seproDev)\r\n- **loco**: [Fix extractor](https://github.com/yt-dlp/yt-dlp/commit/f5cb721185e8725cf4eb4080e86aa9aa73ef25b3) ([#14256](https://github.com/yt-dlp/yt-dlp/issues/14256)) by [seproDev](https://github.com/seproDev)\r\n- **mitele**: [Remove extractor](https://github.com/yt-dlp/yt-dlp/commit/820c6e244571557fcfc127d4b3680e2d07c04dca) ([#14348](https://github.com/yt-dlp/yt-dlp/issues/14348)) by [bashonly](https://github.com/bashonly)\r\n- **newspicks**: [Warn when only preview is available](https://github.com/yt-dlp/yt-dlp/commit/9def9a4b0e958285e055eb350e5dd43b5c423336) ([#14197](https://github.com/yt-dlp/yt-dlp/issues/14197)) by [doe1080](https://github.com/doe1080)\r\n- **onsen**: [Add extractor](https://github.com/yt-dlp/yt-dlp/commit/17bfaa53edf5c52fce73cf0cef4592f929c2462d) ([#10971](https://github.com/yt-dlp/yt-dlp/issues/10971)) by [doe1080](https://github.com/doe1080)\r\n- **pixivsketch**: [Remove extractors](https://github.com/yt-dlp/yt-dlp/commit/3d9a88bd8ef149d781c7e569e48e61551eda395e) ([#14196](https://github.com/yt-dlp/yt-dlp/issues/14196)) by [doe1080](https://github.com/doe1080)\r\n- **smotrim**: [Rework extractors](https://github.com/yt-dlp/yt-dlp/commit/8cb037c0b06c2815080f87d61ea2e95c412785fc) ([#14200](https://github.com/yt-dlp/yt-dlp/issues/14200)) by [doe1080](https://github.com/doe1080), [swayll](https://github.com/swayll)\r\n- **telecinco**: [Support browser impersonation](https://github.com/yt-dlp/yt-dlp/commit/e123a48f1155703d8709a4221a42bd45c0a2b3ce) ([#14351](https://github.com/yt-dlp/yt-dlp/issues/14351)) by [bashonly](https://github.com/bashonly)\r\n- **tiktok**: live: [Fix room ID extraction](https://github.com/yt-dlp/yt-dlp/commit/5c1abcdc49b9d23e1dcb77b95d063cf2bf93e352) ([#14287](https://github.com/yt-dlp/yt-dlp/issues/14287)) by [bashonly](https://github.com/bashonly)\r\n- **ttinglive**: [Adapt FlexTV extractor to new domain](https://github.com/yt-dlp/yt-dlp/commit/4bc19adc8798e7564513898cf34adc432c6c5709) ([#14375](https://github.com/yt-dlp/yt-dlp/issues/14375)) by [seproDev](https://github.com/seproDev)\r\n- **tunein**: [Fix extractors](https://github.com/yt-dlp/yt-dlp/commit/7d9e48b22a780c2e8d2d2d68940d49fd2029ab70) ([#13981](https://github.com/yt-dlp/yt-dlp/issues/13981)) by [doe1080](https://github.com/doe1080)\r\n- **twitch**: clips: [Fix extractor](https://github.com/yt-dlp/yt-dlp/commit/f8750504c2f71b54586fb857d60dce4e354a13ea) ([#14397](https://github.com/yt-dlp/yt-dlp/issues/14397)) by [seproDev](https://github.com/seproDev)\r\n- **vimeo**: [Fix login error handling](https://github.com/yt-dlp/yt-dlp/commit/679587dac7cd011a1472255e1f06efb017ba91b6) ([#14280](https://github.com/yt-dlp/yt-dlp/issues/14280)) by [bashonly](https://github.com/bashonly)\r\n- **vk**\r\n    - [Support vksport URLs](https://github.com/yt-dlp/yt-dlp/commit/b81e9272dce5844e8fba371cb4b4fd95ad3ed819) ([#14341](https://github.com/yt-dlp/yt-dlp/issues/14341)) by [seproDev](https://github.com/seproDev)\r\n    - uservideos: [Support alternate URL format](https://github.com/yt-dlp/yt-dlp/commit/bf5d18016b03a3f2fd5d3494d9efe85d3f8beeac) ([#14376](https://github.com/yt-dlp/yt-dlp/issues/14376)) by [seproDev](https://github.com/seproDev)\r\n- **xhamster**: [Fix extractor](https://github.com/yt-dlp/yt-dlp/commit/a1c98226a4e869a34cc764a9dcf7a4558516308e) ([#14286](https://github.com/yt-dlp/yt-dlp/issues/14286)) by [nicolaasjan](https://github.com/nicolaasjan), [willsmillie](https://github.com/willsmillie) (With fixes in [677997d](https://github.com/yt-dlp/yt-dlp/commit/677997d84eaec0037397f7d935386daa3025b004) by [arand](https://github.com/arand), [thegymguy](https://github.com/thegymguy))\r\n- **youtube**: [Force player `0004de42`](https://github.com/yt-dlp/yt-dlp/commit/7f5d9f8543d19590eeec9473d54fa00151afa78a) ([#14398](https://github.com/yt-dlp/yt-dlp/issues/14398)) by [seproDev](https://github.com/seproDev)\r\n\r\n#### Misc. changes\r\n- **build**\r\n    - [Fix cache warmer](https://github.com/yt-dlp/yt-dlp/commit/8597a4331e8535a246d777bb8397bdcab251766c) ([#14261](https://github.com/yt-dlp/yt-dlp/issues/14261)) by [bashonly](https://github.com/bashonly)\r\n    - [Post-release workflow cleanup](https://github.com/yt-dlp/yt-dlp/commit/cd94e7004036e0149d7d3fa236c7dd44cf460788) ([#14250](https://github.com/yt-dlp/yt-dlp/issues/14250)) by [bashonly](https://github.com/bashonly)\r\n    - [Refactor Linux build jobs](https://github.com/yt-dlp/yt-dlp/commit/e2d37bcc8e84be9ce0f67fc24cb830c13963d10f) ([#14275](https://github.com/yt-dlp/yt-dlp/issues/14275)) by [bashonly](https://github.com/bashonly)\r\n    - [Use PyInstaller 6.16 for Windows](https://github.com/yt-dlp/yt-dlp/commit/df4b4e8ccf3385be6d2ad65465a0704c223dfdfb) ([#14318](https://github.com/yt-dlp/yt-dlp/issues/14318)) by [bashonly](https://github.com/bashonly)\r\n    - [Use SPDX license identifier](https://github.com/yt-dlp/yt-dlp/commit/48a214bef4bfd5984362d3d24b09dce50ba449ea) ([#14260](https://github.com/yt-dlp/yt-dlp/issues/14260)) by [cdce8p](https://github.com/cdce8p)\r\n    - [Use new PyInstaller builds for Windows](https://github.com/yt-dlp/yt-dlp/commit/c8ede5f34d6c95c442b936bb01ecbcb724aefdef) ([#14273](https://github.com/yt-dlp/yt-dlp/issues/14273)) by [bashonly](https://github.com/bashonly)\r\n- **ci**\r\n    - [Bump actions/setup-python to v6](https://github.com/yt-dlp/yt-dlp/commit/22ea0688ed6bcdbe4c51401a84239cda3decfc9c) ([#14282](https://github.com/yt-dlp/yt-dlp/issues/14282)) by [bashonly](https://github.com/bashonly)\r\n    - [Improve workflow checks](https://github.com/yt-dlp/yt-dlp/commit/ae3923b6b23bc62115be55510d6b5842f7a46b5f) ([#14316](https://github.com/yt-dlp/yt-dlp/issues/14316)) by [bashonly](https://github.com/bashonly)\r\n    - [Test and lint workflows](https://github.com/yt-dlp/yt-dlp/commit/7c9b10ebc83907d37f9f65ea9d4bd6f5e3bd1371) ([#14249](https://github.com/yt-dlp/yt-dlp/issues/14249)) by [bashonly](https://github.com/bashonly)\r\n    - [Test with Python 3.14](https://github.com/yt-dlp/yt-dlp/commit/83b8409366d0f9554eaeae56394b244dab64a2cb) ([#13468](https://github.com/yt-dlp/yt-dlp/issues/13468)) by [bashonly](https://github.com/bashonly)\r\n- **cleanup**\r\n    - [Bump ruff to 0.13.x](https://github.com/yt-dlp/yt-dlp/commit/ba8044685537e8e14adc6826fb4d730856fd2e2b) ([#14293](https://github.com/yt-dlp/yt-dlp/issues/14293)) by [bashonly](https://github.com/bashonly)\r\n    - [Deprecate various options](https://github.com/yt-dlp/yt-dlp/commit/08d78996831bd8e1e3c2592d740c3def00bbf548) ([#13821](https://github.com/yt-dlp/yt-dlp/issues/13821)) by [seproDev](https://github.com/seproDev)\r\n    - [Remove broken extractors](https://github.com/yt-dlp/yt-dlp/commit/65e90aea29cf3bfc9d1ae3e009fbf9a8db3a23c9) ([#14305](https://github.com/yt-dlp/yt-dlp/issues/14305)) by [bashonly](https://github.com/bashonly)\r\n    - [Remove setup.cfg](https://github.com/yt-dlp/yt-dlp/commit/eb4b3a5fc7765a6cd0370ca44ccee0d7d5111dd7) ([#14314](https://github.com/yt-dlp/yt-dlp/issues/14314)) by [seproDev](https://github.com/seproDev) (With fixes in [8ab262c](https://github.com/yt-dlp/yt-dlp/commit/8ab262c66bd3e1d8874fb2d070068ba1f0d48f16) by [bashonly](https://github.com/bashonly))\r\n    - Miscellaneous: [2e81e29](https://github.com/yt-dlp/yt-dlp/commit/2e81e298cdce23afadb06a95836284acb38f7018) by [bashonly](https://github.com/bashonly), [doe1080](https://github.com/doe1080), [seproDev](https://github.com/seproDev)\r\n- **docs**\r\n    - [Clarify license of PyInstaller-bundled executables](https://github.com/yt-dlp/yt-dlp/commit/e6e6b512141e66b1b36058966804fe59c02a2b4d) ([#14257](https://github.com/yt-dlp/yt-dlp/issues/14257)) by [seproDev](https://github.com/seproDev)\r\n    - [Establish AI/LLM contribution policy](https://github.com/yt-dlp/yt-dlp/commit/8821682f15af59047bc1f92724ef8a9ba30d6f7e) ([#14194](https://github.com/yt-dlp/yt-dlp/issues/14194)) by [bashonly](https://github.com/bashonly), [seproDev](https://github.com/seproDev)\r\n- **test**: utils: [Fix `sanitize_path` test for Windows CPython 3.11](https://github.com/yt-dlp/yt-dlp/commit/a183837ec8bb5e28fe6eb3a9d77ea2d0d7a106bd) ([#13878](https://github.com/yt-dlp/yt-dlp/issues/13878)) by [Grub4K](https://github.com/Grub4K)\r\n\r\n</details>\r\n"
-        },
-        {
-          "version": "2025.09.05",
-          "name": "yt-dlp 2025.09.05",
-          "releaseDate": "2025-09-05T23:06:02Z",
-          "releaseUrl": "https://github.com/yt-dlp/yt-dlp/releases/tag/2025.09.05",
-          "releaseNotes": "[![Installation](https://img.shields.io/badge/-Which%20file%20to%20download%3F-white.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp#installation \"Installation instructions\") [![Discord](https://img.shields.io/discord/807245652072857610?color=blue&labelColor=555555&label=&logo=discord&style=for-the-badge)](https://discord.gg/H5MNcFW63r \"Discord\") [![Donate](https://img.shields.io/badge/_-Donate-red.svg?logo=githubsponsors&labelColor=555555&style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/master/Collaborators.md#collaborators \"Donate\") [![Documentation](https://img.shields.io/badge/-Docs-brightgreen.svg?style=for-the-badge&logo=GitBook&labelColor=555555)](https://github.com/yt-dlp/yt-dlp/tree/2025.09.05#readme \"Documentation\") [![Nightly](https://img.shields.io/badge/Nightly%20builds-purple.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/latest \"Nightly builds\") [![Master](https://img.shields.io/badge/Master%20builds-lightblue.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp-master-builds/releases/latest \"Master builds\")\n\n#### A description of the various files is in the [README](https://github.com/yt-dlp/yt-dlp#release-files)\n---\n\n<details><summary><h3>Changelog</h3></summary>\n\n\n#### Core changes\n- [Fix `--id` deprecation warning](https://github.com/yt-dlp/yt-dlp/commit/76bb46002c9a9655f2b1d29d4840e75e79037cfa) ([#14190](https://github.com/yt-dlp/yt-dlp/issues/14190)) by [seproDev](https://github.com/seproDev)\n\n#### Extractor changes\n- **charlierose**: [Fix extractor](https://github.com/yt-dlp/yt-dlp/commit/603acdff07f0226088916886002d2ad8309ff9d3) ([#14231](https://github.com/yt-dlp/yt-dlp/issues/14231)) by [gitchasing](https://github.com/gitchasing)\n- **googledrive**: [Fix subtitles extraction](https://github.com/yt-dlp/yt-dlp/commit/18fe696df9d60804a8f5cb8cd74f38111d6eb711) ([#14139](https://github.com/yt-dlp/yt-dlp/issues/14139)) by [zakaryan2004](https://github.com/zakaryan2004)\n- **itvbtcc**: [Fix extractor](https://github.com/yt-dlp/yt-dlp/commit/0b51005b4819e7cea222fcbaf8e60391db4f732c) ([#14161](https://github.com/yt-dlp/yt-dlp/issues/14161)) by [garret1317](https://github.com/garret1317)\n- **kick**: vod: [Support ongoing livestream VODs](https://github.com/yt-dlp/yt-dlp/commit/1e28f6bf743627b909135bb9a88537ad2deccaf0) ([#14154](https://github.com/yt-dlp/yt-dlp/issues/14154)) by [InvalidUsernameException](https://github.com/InvalidUsernameException)\n- **lrt**: [Fix extractors](https://github.com/yt-dlp/yt-dlp/commit/ed24640943872c4cf30d7cc4601bec87b50ba03c) ([#14193](https://github.com/yt-dlp/yt-dlp/issues/14193)) by [seproDev](https://github.com/seproDev)\n- **tver**: [Extract more metadata](https://github.com/yt-dlp/yt-dlp/commit/223baa81f6637dcdef108f817180d8d1ae9fa213) ([#14165](https://github.com/yt-dlp/yt-dlp/issues/14165)) by [arabcoders](https://github.com/arabcoders)\n- **vevo**: [Restore extractors](https://github.com/yt-dlp/yt-dlp/commit/d925e92b710153d0d51d030f115b3c87226bc0f0) ([#14203](https://github.com/yt-dlp/yt-dlp/issues/14203)) by [seproDev](https://github.com/seproDev)\n\n#### Misc. changes\n- **build**: [Overhaul Linux builds and refactor release workflow](https://github.com/yt-dlp/yt-dlp/commit/50136eeeb3767289b236f140b759f23b39b00888) ([#13997](https://github.com/yt-dlp/yt-dlp/issues/13997)) by [bashonly](https://github.com/bashonly)\n\n</details>\n"
         }
       ]
     },
     "anki": {
       "name": "Anki",
-      "lastFetch": "2026-12-05T15:51:17.399Z",
+      "lastFetch": "2026-12-06T15:53:17.780Z",
       "sourceUrl": "https://api.github.com/repos/ankitects/anki/releases",
       "releases": [
         {
@@ -19669,7 +19662,7 @@
     },
     "celestia": {
       "name": "Celestia",
-      "lastFetch": "2026-12-05T15:51:18.911Z",
+      "lastFetch": "2026-12-06T15:53:19.491Z",
       "sourceUrl": "https://api.github.com/repos/CelestiaProject/Celestia/releases",
       "releases": [
         {
@@ -19717,7 +19710,7 @@
     },
     "dosbox-staging": {
       "name": "DOSBox Staging",
-      "lastFetch": "2026-12-05T15:51:19.550Z",
+      "lastFetch": "2026-12-06T15:53:20.060Z",
       "sourceUrl": "https://api.github.com/repos/dosbox-staging/dosbox-staging/releases",
       "releases": [
         {
@@ -19864,7 +19857,7 @@
     },
     "freenet": {
       "name": "Freenet",
-      "lastFetch": "2026-12-05T15:51:20.453Z",
+      "lastFetch": "2026-12-06T15:53:21.166Z",
       "sourceUrl": "https://api.github.com/repos/freenet/fred/releases",
       "releases": [
         {
@@ -20011,7 +20004,7 @@
     },
     "freeplane": {
       "name": "Freeplane",
-      "lastFetch": "2026-12-05T15:51:21.074Z",
+      "lastFetch": "2026-12-06T15:53:21.938Z",
       "sourceUrl": "https://api.github.com/repos/freeplane/freeplane/releases",
       "releases": [
         {
@@ -20102,7 +20095,7 @@
     },
     "ipfs-kubo": {
       "name": "IPFS (Kubo)",
-      "lastFetch": "2026-12-05T15:51:24.845Z",
+      "lastFetch": "2026-12-06T15:53:24.493Z",
       "sourceUrl": "https://api.github.com/repos/ipfs/kubo/releases",
       "releases": [
         {
@@ -20249,7 +20242,7 @@
     },
     "mame": {
       "name": "MAME",
-      "lastFetch": "2026-12-05T15:51:25.488Z",
+      "lastFetch": "2026-12-06T15:53:25.274Z",
       "sourceUrl": "https://api.github.com/repos/mamedev/mame/releases",
       "releases": [
         {
@@ -20396,7 +20389,7 @@
     },
     "manyverse": {
       "name": "Manyverse",
-      "lastFetch": "2026-12-05T15:51:25.923Z",
+      "lastFetch": "2026-12-06T15:53:25.747Z",
       "sourceUrl": "https://api.github.com/repos/staltz/manyverse/releases",
       "releases": [
         {
@@ -20543,7 +20536,7 @@
     },
     "mgba": {
       "name": "mGBA",
-      "lastFetch": "2026-12-05T15:51:26.384Z",
+      "lastFetch": "2026-12-06T15:53:26.260Z",
       "sourceUrl": "https://api.github.com/repos/mgba-emu/mgba/releases",
       "releases": [
         {
@@ -20690,7 +20683,7 @@
     },
     "openmw": {
       "name": "OpenMW",
-      "lastFetch": "2026-12-05T15:51:26.908Z",
+      "lastFetch": "2026-12-06T15:53:26.821Z",
       "sourceUrl": "https://api.github.com/repos/OpenMW/openmw/releases",
       "releases": [
         {
@@ -20837,7 +20830,7 @@
     },
     "openra": {
       "name": "OpenRA",
-      "lastFetch": "2026-12-05T15:51:27.669Z",
+      "lastFetch": "2026-12-06T15:53:27.666Z",
       "sourceUrl": "https://api.github.com/repos/OpenRA/OpenRA/releases",
       "releases": [
         {
@@ -20984,7 +20977,7 @@
     },
     "openttd": {
       "name": "OpenTTD",
-      "lastFetch": "2026-12-05T15:51:28.083Z",
+      "lastFetch": "2026-12-06T15:53:28.040Z",
       "sourceUrl": "https://api.github.com/repos/OpenTTD/OpenTTD/releases",
       "releases": [
         {
@@ -21137,7 +21130,7 @@
     },
     "ppsspp": {
       "name": "PPSSPP",
-      "lastFetch": "2026-12-05T15:51:29.179Z",
+      "lastFetch": "2026-12-06T15:53:29.117Z",
       "sourceUrl": "https://api.github.com/repos/hrydgard/ppsspp/releases",
       "releases": [
         {
@@ -21284,7 +21277,7 @@
     },
     "scummvm": {
       "name": "ScummVM",
-      "lastFetch": "2026-12-05T15:51:29.513Z",
+      "lastFetch": "2026-12-06T15:53:29.427Z",
       "sourceUrl": "https://api.github.com/repos/scummvm/scummvm/releases",
       "releases": [
         {
@@ -21396,7 +21389,7 @@
     },
     "stellarium": {
       "name": "Stellarium",
-      "lastFetch": "2026-12-05T15:51:30.322Z",
+      "lastFetch": "2026-12-06T15:53:30.233Z",
       "sourceUrl": "https://api.github.com/repos/Stellarium/stellarium/releases",
       "releases": [
         {
@@ -21543,7 +21536,7 @@
     },
     "supertuxkart": {
       "name": "SuperTuxKart",
-      "lastFetch": "2026-12-05T15:51:30.846Z",
+      "lastFetch": "2026-12-06T15:53:30.747Z",
       "sourceUrl": "https://api.github.com/repos/supertuxkart/stk-code/releases",
       "releases": [
         {
@@ -21606,7 +21599,7 @@
     },
     "adaway": {
       "name": "AdAway",
-      "lastFetch": "2026-12-05T15:51:31.174Z",
+      "lastFetch": "2026-12-06T15:53:31.086Z",
       "sourceUrl": "https://api.github.com/repos/AdAway/AdAway/releases",
       "releases": [
         {
@@ -21753,7 +21746,7 @@
     },
     "aniyomi": {
       "name": "Aniyomi",
-      "lastFetch": "2026-12-05T15:51:31.745Z",
+      "lastFetch": "2026-12-06T15:53:31.950Z",
       "sourceUrl": "https://api.github.com/repos/jmir1/aniyomi/releases",
       "releases": [
         {
@@ -21900,7 +21893,7 @@
     },
     "ankidroid": {
       "name": "AnkiDroid",
-      "lastFetch": "2026-12-05T15:51:32.488Z",
+      "lastFetch": "2026-12-06T15:53:32.769Z",
       "sourceUrl": "https://api.github.com/repos/ankidroid/Anki-Android/releases",
       "releases": [
         {
@@ -22019,7 +22012,7 @@
     },
     "antennapod": {
       "name": "AntennaPod",
-      "lastFetch": "2026-12-05T15:51:32.778Z",
+      "lastFetch": "2026-12-06T15:53:33.199Z",
       "sourceUrl": "https://api.github.com/repos/AntennaPod/AntennaPod/releases",
       "releases": [
         {
@@ -22166,7 +22159,7 @@
     },
     "audiobookshelf": {
       "name": "Audiobookshelf",
-      "lastFetch": "2026-12-05T15:51:33.118Z",
+      "lastFetch": "2026-12-06T15:53:33.635Z",
       "sourceUrl": "https://api.github.com/repos/advplyr/audiobookshelf/releases",
       "releases": [
         {
@@ -22313,7 +22306,7 @@
     },
     "blokada": {
       "name": "Blokada",
-      "lastFetch": "2026-12-05T15:51:33.345Z",
+      "lastFetch": "2026-12-06T15:53:33.873Z",
       "sourceUrl": "https://api.github.com/repos/blokadaorg/blokada/releases",
       "releases": [
         {
@@ -22341,7 +22334,7 @@
     },
     "davx5": {
       "name": "DAVx5",
-      "lastFetch": "2026-12-05T15:51:33.896Z",
+      "lastFetch": "2026-12-06T15:53:34.393Z",
       "sourceUrl": "https://api.github.com/repos/bitfireAT/davx5-ose/releases",
       "releases": [
         {
@@ -22488,7 +22481,7 @@
     },
     "f-droid": {
       "name": "F-Droid",
-      "lastFetch": "2026-12-05T15:51:34.208Z",
+      "lastFetch": "2026-12-06T15:53:34.674Z",
       "sourceUrl": "https://gitlab.com/api/v4/projects/fdroid%2Ffdroidclient/releases",
       "releases": [
         {
@@ -22537,7 +22530,7 @@
     },
     "kiss-launcher": {
       "name": "KISS Launcher",
-      "lastFetch": "2026-12-05T15:51:34.541Z",
+      "lastFetch": "2026-12-06T15:53:35.098Z",
       "sourceUrl": "https://api.github.com/repos/Neamar/KISS/releases",
       "releases": [
         {
@@ -22684,7 +22677,7 @@
     },
     "libre-tube": {
       "name": "LibreTube",
-      "lastFetch": "2026-12-05T15:51:35.012Z",
+      "lastFetch": "2026-12-06T15:53:35.657Z",
       "sourceUrl": "https://api.github.com/repos/libre-tube/LibreTube/releases",
       "releases": [
         {
@@ -22831,7 +22824,7 @@
     },
     "loop-habit-tracker": {
       "name": "Loop Habit Tracker",
-      "lastFetch": "2026-12-05T15:51:35.306Z",
+      "lastFetch": "2026-12-06T15:53:35.978Z",
       "sourceUrl": "https://api.github.com/repos/iSoron/uhabits/releases",
       "releases": [
         {
@@ -22978,7 +22971,7 @@
     },
     "markor": {
       "name": "Markor",
-      "lastFetch": "2026-12-05T15:51:35.636Z",
+      "lastFetch": "2026-12-06T15:53:36.391Z",
       "sourceUrl": "https://api.github.com/repos/gsantner/markor/releases",
       "releases": [
         {
@@ -23125,7 +23118,7 @@
     },
     "netguard": {
       "name": "NetGuard",
-      "lastFetch": "2026-12-05T15:51:35.957Z",
+      "lastFetch": "2026-12-06T15:53:36.690Z",
       "sourceUrl": "https://api.github.com/repos/M66B/NetGuard/releases",
       "releases": [
         {
@@ -23272,7 +23265,7 @@
     },
     "opentracks": {
       "name": "OpenTracks",
-      "lastFetch": "2026-12-05T15:51:36.307Z",
+      "lastFetch": "2026-12-06T15:53:37.084Z",
       "sourceUrl": "https://api.github.com/repos/OpenTracksApp/OpenTracks/releases",
       "releases": [
         {
@@ -23419,7 +23412,7 @@
     },
     "orbot": {
       "name": "Orbot",
-      "lastFetch": "2026-12-05T15:51:37.099Z",
+      "lastFetch": "2026-12-06T15:53:37.919Z",
       "sourceUrl": "https://api.github.com/repos/guardianproject/orbot/releases",
       "releases": [
         {
@@ -23566,7 +23559,7 @@
     },
     "organic-maps": {
       "name": "Organic Maps",
-      "lastFetch": "2026-12-05T15:51:37.728Z",
+      "lastFetch": "2026-12-06T15:53:38.563Z",
       "sourceUrl": "https://api.github.com/repos/organicmaps/organicmaps/releases",
       "releases": [
         {
@@ -23713,7 +23706,7 @@
     },
     "orgzly": {
       "name": "Orgzly",
-      "lastFetch": "2026-12-05T15:51:38.121Z",
+      "lastFetch": "2026-12-06T15:53:39.031Z",
       "sourceUrl": "https://api.github.com/repos/orgzly/orgzly-android/releases",
       "releases": [
         {
@@ -23860,7 +23853,7 @@
     },
     "seal": {
       "name": "Seal",
-      "lastFetch": "2026-12-05T15:51:38.549Z",
+      "lastFetch": "2026-12-06T15:53:39.533Z",
       "sourceUrl": "https://api.github.com/repos/JunkFood02/Seal/releases",
       "releases": [
         {
@@ -24007,7 +24000,7 @@
     },
     "shelter": {
       "name": "Shelter",
-      "lastFetch": "2026-12-05T15:51:38.785Z",
+      "lastFetch": "2026-12-06T15:53:39.777Z",
       "sourceUrl": "https://api.github.com/repos/PeterCxy/Shelter/releases",
       "releases": [
         {
@@ -24021,7 +24014,7 @@
     },
     "spotube": {
       "name": "Spotube",
-      "lastFetch": "2026-12-05T15:51:39.577Z",
+      "lastFetch": "2026-12-06T15:53:40.668Z",
       "sourceUrl": "https://api.github.com/repos/KRTirtho/spotube/releases",
       "releases": [
         {
@@ -24168,7 +24161,7 @@
     },
     "bookstack": {
       "name": "BookStack",
-      "lastFetch": "2026-12-05T15:51:40.396Z",
+      "lastFetch": "2026-12-06T15:53:41.557Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/BookStack/BookStack/releases",
       "releases": [
         {
@@ -24315,7 +24308,7 @@
     },
     "calibre": {
       "name": "calibre",
-      "lastFetch": "2026-12-05T15:51:40.694Z",
+      "lastFetch": "2026-12-06T15:53:41.918Z",
       "sourceUrl": "https://api.github.com/repos/kovidgoyal/calibre/releases",
       "releases": [
         {
@@ -24462,7 +24455,7 @@
     },
     "cherrytree": {
       "name": "CherryTree",
-      "lastFetch": "2026-12-05T15:51:41.181Z",
+      "lastFetch": "2026-12-06T15:53:42.396Z",
       "sourceUrl": "https://api.github.com/repos/giuspen/cherrytree/releases",
       "releases": [
         {
@@ -24609,7 +24602,7 @@
     },
     "etherpad": {
       "name": "Etherpad",
-      "lastFetch": "2026-12-05T15:51:41.895Z",
+      "lastFetch": "2026-12-06T15:53:43.260Z",
       "sourceUrl": "https://api.github.com/repos/ether/etherpad-lite/releases",
       "releases": [
         {
@@ -24756,7 +24749,7 @@
     },
     "ghost": {
       "name": "Ghost",
-      "lastFetch": "2026-12-05T15:51:42.266Z",
+      "lastFetch": "2026-12-06T15:53:43.778Z",
       "sourceUrl": "https://api.github.com/repos/TryGhost/Ghost/releases",
       "releases": [
         {
@@ -24903,7 +24896,7 @@
     },
     "hedgedoc": {
       "name": "HedgeDoc",
-      "lastFetch": "2026-12-05T15:51:42.603Z",
+      "lastFetch": "2026-12-06T15:53:44.125Z",
       "sourceUrl": "https://api.github.com/repos/hedgedoc/hedgedoc/releases",
       "releases": [
         {
@@ -25050,7 +25043,7 @@
     },
     "jabref": {
       "name": "JabRef",
-      "lastFetch": "2026-12-05T15:51:43.199Z",
+      "lastFetch": "2026-12-06T15:53:44.781Z",
       "sourceUrl": "https://api.github.com/repos/JabRef/jabref/releases",
       "releases": [
         {
@@ -25197,7 +25190,7 @@
     },
     "joplin": {
       "name": "Joplin",
-      "lastFetch": "2026-12-05T15:51:44.306Z",
+      "lastFetch": "2026-12-06T15:53:45.950Z",
       "sourceUrl": "https://api.github.com/repos/laurent22/joplin/releases",
       "releases": [
         {
@@ -25344,7 +25337,7 @@
     },
     "libreoffice": {
       "name": "LibreOffice",
-      "lastFetch": "2026-12-05T15:51:45.229Z",
+      "lastFetch": "2026-12-06T15:53:47.177Z",
       "sourceUrl": "https://download.documentfoundation.org/libreoffice/stable/",
       "releases": [
         {
@@ -25379,7 +25372,7 @@
     },
     "logseq": {
       "name": "Logseq",
-      "lastFetch": "2026-12-05T15:51:46.488Z",
+      "lastFetch": "2026-12-06T15:53:48.329Z",
       "sourceUrl": "https://api.github.com/repos/logseq/logseq/releases",
       "releases": [
         {
@@ -25526,7 +25519,7 @@
     },
     "marktext": {
       "name": "MarkText",
-      "lastFetch": "2026-12-05T15:51:47.537Z",
+      "lastFetch": "2026-12-06T15:53:49.194Z",
       "sourceUrl": "https://api.github.com/repos/marktext/marktext/releases",
       "releases": [
         {
@@ -25679,7 +25672,7 @@
     },
     "pandoc": {
       "name": "pandoc",
-      "lastFetch": "2026-12-05T15:51:48.674Z",
+      "lastFetch": "2026-12-06T15:53:50.500Z",
       "sourceUrl": "https://api.github.com/repos/jgm/pandoc/releases",
       "releases": [
         {
@@ -25826,7 +25819,7 @@
     },
     "pdfarranger": {
       "name": "PDF Arranger",
-      "lastFetch": "2026-12-05T15:51:49.043Z",
+      "lastFetch": "2026-12-06T15:53:50.848Z",
       "sourceUrl": "https://api.github.com/repos/pdfarranger/pdfarranger/releases",
       "releases": [
         {
@@ -25973,7 +25966,7 @@
     },
     "pdfsam": {
       "name": "PDFsam",
-      "lastFetch": "2026-12-05T15:51:49.802Z",
+      "lastFetch": "2026-12-06T15:53:52.299Z",
       "sourceUrl": "https://api.github.com/repos/torakiki/pdfsam/releases",
       "releases": [
         {
@@ -26120,7 +26113,7 @@
     },
     "simplenote": {
       "name": "Simplenote",
-      "lastFetch": "2026-12-05T15:51:51.305Z",
+      "lastFetch": "2026-12-06T15:53:54.025Z",
       "sourceUrl": "https://api.github.com/repos/Automattic/simplenote-electron/releases",
       "releases": [
         {
@@ -26267,7 +26260,7 @@
     },
     "stirling-pdf": {
       "name": "Stirling-PDF",
-      "lastFetch": "2026-12-05T15:51:52.283Z",
+      "lastFetch": "2026-12-06T15:53:55.037Z",
       "sourceUrl": "https://api.github.com/repos/Stirling-Tools/Stirling-PDF/releases",
       "releases": [
         {
@@ -26414,7 +26407,7 @@
     },
     "trilium": {
       "name": "Trilium Notes",
-      "lastFetch": "2026-12-05T15:51:53.358Z",
+      "lastFetch": "2026-12-06T15:53:56.461Z",
       "sourceUrl": "https://api.github.com/repos/zadam/trilium/releases",
       "releases": [
         {
@@ -26561,7 +26554,7 @@
     },
     "xournalpp": {
       "name": "Xournal++",
-      "lastFetch": "2026-12-05T15:51:53.922Z",
+      "lastFetch": "2026-12-06T15:53:57.035Z",
       "sourceUrl": "https://api.github.com/repos/xournalpp/xournalpp/releases",
       "releases": [
         {
@@ -26714,7 +26707,7 @@
     },
     "etcher": {
       "name": "balenaEtcher",
-      "lastFetch": "2026-12-05T15:51:55.136Z",
+      "lastFetch": "2026-12-06T15:53:58.499Z",
       "sourceUrl": "https://api.github.com/repos/balena-io/etcher/releases",
       "releases": [
         {
@@ -26854,7 +26847,7 @@
     },
     "bedrock-linux": {
       "name": "Bedrock Linux",
-      "lastFetch": "2026-12-05T15:51:55.882Z",
+      "lastFetch": "2026-12-06T15:53:59.375Z",
       "sourceUrl": "https://api.github.com/repos/bedrocklinux/bedrocklinux-userland/releases",
       "releases": [
         {
@@ -27001,7 +26994,7 @@
     },
     "dietpi": {
       "name": "DietPi",
-      "lastFetch": "2026-12-05T15:51:56.164Z",
+      "lastFetch": "2026-12-06T15:53:59.679Z",
       "sourceUrl": "https://api.github.com/repos/MichaIng/DietPi/releases",
       "releases": [
         {
@@ -27140,7 +27133,7 @@
     },
     "elementary-os": {
       "name": "elementary OS",
-      "lastFetch": "2026-12-05T15:51:56.600Z",
+      "lastFetch": "2026-12-06T15:54:00.190Z",
       "sourceUrl": "https://api.github.com/repos/elementary/os/releases",
       "releases": [
         {
@@ -27293,7 +27286,7 @@
     },
     "libreelec": {
       "name": "LibreELEC",
-      "lastFetch": "2026-12-05T15:51:57.138Z",
+      "lastFetch": "2026-12-06T15:54:00.875Z",
       "sourceUrl": "https://api.github.com/repos/LibreELEC/LibreELEC.tv/releases",
       "releases": [
         {
@@ -27446,7 +27439,7 @@
     },
     "openwrt": {
       "name": "OpenWrt",
-      "lastFetch": "2026-12-05T15:51:57.732Z",
+      "lastFetch": "2026-12-06T15:54:01.454Z",
       "sourceUrl": "https://api.github.com/repos/openwrt/openwrt/releases",
       "releases": [
         {
@@ -27605,42 +27598,42 @@
     },
     "puppy-linux": {
       "name": "Puppy Linux",
-      "lastFetch": "2026-12-05T15:51:58.367Z",
+      "lastFetch": "2026-12-06T15:54:02.205Z",
       "sourceUrl": "https://api.github.com/repos/puppylinux-woof-CE/woof-CE/releases",
       "releases": [
         {
-          "version": "Puppy-Kernel-6.18-x86-usrmerge/release-261202",
-          "name": "Puppy-Kernels-6.18-x86-usrmerge",
-          "releaseDate": "2026-12-02T06:50:02Z",
-          "releaseUrl": "https://github.com/puppylinux-woof-CE/woof-CE/releases/tag/Puppy-Kernel-6.18-x86-usrmerge/release-261202",
-          "releaseNotes": ""
-        },
-        {
-          "version": "Puppy-Kernel-6.18-x86_64/release-261202",
-          "name": "Puppy-Kernels-6.18-x86_64",
-          "releaseDate": "2026-12-02T06:50:00Z",
-          "releaseUrl": "https://github.com/puppylinux-woof-CE/woof-CE/releases/tag/Puppy-Kernel-6.18-x86_64/release-261202",
-          "releaseNotes": ""
-        },
-        {
-          "version": "Puppy-Kernel-6.18-x86_64-usrmerge/release-261202",
+          "version": "Puppy-Kernel-6.18-x86_64-usrmerge/release-261206",
           "name": "Puppy-Kernels-6.18-x86_64-usrmerge",
-          "releaseDate": "2026-12-02T06:49:57Z",
-          "releaseUrl": "https://github.com/puppylinux-woof-CE/woof-CE/releases/tag/Puppy-Kernel-6.18-x86_64-usrmerge/release-261202",
+          "releaseDate": "2026-12-06T12:02:33Z",
+          "releaseUrl": "https://github.com/puppylinux-woof-CE/woof-CE/releases/tag/Puppy-Kernel-6.18-x86_64-usrmerge/release-261206",
           "releaseNotes": ""
         },
         {
-          "version": "Puppy-Kernel-6.18-x86/release-261202",
+          "version": "Puppy-Kernel-6.18-x86_64/release-261206",
+          "name": "Puppy-Kernels-6.18-x86_64",
+          "releaseDate": "2026-12-06T12:02:09Z",
+          "releaseUrl": "https://github.com/puppylinux-woof-CE/woof-CE/releases/tag/Puppy-Kernel-6.18-x86_64/release-261206",
+          "releaseNotes": ""
+        },
+        {
+          "version": "Puppy-Kernel-6.18-x86-usrmerge/release-261206",
+          "name": "Puppy-Kernels-6.18-x86-usrmerge",
+          "releaseDate": "2026-12-06T12:02:09Z",
+          "releaseUrl": "https://github.com/puppylinux-woof-CE/woof-CE/releases/tag/Puppy-Kernel-6.18-x86-usrmerge/release-261206",
+          "releaseNotes": ""
+        },
+        {
+          "version": "Puppy-Kernel-6.18-x86/release-261206",
           "name": "Puppy-Kernels-6.18-x86",
-          "releaseDate": "2026-12-02T06:49:55Z",
-          "releaseUrl": "https://github.com/puppylinux-woof-CE/woof-CE/releases/tag/Puppy-Kernel-6.18-x86/release-261202",
+          "releaseDate": "2026-12-06T12:02:07Z",
+          "releaseUrl": "https://github.com/puppylinux-woof-CE/woof-CE/releases/tag/Puppy-Kernel-6.18-x86/release-261206",
           "releaseNotes": ""
         }
       ]
     },
     "raspberry-pi-imager": {
       "name": "Raspberry Pi Imager",
-      "lastFetch": "2026-12-05T15:51:58.867Z",
+      "lastFetch": "2026-12-06T15:54:02.690Z",
       "sourceUrl": "https://api.github.com/repos/raspberrypi/rpi-imager/releases",
       "releases": [
         {
@@ -27787,7 +27780,7 @@
     },
     "reactos": {
       "name": "ReactOS",
-      "lastFetch": "2026-12-05T15:51:59.097Z",
+      "lastFetch": "2026-12-06T15:54:02.934Z",
       "sourceUrl": "https://api.github.com/repos/reactos/reactos/releases",
       "releases": [
         {
@@ -27864,7 +27857,7 @@
     },
     "redox-os": {
       "name": "Redox OS",
-      "lastFetch": "2026-12-05T15:51:59.360Z",
+      "lastFetch": "2026-12-06T15:54:03.259Z",
       "sourceUrl": "https://api.github.com/repos/redox-os/redox/releases",
       "releases": [
         {
@@ -27996,7 +27989,7 @@
     },
     "ubuntu": {
       "name": "Ubuntu",
-      "lastFetch": "2026-12-05T15:52:01.595Z",
+      "lastFetch": "2026-12-06T15:54:05.501Z",
       "sourceUrl": "https://cloud-images.ubuntu.com/releases/streams/v1/com.ubuntu.cloud:released:download.json",
       "releases": [
         {
@@ -28143,7 +28136,7 @@
     },
     "ventoy": {
       "name": "Ventoy",
-      "lastFetch": "2026-12-05T15:52:02.095Z",
+      "lastFetch": "2026-12-06T15:54:06.252Z",
       "sourceUrl": "https://api.github.com/repos/ventoy/Ventoy/releases",
       "releases": [
         {
@@ -28302,7 +28295,7 @@
     },
     "adguard-home": {
       "name": "AdGuard Home",
-      "lastFetch": "2026-12-05T15:52:03.892Z",
+      "lastFetch": "2026-12-06T15:54:08.391Z",
       "sourceUrl": "https://api.github.com/repos/AdguardTeam/AdGuardHome/releases",
       "releases": [
         {
@@ -28449,7 +28442,7 @@
     },
     "aircrack-ng": {
       "name": "Aircrack-ng",
-      "lastFetch": "2026-12-05T15:52:04.116Z",
+      "lastFetch": "2026-12-06T15:54:08.657Z",
       "sourceUrl": "https://api.github.com/repos/aircrack-ng/aircrack-ng/releases",
       "releases": [
         {
@@ -28519,7 +28512,7 @@
     },
     "certbot": {
       "name": "Certbot",
-      "lastFetch": "2026-12-05T15:52:04.733Z",
+      "lastFetch": "2026-12-06T15:54:09.308Z",
       "sourceUrl": "https://api.github.com/repos/certbot/certbot/releases",
       "releases": [
         {
@@ -28666,7 +28659,7 @@
     },
     "endlessh": {
       "name": "endlessh",
-      "lastFetch": "2026-12-05T15:52:04.977Z",
+      "lastFetch": "2026-12-06T15:54:09.575Z",
       "sourceUrl": "https://api.github.com/repos/skeeto/endlessh/releases",
       "releases": [
         {
@@ -28680,7 +28673,7 @@
     },
     "fail2ban": {
       "name": "Fail2ban",
-      "lastFetch": "2026-12-05T15:52:05.303Z",
+      "lastFetch": "2026-12-06T15:54:09.953Z",
       "sourceUrl": "https://api.github.com/repos/fail2ban/fail2ban/releases",
       "releases": [
         {
@@ -28827,7 +28820,7 @@
     },
     "gobuster": {
       "name": "Gobuster",
-      "lastFetch": "2026-12-05T15:52:05.618Z",
+      "lastFetch": "2026-12-06T15:54:10.373Z",
       "sourceUrl": "https://api.github.com/repos/OJ/gobuster/releases",
       "releases": [
         {
@@ -28925,7 +28918,7 @@
     },
     "hashcat": {
       "name": "Hashcat",
-      "lastFetch": "2026-12-05T15:52:05.932Z",
+      "lastFetch": "2026-12-06T15:54:10.700Z",
       "sourceUrl": "https://api.github.com/repos/hashcat/hashcat/releases",
       "releases": [
         {
@@ -29072,7 +29065,7 @@
     },
     "keepassxc": {
       "name": "KeePassXC",
-      "lastFetch": "2026-12-05T15:52:06.651Z",
+      "lastFetch": "2026-12-06T15:54:11.440Z",
       "sourceUrl": "https://api.github.com/repos/keepassxreboot/keepassxc/releases",
       "releases": [
         {
@@ -29219,7 +29212,7 @@
     },
     "masscan": {
       "name": "Masscan",
-      "lastFetch": "2026-12-05T15:52:06.884Z",
+      "lastFetch": "2026-12-06T15:54:11.728Z",
       "sourceUrl": "https://api.github.com/repos/robertdavidgraham/masscan/releases",
       "releases": [
         {
@@ -29282,7 +29275,7 @@
     },
     "onionshare": {
       "name": "OnionShare",
-      "lastFetch": "2026-12-05T15:52:07.348Z",
+      "lastFetch": "2026-12-06T15:54:12.300Z",
       "sourceUrl": "https://api.github.com/repos/onionshare/onionshare/releases",
       "releases": [
         {
@@ -29429,7 +29422,7 @@
     },
     "owasp-zap": {
       "name": "OWASP ZAP",
-      "lastFetch": "2026-12-05T15:52:07.713Z",
+      "lastFetch": "2026-12-06T15:54:12.702Z",
       "sourceUrl": "https://api.github.com/repos/zaproxy/zaproxy/releases",
       "releases": [
         {
@@ -29464,7 +29457,7 @@
     },
     "pi-hole": {
       "name": "Pi-hole",
-      "lastFetch": "2026-12-05T15:52:08.088Z",
+      "lastFetch": "2026-12-06T15:54:13.060Z",
       "sourceUrl": "https://api.github.com/repos/pi-hole/pi-hole/releases",
       "releases": [
         {
@@ -29611,7 +29604,7 @@
     },
     "privacy-badger": {
       "name": "Privacy Badger",
-      "lastFetch": "2026-12-05T15:52:08.480Z",
+      "lastFetch": "2026-12-06T15:54:13.410Z",
       "sourceUrl": "https://api.github.com/repos/EFForg/privacybadger/releases",
       "releases": [
         {
@@ -29758,7 +29751,7 @@
     },
     "sqlmap": {
       "name": "sqlmap",
-      "lastFetch": "2026-12-05T15:52:08.726Z",
+      "lastFetch": "2026-12-06T15:54:13.686Z",
       "sourceUrl": "https://api.github.com/repos/sqlmapproject/sqlmap/releases",
       "releases": [
         {
@@ -29842,7 +29835,7 @@
     },
     "suricata": {
       "name": "Suricata",
-      "lastFetch": "2026-12-05T15:52:09.081Z",
+      "lastFetch": "2026-12-06T15:54:14.102Z",
       "sourceUrl": "https://api.github.com/repos/OISF/suricata/releases",
       "releases": [
         {
@@ -29989,7 +29982,7 @@
     },
     "ublock-origin": {
       "name": "uBlock Origin",
-      "lastFetch": "2026-12-05T15:52:09.644Z",
+      "lastFetch": "2026-12-06T15:54:14.775Z",
       "sourceUrl": "https://api.github.com/repos/gorhill/uBlock/releases",
       "releases": [
         {
@@ -30136,7 +30129,7 @@
     },
     "vaultwarden": {
       "name": "Vaultwarden",
-      "lastFetch": "2026-12-05T15:52:10.114Z",
+      "lastFetch": "2026-12-06T15:54:15.246Z",
       "sourceUrl": "https://api.github.com/repos/dani-garcia/vaultwarden/releases",
       "releases": [
         {
@@ -30283,7 +30276,7 @@
     },
     "veracrypt": {
       "name": "VeraCrypt",
-      "lastFetch": "2026-12-05T15:52:10.847Z",
+      "lastFetch": "2026-12-06T15:54:16.090Z",
       "sourceUrl": "https://api.github.com/repos/veracrypt/VeraCrypt/releases",
       "releases": [
         {
@@ -30430,7 +30423,7 @@
     },
     "wazuh": {
       "name": "Wazuh",
-      "lastFetch": "2026-12-05T15:52:11.303Z",
+      "lastFetch": "2026-12-06T15:54:16.536Z",
       "sourceUrl": "https://api.github.com/repos/wazuh/wazuh/releases",
       "releases": [
         {
@@ -30577,7 +30570,7 @@
     },
     "zeek": {
       "name": "Zeek",
-      "lastFetch": "2026-12-05T15:52:12.038Z",
+      "lastFetch": "2026-12-06T15:54:17.287Z",
       "sourceUrl": "https://api.github.com/repos/zeek/zeek/releases",
       "releases": [
         {
@@ -30724,7 +30717,7 @@
     },
     "bleachbit": {
       "name": "BleachBit",
-      "lastFetch": "2026-12-05T15:52:12.646Z",
+      "lastFetch": "2026-12-06T15:54:17.744Z",
       "sourceUrl": "https://api.github.com/repos/bleachbit/bleachbit/releases",
       "releases": [
         {
@@ -30857,7 +30850,7 @@
     },
     "borgbackup": {
       "name": "BorgBackup",
-      "lastFetch": "2026-12-05T15:52:13.699Z",
+      "lastFetch": "2026-12-06T15:54:18.598Z",
       "sourceUrl": "https://api.github.com/repos/borgbackup/borg/releases",
       "releases": [
         {
@@ -31004,7 +30997,7 @@
     },
     "btop": {
       "name": "btop",
-      "lastFetch": "2026-12-05T15:52:14.183Z",
+      "lastFetch": "2026-12-06T15:54:19.177Z",
       "sourceUrl": "https://api.github.com/repos/aristocratos/btop/releases",
       "releases": [
         {
@@ -31151,7 +31144,7 @@
     },
     "duf": {
       "name": "duf",
-      "lastFetch": "2026-12-05T15:52:14.543Z",
+      "lastFetch": "2026-12-06T15:54:19.616Z",
       "sourceUrl": "https://api.github.com/repos/muesli/duf/releases",
       "releases": [
         {
@@ -31256,7 +31249,7 @@
     },
     "dust": {
       "name": "dust",
-      "lastFetch": "2026-12-05T15:52:15.107Z",
+      "lastFetch": "2026-12-06T15:54:20.295Z",
       "sourceUrl": "https://api.github.com/repos/bootandy/dust/releases",
       "releases": [
         {
@@ -31403,7 +31396,7 @@
     },
     "fastfetch": {
       "name": "fastfetch",
-      "lastFetch": "2026-12-05T15:52:18.097Z",
+      "lastFetch": "2026-12-06T15:54:23.062Z",
       "sourceUrl": "https://api.github.com/repos/fastfetch-cli/fastfetch/releases",
       "releases": [
         {
@@ -31550,7 +31543,7 @@
     },
     "glances": {
       "name": "Glances",
-      "lastFetch": "2026-12-05T15:52:18.469Z",
+      "lastFetch": "2026-12-06T15:54:23.413Z",
       "sourceUrl": "https://api.github.com/repos/nicolargo/glances/releases",
       "releases": [
         {
@@ -31697,7 +31690,7 @@
     },
     "headscale": {
       "name": "Headscale",
-      "lastFetch": "2026-12-05T15:52:19.595Z",
+      "lastFetch": "2026-12-06T15:54:24.449Z",
       "sourceUrl": "https://api.github.com/repos/juanfont/headscale/releases",
       "releases": [
         {
@@ -31844,7 +31837,7 @@
     },
     "htop": {
       "name": "htop",
-      "lastFetch": "2026-12-05T15:52:19.936Z",
+      "lastFetch": "2026-12-06T15:54:24.832Z",
       "sourceUrl": "https://api.github.com/repos/htop-dev/htop/releases",
       "releases": [
         {
@@ -31991,7 +31984,7 @@
     },
     "kopia": {
       "name": "Kopia",
-      "lastFetch": "2026-12-05T15:52:21.090Z",
+      "lastFetch": "2026-12-06T15:54:26.299Z",
       "sourceUrl": "https://api.github.com/repos/kopia/kopia/releases",
       "releases": [
         {
@@ -32138,7 +32131,7 @@
     },
     "lsd": {
       "name": "lsd",
-      "lastFetch": "2026-12-05T15:52:21.555Z",
+      "lastFetch": "2026-12-06T15:54:26.870Z",
       "sourceUrl": "https://api.github.com/repos/lsd-rs/lsd/releases",
       "releases": [
         {
@@ -32285,7 +32278,7 @@
     },
     "nnn": {
       "name": "nnn",
-      "lastFetch": "2026-12-05T15:52:21.996Z",
+      "lastFetch": "2026-12-06T15:54:27.305Z",
       "sourceUrl": "https://api.github.com/repos/jarun/nnn/releases",
       "releases": [
         {
@@ -32432,7 +32425,7 @@
     },
     "portainer": {
       "name": "Portainer",
-      "lastFetch": "2026-12-05T15:52:22.997Z",
+      "lastFetch": "2026-12-06T15:54:28.270Z",
       "sourceUrl": "https://api.github.com/repos/portainer/portainer/releases",
       "releases": [
         {
@@ -32579,7 +32572,7 @@
     },
     "rclone": {
       "name": "rclone",
-      "lastFetch": "2026-12-05T15:52:24.994Z",
+      "lastFetch": "2026-12-06T15:54:30.143Z",
       "sourceUrl": "https://api.github.com/repos/rclone/rclone/releases",
       "releases": [
         {
@@ -32726,7 +32719,7 @@
     },
     "restic": {
       "name": "restic",
-      "lastFetch": "2026-12-05T15:52:25.756Z",
+      "lastFetch": "2026-12-06T15:54:30.994Z",
       "sourceUrl": "https://api.github.com/repos/restic/restic/releases",
       "releases": [
         {
@@ -32873,7 +32866,7 @@
     },
     "rmlint": {
       "name": "rmlint",
-      "lastFetch": "2026-12-05T15:52:26.066Z",
+      "lastFetch": "2026-12-06T15:54:31.286Z",
       "sourceUrl": "https://api.github.com/repos/sahib/rmlint/releases",
       "releases": [
         {
@@ -33020,7 +33013,7 @@
     },
     "syncthing": {
       "name": "Syncthing",
-      "lastFetch": "2026-12-05T15:52:27.834Z",
+      "lastFetch": "2026-12-06T15:54:32.919Z",
       "sourceUrl": "https://api.github.com/repos/syncthing/syncthing/releases",
       "releases": [
         {
@@ -33167,7 +33160,7 @@
     },
     "timeshift": {
       "name": "Timeshift",
-      "lastFetch": "2026-12-05T15:52:28.093Z",
+      "lastFetch": "2026-12-06T15:54:33.207Z",
       "sourceUrl": "https://api.github.com/repos/linuxmint/timeshift/releases",
       "releases": [
         {
@@ -33216,7 +33209,7 @@
     },
     "tlp": {
       "name": "TLP",
-      "lastFetch": "2026-12-05T15:52:28.418Z",
+      "lastFetch": "2026-12-06T15:54:33.475Z",
       "sourceUrl": "https://api.github.com/repos/linrunner/TLP/releases",
       "releases": [
         {
@@ -33363,7 +33356,7 @@
     },
     "yazi": {
       "name": "yazi",
-      "lastFetch": "2026-12-05T15:52:29.003Z",
+      "lastFetch": "2026-12-06T15:54:33.982Z",
       "sourceUrl": "https://api.github.com/repos/sxyazi/yazi/releases",
       "releases": [
         {
@@ -33510,7 +33503,7 @@
     },
     "anime4k": {
       "name": "Anime4K",
-      "lastFetch": "2026-12-05T15:52:29.284Z",
+      "lastFetch": "2026-12-06T15:54:34.281Z",
       "sourceUrl": "https://api.github.com/repos/bloc97/Anime4K/releases",
       "releases": [
         {
@@ -33559,7 +33552,7 @@
     },
     "celluloid": {
       "name": "Celluloid",
-      "lastFetch": "2026-12-05T15:52:29.619Z",
+      "lastFetch": "2026-12-06T15:54:34.622Z",
       "sourceUrl": "https://api.github.com/repos/celluloid-player/celluloid/releases",
       "releases": [
         {
@@ -33706,7 +33699,7 @@
     },
     "clapper": {
       "name": "Clapper",
-      "lastFetch": "2026-12-05T15:52:29.888Z",
+      "lastFetch": "2026-12-06T15:54:34.898Z",
       "sourceUrl": "https://api.github.com/repos/Rafostar/clapper/releases",
       "releases": [
         {
@@ -33804,7 +33797,7 @@
     },
     "flowblade": {
       "name": "Flowblade",
-      "lastFetch": "2026-12-05T15:52:30.212Z",
+      "lastFetch": "2026-12-06T15:54:35.198Z",
       "sourceUrl": "https://api.github.com/repos/jliljebl/flowblade/releases",
       "releases": [
         {
@@ -33951,7 +33944,7 @@
     },
     "handbrake": {
       "name": "HandBrake",
-      "lastFetch": "2026-12-05T15:52:30.926Z",
+      "lastFetch": "2026-12-06T15:54:35.857Z",
       "sourceUrl": "https://api.github.com/repos/HandBrake/HandBrake/releases",
       "releases": [
         {
@@ -34104,7 +34097,7 @@
     },
     "losslesscut": {
       "name": "LosslessCut",
-      "lastFetch": "2026-12-05T15:52:32.457Z",
+      "lastFetch": "2026-12-06T15:54:37.324Z",
       "sourceUrl": "https://api.github.com/repos/mifi/lossless-cut/releases",
       "releases": [
         {
@@ -34251,7 +34244,7 @@
     },
     "mpv": {
       "name": "mpv",
-      "lastFetch": "2026-12-05T15:52:32.962Z",
+      "lastFetch": "2026-12-06T15:54:37.942Z",
       "sourceUrl": "https://api.github.com/repos/mpv-player/mpv/releases",
       "releases": [
         {
@@ -34398,7 +34391,7 @@
     },
     "natron": {
       "name": "Natron",
-      "lastFetch": "2026-12-05T15:52:33.545Z",
+      "lastFetch": "2026-12-06T15:54:38.384Z",
       "sourceUrl": "https://api.github.com/repos/NatronGitHub/Natron/releases",
       "releases": [
         {
@@ -34545,7 +34538,7 @@
     },
     "obs-studio": {
       "name": "OBS Studio",
-      "lastFetch": "2026-12-05T15:52:34.484Z",
+      "lastFetch": "2026-12-06T15:54:39.600Z",
       "sourceUrl": "https://api.github.com/repos/obsproject/obs-studio/releases",
       "releases": [
         {
@@ -34698,7 +34691,7 @@
     },
     "openshot": {
       "name": "OpenShot",
-      "lastFetch": "2026-12-05T15:52:35.862Z",
+      "lastFetch": "2026-12-06T15:54:40.736Z",
       "sourceUrl": "https://api.github.com/repos/OpenShot/openshot-qt/releases",
       "releases": [
         {
@@ -34845,7 +34838,7 @@
     },
     "peek": {
       "name": "Peek",
-      "lastFetch": "2026-12-05T15:52:36.146Z",
+      "lastFetch": "2026-12-06T15:54:41.013Z",
       "sourceUrl": "https://api.github.com/repos/phw/peek/releases",
       "releases": [
         {
@@ -34992,7 +34985,7 @@
     },
     "screentogif": {
       "name": "ScreenToGif",
-      "lastFetch": "2026-12-05T15:52:36.773Z",
+      "lastFetch": "2026-12-06T15:54:41.675Z",
       "sourceUrl": "https://api.github.com/repos/NickeManarin/ScreenToGif/releases",
       "releases": [
         {
@@ -35139,7 +35132,7 @@
     },
     "sharex": {
       "name": "ShareX",
-      "lastFetch": "2026-12-05T15:52:37.306Z",
+      "lastFetch": "2026-12-06T15:54:42.161Z",
       "sourceUrl": "https://api.github.com/repos/ShareX/ShareX/releases",
       "releases": [
         {
@@ -35286,7 +35279,7 @@
     },
     "shotcut": {
       "name": "Shotcut",
-      "lastFetch": "2026-12-05T15:52:38.042Z",
+      "lastFetch": "2026-12-06T15:54:43.079Z",
       "sourceUrl": "https://api.github.com/repos/mltframework/shotcut/releases",
       "releases": [
         {
@@ -35433,7 +35426,7 @@
     },
     "smplayer": {
       "name": "SMPlayer",
-      "lastFetch": "2026-12-05T15:52:38.670Z",
+      "lastFetch": "2026-12-06T15:54:43.693Z",
       "sourceUrl": "https://api.github.com/repos/smplayer-dev/smplayer/releases",
       "releases": [
         {
@@ -35503,7 +35496,7 @@
     },
     "vapoursynth": {
       "name": "VapourSynth",
-      "lastFetch": "2026-12-05T15:52:39.320Z",
+      "lastFetch": "2026-12-06T15:54:44.263Z",
       "sourceUrl": "https://api.github.com/repos/vapoursynth/vapoursynth/releases",
       "releases": [
         {
@@ -35656,7 +35649,7 @@
     },
     "vokoscreenng": {
       "name": "VokoscreenNG",
-      "lastFetch": "2026-12-05T15:52:40.519Z",
+      "lastFetch": "2026-12-06T15:54:45.670Z",
       "sourceUrl": "https://api.github.com/repos/vkohaupt/vokoscreenNG/releases",
       "releases": [
         {
