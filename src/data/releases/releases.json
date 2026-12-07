@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-06T15:51:12.279Z",
+  "lastUpdated": "2026-12-07T19:57:55.232Z",
   "applications": {
     "audacious": {
       "name": "Audacious",
-      "lastFetch": "2026-12-06T15:51:12.881Z",
+      "lastFetch": "2026-12-07T19:57:55.807Z",
       "sourceUrl": "https://api.github.com/repos/audacious-media-player/audacious/releases",
       "releases": [
         {
@@ -67,7 +67,7 @@
     },
     "audacity": {
       "name": "Audacity",
-      "lastFetch": "2026-12-06T15:51:13.593Z",
+      "lastFetch": "2026-12-07T19:57:56.561Z",
       "sourceUrl": "https://api.github.com/repos/audacity/audacity/releases",
       "releases": [
         {
@@ -214,7 +214,7 @@
     },
     "bespokesynth": {
       "name": "BespokeSynth",
-      "lastFetch": "2026-12-06T15:51:13.925Z",
+      "lastFetch": "2026-12-07T19:57:56.925Z",
       "sourceUrl": "https://api.github.com/repos/BespokeSynth/BespokeSynth/releases",
       "releases": [
         {
@@ -256,7 +256,7 @@
     },
     "cardinal": {
       "name": "Cardinal",
-      "lastFetch": "2026-12-06T15:51:14.460Z",
+      "lastFetch": "2026-12-07T19:57:57.624Z",
       "sourceUrl": "https://api.github.com/repos/DISTRHO/Cardinal/releases",
       "releases": [
         {
@@ -403,7 +403,7 @@
     },
     "carla": {
       "name": "Carla",
-      "lastFetch": "2026-12-06T15:51:14.816Z",
+      "lastFetch": "2026-12-07T19:57:58.207Z",
       "sourceUrl": "https://api.github.com/repos/falkTX/Carla/releases",
       "releases": [
         {
@@ -550,9 +550,16 @@
     },
     "clementine": {
       "name": "Clementine",
-      "lastFetch": "2026-12-06T15:51:20.515Z",
+      "lastFetch": "2026-12-07T19:58:01.397Z",
       "sourceUrl": "https://api.github.com/repos/clementine-player/Clementine/releases",
       "releases": [
+        {
+          "version": "1.4.9",
+          "name": "1.4.9",
+          "releaseDate": "2026-12-07T10:13:21Z",
+          "releaseUrl": "https://github.com/clementine-player/Clementine/releases/tag/1.4.9",
+          "releaseNotes": "- Clementine no longer sometimes crashes on exit on Windows after generating moodbars.\n- Fix crashes and framing stalls on partial or invalid remote messages.\n- Fix tag-reading errors and crashes when streaming cloud tracks.\n- Fix truncated non-ASCII remote service names in Zeroconf and Avahi advertising.\n- Fix Bonjour remote service discovery when advertising on all interfaces.\n- Fix Windows DNS-SD hangs and races when starting or stopping the remote.\n- Fix out-of-bounds pagination when browsing internet services from a remote.\n- Harden remote file browsing against path traversal and fix special-character filenames.\n- Prevent remote playlist requests with invalid IDs or indices from crashing Clementine.\n- Harden remote client authentication, pre-auth frame limits, and disconnect cleanup.\n- Allow remote clients to set Repeat One-by-One and Repeat Intro modes.\n- Fix remote URL insertions creating duplicate playlists or corrupting non-ASCII playlist names.\n- Stream remote library exports in bounded chunks and fix SQLite export locking.\n- Fix track position reporting for live streams and avoid disconnect crashes when broadcasting.\n- Stream remote song downloads in bounded chunks and fix transcoded file cleanup and progress.\n- Prevent HTTP streaming cover and event responses from exhausting memory or hanging sockets.\n- Improve remote playback reliability for cue-sheet tracks and transient renderer errors.\n- Reject spoofed device renderer IDs and report the configured port when binding fails.\n- Fix non-ASCII characters and numeric ID validation in media sync source IDs.\n- Keep random smart playlist track selections consistent when resuming media sync.\n- Fix media sync offer exhaustion, token revocation, and cover validation.\n- Cap pending remote connections and evict idle unauthenticated clients when at capacity.\n- Eliminate cross-thread accesses between NetworkRemote and Clementine's main thread.\n- Send lyrics only to the remote client that requested them.\n- Fix crashes and hangs during shutdown or reload when NetworkRemote is active.\n- Fixed hangs and crashes when enumerating ALSA audio devices.\n- Fixed garbled non-ASCII audio device names on Windows DirectSound.\n- Fixed memory corruption when listing macOS CoreAudio output devices.\n- Fixed hangs, memory leaks, and crashes when listing PulseAudio devices.\n- Fixed uninitialized pause fadeout state and logarithmic volume overflow.\n- Fixed crashes and UI toggle loops in background audio streams.\n- Fixed thread-affinity crashes in the network disk cache.\n- Fixed crashes when following HTTP redirects.\n- Fixed crashes when pausing, skipping, or ending playback with no current track.\n- Fixed preloaded streaming tracks failing to start or losing authentication.\n- Fixed a crash when cancelling or closing an audio CD load early.\n- Fixed CUE sheet fallback on read errors and path handling on Windows.\n- Fixed memory leaks when loading remote playlists.\n- Fixed crashes, hangs, and memory leaks when probing remote streams.\n- Bounded memory usage when probing large or non-audio remote streams.\n- Fixed uninitialized equalizer and seek state when starting GstEngine.\n- Fixed teardown crashes and buffer leaks when closing GstEngine.\n- Fixed visualizer scope crashes and buffer overflows on short audio buffers.\n- Fixed buffering progress indicator glitches from background or crossfading streams.\n- Fixed crashes and stuck pauses when rapidly pausing, resuming, or stopping.\n- Fixed crashes and lost audio settings when following stream redirects.\n- Excluded background ambient streams from audio visualizers.\n- Fixed use-after-free crashes when closing visualizers during crossfades.\n- Fixed pipeline teardown crashes and GStreamer bus message leaks.\n- Fixed a race condition when removing audio buffer consumers.\n- Fixed pad unlinking warnings when relinking GStreamer decoder pads.\n- Fixed GStreamer property type mismatches and fader division-by-zero.\n- Fixed CUE sheet track end timing and duplicate end-of-stream signals.\n- Fixed race conditions and wrong headers during gapless track transitions.\n- Fixed potential database crashes and deadlocks when attaching or detaching devices.\n- Fixed database table discovery accidentally matching indexes or views.\n- Database backups now retry when the database is temporarily busy instead of failing.\n- Fixed nested database transactions prematurely committing or rolling back outer changes.\n- Fixed memory leaks when deleting or organising files.\n- Prevented data loss when overwriting an existing file fails during copy or move.\n- Fixed organising multiple CUE tracks or duplicate selections from the same source file.\n- Fixed file size overflow for audio files over 2 GiB and post-2038 timestamps.\n- Fixed missing etags when loading songs from the database.\n- Fixed allocator mismatches and wrapped negative metadata values when syncing iPods.\n- Fixed MTP track URLs, duration overflow on long tracks, and metadata sync bugs.\n- Fixed startup and shutdown races in the library watcher.\n- Fixed lost WMA statistics updates and deferred tag writes when switching tracks.\n- Fixed corrupted subdirectory and song paths when moving a library folder.\n- Songs reappearing in the library are now restored to library views immediately.\n- Fixed database lock contention when looking up songs by URL.\n- Fixed toggling compilation status for tracks with an empty artist tag.\n- Mixed-case library search filters like Rating:>4 and FileType:FLAC now work as expected.\n- Fixed CUE sheet parsing during library scans not having access to the library backend.\n- Fixed library subdirectory matching on Windows.\n- Fixed thread-safety races when starting, stopping, or scanning watched library folders.\n- Fixed crashes and wrong tracks being removed when moving songs between playlists.\n- Fixed crashes from out-of-bounds playlist item indexing during playback and shuffling.\n- Fixed playlist total duration showing ~584 years for tracks with unknown length.\n- Fixed queue duration overflow for tracks with unknown length and crashes on playlist edits.\n- Fixed crashes when graying out deleted songs on playlist startup.\n- Fixed != and <> playlist filter queries on numeric, rating, and length columns.\n- Fixed crashes and wrong item ordering when moving or removing queued tracks.\n- Fixed dragging songs from another playlist into the queue indexing the wrong tracks.\n- Fixed memory leaks and potential crashes when loading audio CDs.\n- Fixed ASX playlist parsing corrupting URLs and non-ASCII characters.\n- Fixed CUE sheet parsing stopping early on short REM comment lines.\n- Fixed playlist loading misinterpreting Windows drive letters as URL schemes.\n- Playlist loading and saving now report an error when a file cannot be opened.\n- Fixed XSPF duration overflow on long tracks and rejection of negative durations.\n- Fixed saving XSPF playlists with cover art paths containing special or non-ASCII characters.\n- Fixed crashes if a playlist is closed during smart playlist generation and honoured enqueue-next.\n- Fixed smart playlist pagination when the query limit is unlimited.\n- Hardened smart playlist SQL generation against invalid or corrupted saved queries.\n- Smart playlist 'not in the last' rules now accept zero as a valid value.\n- Fixed transcoding deleting original files when output fails or replacing in-place.\n- Fixed crashes when closing transcoding while jobs are still running.\n- Fixed GStreamer memory leaks during audio transcoding.\n- Fixed potential crashes and allocator mismatches when reporting transcoding errors.\n- Fixed pad unlinking bugs in the GStreamer transcoder.\n- Fixed a crash when GStreamer's audioresample plugin is missing during transcoding.\n- Fixed transcoding failing on files with special characters or non-standard URIs.\n- Fixed invalid transcoding progress values before playback streams preroll.\n- Fixed saved GStreamer encoder settings (booleans, strings, enums, and 64-bit values) not applying when transcoding.\n- AirPlay now rejects invalid X25519 peer keys during session verification.\n- AirPlay pairing now validates the receiver's SRP key and proof.\n- Fixed a potential crash when tearing down an AirPlay stream while flushing.\n- Fixed integer-overflow bounds checks when parsing AirPlay binary plists.\n- AirPlay now safely aborts on malformed RTSP Content-Length headers.\n- Fixed a crash when an AirPlay receiver sends a stop command over the event channel.\n- Fixed stale AirPlay event-channel reconnect attempts after closing or connecting.\n- Fixed AirPlay pairing attempting verification after the session closed.\n- Fixed Chromecast playback getting stuck on a stale session after disconnecting or switching devices.\n- Fixed stale Chromecast track errors firing after skipping or stopping.\n- UPnP discovery now works for renderers that advertise hostnames instead of IP addresses.\n- Fixed stale UPnP track errors firing after skipping or stopping.\n- UPnP renderers no longer move Clementine's volume slider when not actively playing.\n- Fixed leaked and overlapping UPnP event subscription requests.\n- Fixed timer overflow on UPnP event subscriptions with large timeout headers.\n- Fixed cancelled album cover searches still processing late image replies.\n- Fixed wide landscape album cover candidates scoring higher than square covers.\n- Fixed embedded album covers being scaled twice and losing full-resolution originals.\n- Fixed remote album cover loads stalling on too many redirects or failing on relative redirects.\n- Album cover export now exports the selected cover file instead of always overriding with embedded art.\n- Album cover export now preserves existing cover files if writing the replacement fails.\n- Fixed a crash on startup when the nocover icon has no fixed raster sizes.\n- Fixed invalid current album art file URIs on Windows and when temp file creation fails.\n- Fixed concurrent or cancelled Discogs album cover searches colliding or leaking.\n- MusicBrainz cover searches no longer stall for 10 seconds when no releases match or the query fails.\n- Fixed cancelled MusicBrainz cover searches re-entering completion handlers.\n- Fixed failed MusicBrainz cover checks being treated as valid cover results.\n- Fixed global search completion tracking for URL queries.\n- Fixed cancelled global searches emitting SearchFinished when late providers finish.\n- Fixed leaked repeating timers and potential re-entrancy crashes in global search.\n- Fixed a use-after-free when a search provider is destroyed before a delayed search fires.\n- Fixed a crash and memory leak when loading cover art for a removed global search provider.\n- Fixed loading global search tracks passing mixed-provider results or crashing on removed providers.\n- Fixed a NetworkAccessManager memory leak in the artist biography view.\n- Fixed a crash when Wikipedia returns an empty imageinfo array for an artist.\n- Fixed artist biography loading hanging or emitting duplicate completion signals.\n- Fixed a widget memory leak when switching tracks before song or artist info loads.\n- Fixed a QNetworkReply memory leak in Last.fm track info requests.\n- Fixed crashes and hangs when inspecting stream details with GStreamer.\n- Fixed crashes and memory leaks when closing Clementine or removing internet services.\n- Fixed dragging multi-track internet folders or non-service items and multi-row playlist removals.\n- Fixed OAuth browser sign-in redirects failing on split or malformed HTTP requests.\n- Fixed cloud storage authentication failures hanging playback or showing accounts as connected.\n- Fixed MIME type detection for M4A and M4B files in cloud storage services.\n- Fixed a crash when adding cloud tracks with no open playlist and cleaned up failed tag-reading tasks.\n- Fixed infinite folder listing loops and large file sizes in Box.\n- Fixed crashes, reply leaks, and large file sizes in Dropbox.\n- Fixed opening files in Google Drive from the library context menu.\n- Fixed file size reporting for large tracks in OneDrive.\n- Fixed Digitally Imported losing cached stations on network errors and prevented out-of-bounds playlist crashes.\n- Fixed a crash when refreshing the Icecast station directory.\n- Fixed crashes and memory leaks when loading or filtering Icecast radio stations.\n- Fixed crashes when editing or removing saved internet radio stations.\n- Fixed crashes when expanding Jamendo albums with empty or stale results.\n- Fixed duplicate Last.fm scrobbles and ensured large scrobble queues drain completely.\n- Fixed Last.fm Love and Ban sending unauthenticated requests before sign-in.\n- Fixed Last.fm scrobbling and requests failing for tracks or artists containing '+'.\n- Fixed crashes, reply lifetime bugs, and password logging when downloading Magnatune albums.\n- Fixed crashes on extensionless Magnatune URLs and memory leaks during catalog refreshes.\n- Fixed Plex library scan errors and stuck progress tasks when reloading settings.\n- Fixed a memory leak when closing Clementine without opening the Plex view.\n- Fixed crashes in Plex playback reporting when no playlist is active or after signing out.\n- Fixed automatic podcast deletion misfiring when retention is set to 25 days or longer.\n- Downloaded podcast episodes without a URL file extension no longer end in a trailing dot.\n- Fixed crashes and file-locking errors when downloading, cancelling, or exiting during podcast downloads.\n- Fixed crashes when refreshing, removing, or closing Clementine while listening to podcasts.\n- Fixed RadioBrowser crashes on unknown stations or list refreshes and fixed searches with special characters.\n- Fixed crashes during Seafile rate-limit retries and supported large files and timestamps.\n- Fixed Seafile library tree memory leaks, crashes, and missed file ID updates.\n- Removed the obsolete SSLv3 checkbox from Subsonic settings.\n- Subsonic cover art URLs and error logs no longer store or log account credentials.\n- Fixed Subsonic library scans wiping cached songs on network errors or settings reloads.\n- Fixed a memory leak when closing Clementine without opening the Subsonic view.\n- Fixed a startup thread-safety bug when loading saved devices from the database.\n- Fixed a crash when quitting while devices are still loading from the database.\n- Fixed a thread-safety race when initializing filesystem devices.\n- Fixed a crash when querying CD drive hardware info fails.\n- Fixed a memory leak when scanning for CD drives.\n- Fixed crashes, hangs, and memory leaks when reading audio CD track metadata.\n- Fixed a MusicBrainz client leak and potential deadlock when loading audio CD metadata.\n- Fixed a crash when shutting down before GIO device monitoring finishes starting.\n- Fixed GIO null-pointer crashes and a URI string leak when reading device info.\n- Fixed potential deadlocks and race crashes when mounting or unmounting GIO devices.\n- Fixed a deadlock and crash when reading icons or URLs for UDisks2 devices.\n- Fixed potential deadlocks during UDisks2 device mount, unmount, and free-space updates.\n- Fixed a use-after-free crash and job leak when UDisks2 mount jobs complete.\n- Fixed UDisks2 devices not being removed when unmounted via job notifications.\n- Fixed macOS device watcher hangs on exit and broken USB hotplug notifications.\n- Fixed thread-safety races and deadlocks in the macOS device lister.\n- Fixed crashes and memory leaks when inspecting macOS USB and disk devices.\n- Fixed buffer over-reads during macOS MTP probing and bogus capacity values on connection errors.\n- Fixed a use-after-free and memory leak when opening MTP devices by vendor/product.\n- Fixed a crash when destroying an MTP device while its loader thread is still running.\n- Fixed crashes and mutex errors when connecting to or copying to an unavailable MTP device.\n- Fixed a division-by-zero error during MTP transfer progress reporting.\n- Fixed uninitialized metadata fields and string memory leaks when copying tracks to MTP devices.\n- Fixed a crash and iTunesDB memory leak when disconnecting an iPod.\n- Fixed a hang and crash when copying to an iPod whose database failed to load.\n- Fixed mutex undefined behavior when an iPod copy fails during setup.\n- Fixed iPod database corruption when copying a track fails.\n- Fixed crashes when previewing or resizing 2D audio analyzers.\n- Fixed invalid color hues in the Block analyzer on grayscale palettes.\n- Fixed crashes, memory leaks, and stalled moodbar generation on files with embedded artwork.\n- Fixed NaNs, overflows, and invalid moodbar data on silent or long tracks.\n- Fixed moodbar rendering errors at very small slider sizes.\n- Moodbar display now resets properly when playback stops or moodbar loading fails.\n- Fixed crashes and assertion failures during moodbar loader shutdown.\n- Fixed application style corruption and crashes after moodbar slider teardown.\n- Fixed moodbar slider style leaks and dangling style pointers on window close.\n- Fixed unhandled paint, resize, and polish events on the track slider.\n- Fixed GStreamer leaks, data races, and cover-art pad errors during audio fingerprinting.\n- Fixed audio fingerprinting compatibility with Chromaprint 2.0 and empty inputs.\n- Fixed crashes when cancelling or closing MusicBrainz and DiscID lookups.\n- Fixed thread-affinity issues and premature completion when ripping CDs.\n- Fixed CD ripper crashes when drives change while the dialog is hidden.\n- Fixed dangling checkbox pointers when resetting the CD ripper track list.\n- Removed the obsolete Quality menu from visualisations.\n- Fixed crashes and leaks when closing the visualisation window.\n- Fixed audio-thread data races and buffer unmap errors in projectM visualisations.\n- Fixed crashes when opening or closing the visualisation selector before rendering.\n- Fixed out-of-bounds index handling in the visualisation preset list.\n- Failed album cover cache writes no longer clear or overwrite existing album art.\n- Showing full-size album art no longer crashes when no screen is attached.\n- Selecting a cover search result with no available icon sizes no longer crashes.\n- Closing the tag editor while loading or saving tags no longer crashes.\n- Dropping cover art into the tag editor with no editable track selected no longer crashes.\n- Deleting the last equalizer preset no longer creates a blank preset entry.\n- Closing the equalizer window now saves modified localized presets properly.\n- Fixed a crash and memory issue when grabbing global shortcuts on macOS.\n- Selecting shortcut group headers or clearing selection in settings no longer creates bogus shortcut entries.\n- Fixed crashes and memory leaks in the macOS Dock menu and system tray icon.\n- Fixed a macOS crash when rendering playback badges on empty icons or missing SF Symbols.\n- Updating playback or Last.fm state before the tray menu is initialized no longer crashes.\n- Fixed Windows taskbar thumbnail button crashes, icon leaks, and spurious clicks.\n- Restored Windows taskbar thumbnail playback buttons on Qt 6.\n- Main window position, splitter, and sidebar tab layout changes now save reliably without needless disk writes on focus changes.\n- Toggling the scrobble button or deleting tracks with no active playlist no longer crashes.\n- Seeking or playing streams with unknown length no longer crashes or divides by zero.\n- Double-clicking to enqueue tracks from a filtered or sorted playlist now queues the right track.\n- Triggering playlist context menu actions without a valid track selection no longer crashes.\n- Fixed a memory leak when opening the playlist right-click menu.\n- Renumbering tracks in a sorted or filtered playlist now numbers tracks in visual order without crashing.\n- Switching playlist tabs no longer accumulates duplicate Undo/Redo entries in the Playlist menu.\n- Deleting the currently playing track from a playlist no longer crashes when playback stops.\n- Exiting with fadeout enabled now preserves window settings cleanly.\n- Closing the Organise Files dialog while loading tracks no longer crashes.\n- Clearing selection in the settings tree no longer crashes.\n- Switching models while album covers are loading no longer crashes from stale item callbacks.\n- Removing or collapsing parent nodes while child covers are loading no longer crashes.\n- Closing the track selection dialog while saving tags no longer crashes.\n- Fixed an out-of-bounds crash when selecting a MusicBrainz match.\n- Pressing Next or Previous in an empty track selection dialog no longer crashes.\n- Switching to spacer tabs or empty tab bars in the sidebar no longer crashes.\n- Hidden sidebar tabs are now restored accurately across restarts.\n- Fixed a memory leak when closing the fullscreen Hypnotoad easter egg.\n- Kitten mode image loading now runs on its worker thread and cleans up safely on exit.\n- macOS notifications no longer leave orphaned cover art files in the temporary directory when unauthorized.\n- Grayscale album covers now render properly in X11 desktop notifications.\n- Fixed a potential use-after-free crash when X11 desktop notification D-Bus calls finish.\n- Disconnecting a monitor while the pretty OSD is hidden no longer leaves a dangling screen reference.\n- Fixed pretty OSD positioning on multi-monitor setups with negative coordinates and on narrow screens.\n- Fixed crashes in the output switcher button during audio router startup or teardown.\n- Disconnecting a remote output device while an output prompt is open no longer crashes.\n- Fixed a memory leak when closing artist info while images are still downloading.\n- Saving an artist image now remembers the directory you saved to.\n- Clicking the trailing spacer in the artist image gallery no longer causes out-of-bounds clicks.\n- Scrolling an empty artist image gallery no longer triggers a bounds assertion.\n\nDevelopment builds, from every change since: [pre-releases](https://github.com/clementine-player/Clementine/releases)\n"
+        },
         {
           "version": "1.4.8",
           "name": "1.4.8",
@@ -592,7 +599,7 @@
     },
     "cmus": {
       "name": "cmus",
-      "lastFetch": "2026-12-06T15:51:20.847Z",
+      "lastFetch": "2026-12-07T19:58:01.794Z",
       "sourceUrl": "https://api.github.com/repos/cmus/cmus/releases",
       "releases": [
         {
@@ -662,7 +669,7 @@
     },
     "giada": {
       "name": "Giada",
-      "lastFetch": "2026-12-06T15:51:21.519Z",
+      "lastFetch": "2026-12-07T19:58:02.374Z",
       "sourceUrl": "https://api.github.com/repos/monocasual/giada/releases",
       "releases": [
         {
@@ -809,7 +816,7 @@
     },
     "guitarix": {
       "name": "Guitarix",
-      "lastFetch": "2026-12-06T15:51:21.793Z",
+      "lastFetch": "2026-12-07T19:58:02.741Z",
       "sourceUrl": "https://api.github.com/repos/brummer10/guitarix/releases",
       "releases": [
         {
@@ -899,7 +906,7 @@
     },
     "hydrogen": {
       "name": "Hydrogen",
-      "lastFetch": "2026-12-06T15:51:22.455Z",
+      "lastFetch": "2026-12-07T19:58:03.584Z",
       "sourceUrl": "https://api.github.com/repos/hydrogen-music/hydrogen/releases",
       "releases": [
         {
@@ -1018,7 +1025,7 @@
     },
     "lmms": {
       "name": "LMMS",
-      "lastFetch": "2026-12-06T15:51:22.898Z",
+      "lastFetch": "2026-12-07T19:58:04.134Z",
       "sourceUrl": "https://api.github.com/repos/LMMS/lmms/releases",
       "releases": [
         {
@@ -1165,7 +1172,7 @@
     },
     "mixxx": {
       "name": "Mixxx",
-      "lastFetch": "2026-12-06T15:51:23.179Z",
+      "lastFetch": "2026-12-07T19:58:04.531Z",
       "sourceUrl": "https://api.github.com/repos/mixxxdj/mixxx/releases",
       "releases": [
         {
@@ -1312,9 +1319,16 @@
     },
     "muse": {
       "name": "MusE",
-      "lastFetch": "2026-12-06T15:51:23.579Z",
+      "lastFetch": "2026-12-07T19:58:04.980Z",
       "sourceUrl": "https://api.github.com/repos/muse-sequencer/muse/releases",
       "releases": [
+        {
+          "version": "5.0.0",
+          "name": "MusE 5.0.0",
+          "releaseDate": "2026-12-07T04:20:05Z",
+          "releaseUrl": "https://github.com/muse-sequencer/muse/releases/tag/5.0.0",
+          "releaseNotes": "Milestone Qt6 version release.\r\nApart from major hand-editing obsolete and updated code for Qt6,\r\n and a few Qt6 specific changes, there is not much to report.\r\nVirtually the same code base as MusE 4.3.1for Qt5\r\n\r\nFor the complete list of changes see:\r\nhttps://github.com/muse-sequencer/muse/blob/5.0.0/src/ChangeLog\r\n\r\nThe homepage:\r\nhttps://muse-sequencer.github.io/\r\nDownload:\r\nhttps://github.com/muse-sequencer/muse/releases/download/5.0.0/muse-5.0.tar.gz\r\nhttps://github.com/muse-sequencer/muse/releases/download/5.0.0/MusE-5.0.0-x86_64.AppImage\r\nDemos page:\r\nhttps://github.com/muse-sequencer/muse/wiki/Demos\r\nForum:\r\nhttps://linuxmusicians.com/viewforum.php?f=61"
+        },
         {
           "version": "4.3.1",
           "name": "MusE 4.3.1",
@@ -1375,7 +1389,7 @@
     },
     "musescore": {
       "name": "MuseScore",
-      "lastFetch": "2026-12-06T15:51:24.260Z",
+      "lastFetch": "2026-12-07T19:58:05.710Z",
       "sourceUrl": "https://api.github.com/repos/musescore/MuseScore/releases",
       "releases": [
         {
@@ -1522,7 +1536,7 @@
     },
     "picard": {
       "name": "MusicBrainz Picard",
-      "lastFetch": "2026-12-06T15:51:25.103Z",
+      "lastFetch": "2026-12-07T19:58:06.573Z",
       "sourceUrl": "https://api.github.com/repos/metabrainz/picard/releases",
       "releases": [
         {
@@ -1669,7 +1683,7 @@
     },
     "qmplay2": {
       "name": "QMPlay2",
-      "lastFetch": "2026-12-06T15:51:25.823Z",
+      "lastFetch": "2026-12-07T19:58:07.451Z",
       "sourceUrl": "https://api.github.com/repos/zaps166/QMPlay2/releases",
       "releases": [
         {
@@ -1816,7 +1830,7 @@
     },
     "strawberry": {
       "name": "Strawberry",
-      "lastFetch": "2026-12-06T15:51:27.670Z",
+      "lastFetch": "2026-12-07T19:58:09.037Z",
       "sourceUrl": "https://api.github.com/repos/strawberrymusicplayer/strawberry/releases",
       "releases": [
         {
@@ -1963,7 +1977,7 @@
     },
     "surge": {
       "name": "Surge",
-      "lastFetch": "2026-12-06T15:51:27.992Z",
+      "lastFetch": "2026-12-07T19:58:09.308Z",
       "sourceUrl": "https://api.github.com/repos/surge-synthesizer/surge/releases",
       "releases": [
         {
@@ -1971,13 +1985,13 @@
           "name": "Nightly",
           "releaseDate": "2024-08-07T14:35:52Z",
           "releaseUrl": "https://github.com/surge-synthesizer/surge/releases/tag/Nightly",
-          "releaseNotes": "## SurgeXT Nightly Release\n\nThis is the nightly release of SurgeXT. Surge nightlies are usually quite stable, but they may contain bugs or incomplete features. Please use caution running this beta software.\n\nWe have a draft of our changelog available [here](https://surge-synthesizer.github.io/nightlychangelog/) although the change log can lag the nightly substantially.\n\nIf you want a stable production release, you can always find the latest stable release at [the Surge Website](https://surge-synthesizer.github.io)\n\nIn addition to these nightlies, we generate nightlies for a variety of flavors of Linux using [OpenBuildService](https://software.opensuse.org//download.html?project=home%3Asurge-synth-team&package=surge-xt-nightly)\n\nRelease updated  Sun Nov 29 19:55:23 UTC 2026\n\n- [5bc43b6](https://github.com/surge-synthesizer/surge/commit/5bc43b6a4abaa4d132c71df3b7ea89b80777a14b) : Scale standalone UI to fit when the window manager imposes the size (#8669)\n- [44a7cbb](https://github.com/surge-synthesizer/surge/commit/44a7cbbd123fc0920914b0a2b443cceab8741844) : Update JUCE fork (stuck border drag on Linux) (#8672)\n- [223f049](https://github.com/surge-synthesizer/surge/commit/223f049075bb40feeb2b53554979938b9e2437b3) : Say when the patch has unsaved edits to screen readers (#8664)\n- [ffbcb65](https://github.com/surge-synthesizer/surge/commit/ffbcb65ffbbfdb7a8b2338e452a3db500e25cd86) : Make slider changes made through the accessibility API undoable (#8665)\n- [9ed6f98](https://github.com/surge-synthesizer/surge/commit/9ed6f98fd1266b169eacef54ed7cc60ce2ce389f) : Stop momentary buttons reporting an on or off state (#8666)"
+          "releaseNotes": "## SurgeXT Nightly Release\n\nThis is the nightly release of SurgeXT. Surge nightlies are usually quite stable, but they may contain bugs or incomplete features. Please use caution running this beta software.\n\nWe have a draft of our changelog available [here](https://surge-synthesizer.github.io/nightlychangelog/) although the change log can lag the nightly substantially.\n\nIf you want a stable production release, you can always find the latest stable release at [the Surge Website](https://surge-synthesizer.github.io)\n\nIn addition to these nightlies, we generate nightlies for a variety of flavors of Linux using [OpenBuildService](https://software.opensuse.org//download.html?project=home%3Asurge-synth-team&package=surge-xt-nightly)\n\nRelease updated  Mon Dec 7 18:04:32 UTC 2026\n\n- [68356bc](https://github.com/surge-synthesizer/surge/commit/68356bc1fabfb30dd633d6280ea43e1465955a71) : Pool Twist oscillator memory so starting and ending a note doesn't allocate (#8674)\n- [36cf4ce](https://github.com/surge-synthesizer/surge/commit/36cf4cec6a89368f91232d832ee3283379d0ccd5) : Let the SSE complex multiply test tolerate fused multiply-add rounding (#8677)\n- [5bc43b6](https://github.com/surge-synthesizer/surge/commit/5bc43b6a4abaa4d132c71df3b7ea89b80777a14b) : Scale standalone UI to fit when the window manager imposes the size (#8669)\n- [44a7cbb](https://github.com/surge-synthesizer/surge/commit/44a7cbbd123fc0920914b0a2b443cceab8741844) : Update JUCE fork (stuck border drag on Linux) (#8672)\n- [223f049](https://github.com/surge-synthesizer/surge/commit/223f049075bb40feeb2b53554979938b9e2437b3) : Say when the patch has unsaved edits to screen readers (#8664)"
         }
       ]
     },
     "zynaddsubfx": {
       "name": "ZynAddSubFX",
-      "lastFetch": "2026-12-06T15:51:28.260Z",
+      "lastFetch": "2026-12-07T19:58:09.594Z",
       "sourceUrl": "https://api.github.com/repos/zynaddsubfx/zynaddsubfx/releases",
       "releases": [
         {
@@ -1991,7 +2005,7 @@
     },
     "caddy": {
       "name": "Caddy",
-      "lastFetch": "2026-12-06T15:51:31.885Z",
+      "lastFetch": "2026-12-07T19:58:13.811Z",
       "sourceUrl": "https://api.github.com/repos/caddyserver/caddy/releases",
       "releases": [
         {
@@ -2138,7 +2152,7 @@
     },
     "casaos": {
       "name": "CasaOS",
-      "lastFetch": "2026-12-06T15:51:32.762Z",
+      "lastFetch": "2026-12-07T19:58:15.105Z",
       "sourceUrl": "https://api.github.com/repos/IceWhaleTech/CasaOS/releases",
       "releases": [
         {
@@ -2285,7 +2299,7 @@
     },
     "dockge": {
       "name": "Dockge",
-      "lastFetch": "2026-12-06T15:51:33.047Z",
+      "lastFetch": "2026-12-07T19:58:15.539Z",
       "sourceUrl": "https://api.github.com/repos/louislam/dockge/releases",
       "releases": [
         {
@@ -2390,7 +2404,7 @@
     },
     "forgejo": {
       "name": "Forgejo",
-      "lastFetch": "2026-12-06T15:51:34.363Z",
+      "lastFetch": "2026-12-07T19:58:16.527Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/forgejo/forgejo/releases",
       "releases": [
         {
@@ -2537,7 +2551,7 @@
     },
     "gitea": {
       "name": "Gitea",
-      "lastFetch": "2026-12-06T15:51:38.787Z",
+      "lastFetch": "2026-12-07T19:58:20.359Z",
       "sourceUrl": "https://api.github.com/repos/go-gitea/gitea/releases",
       "releases": [
         {
@@ -2684,9 +2698,16 @@
     },
     "home-assistant": {
       "name": "Home Assistant",
-      "lastFetch": "2026-12-06T15:51:39.206Z",
+      "lastFetch": "2026-12-07T19:58:20.980Z",
       "sourceUrl": "https://api.github.com/repos/home-assistant/core/releases",
       "releases": [
+        {
+          "version": "2026.12.1",
+          "name": "2026.12.1",
+          "releaseDate": "2026-12-07T18:38:25Z",
+          "releaseUrl": "https://github.com/home-assistant/core/releases/tag/2026.12.1",
+          "releaseNotes": "- Bump bosch-shc-camera-client to 0.8.3 ([@mosandlt] - [#193834]) ([bosch_smart_camera docs]) (dependency)\r\n- Update ghcr.io/alexxit/go2rtc Docker tag to v1.10.0 (@renovatebot - [#195428]) ([go2rtc docs]) (dependency)\r\n- Log the reason when the Bosch Smart Camera list request fails ([@mosandlt] - [#195784]) ([bosch_smart_camera docs])\r\n- Fix missing SwitchBot Cloud remotes ([@XiaoLing-git] - [#196289]) ([switchbot_cloud docs])\r\n- Show the Shelly logo on media browser folders ([@balloob] - [#196251]) ([shelly docs])\r\n- Remove empty street names from Waze Travel Time filters ([@cpruijsen] - [#196334]) ([waze_travel_time docs])\r\n- Recover iCloud sessions rejected during setup ([@timlaing] - [#194535]) ([icloud docs])\r\n- Restore template cover tilt options ([@Petro31] - [#196133]) ([template docs])\r\n- Bump aioproxmox for ProxmoxVE to 0.2.0 ([@CoMPaTech] - [#195276]) ([proxmoxve docs]) (dependency)\r\n- Bump aioproxmox to 0.2.1 ([@CoMPaTech] - [#196350]) ([proxmoxve docs]) (dependency)\r\n- Handle every tool call delta in a llama.cpp stream chunk ([@cpruijsen] - [#195880]) ([llama_cpp docs])\r\n- Create Teslemetry grid services power sensor from site info ([@Bre77] - [#195950]) ([teslemetry docs])\r\n- Only prefix KNX suggestion names shared between devices ([@farmio] - [#196301]) ([knx docs])\r\n- Fix eufy light and switch power state type for protobuf v7 ([@jlclarkrx] - [#196231]) ([eufy docs])\r\n- Bump aiohue to 4.9.3 ([@marcelveldt] - [#196233]) ([hue docs]) (dependency)\r\n- Fix RuntimeError on Motionblinds close ([@starkillerOG] - [#196364]) ([motion_blinds docs])\r\n- Fix minimum brightness step value in light action selector ([@chvogel] - [#196227]) ([light docs])\r\n- Fetch older Withings readings for sensors without a value ([@somansch] - [#196207]) ([withings docs])\r\n- Add invalid_auth exception translation to Nintendo Parental Controls ([@joostlek] - [#196375]) ([nintendo_parental_controls docs])\r\n- Allow setting up the Telldus Live local API again ([@gjohansson-ST] - [#196491]) ([tellduslive docs])\r\n- Play media on the selected Music Assistant player when it is in a group ([@marcelveldt] - [#192013]) ([music_assistant docs])\r\n- Bump python-hotspring to 5.0.2 ([@Moustachauve] - [#196529]) ([hotspring docs]) (dependency)\r\n- Report MIME types when browsing iCloud media ([@balloobbot] - [#196495]) ([icloud docs])\r\n- Accept apps_local archive name for the local add-ons folder in backups ([@DigoArj] - [#196511]) ([backup docs])\r\n- Fix stale Ambient Weather Station values when a sensor key is missing ([@gmann14] - [#196378]) ([ambient_station docs])\r\n- Don't let numeric state trigger overwrite the trace of other runs ([@Mieoin] - [#195948]) ([homeassistant docs])\r\n- Mark Freebox entities unavailable while the router cannot be updated ([@ghidosoft] - [#196603]) ([freebox docs])\r\n- Make find_paths_unserializable_data terminate on circular data ([@emontnemery] - [#196432])\r\n- Make Matter contact sensor the device's primary entity ([@lboue] - [#196268]) ([matter docs])\r\n- Bump knx-frontend to 2026.12.3.95500 ([@farmio] - [#196345]) ([knx docs]) (dependency)\r\n- Bump frontend to 20261125.5 ([@bramkragten] - [#196663]) ([frontend docs]) (dependency)\r\n- Suggest a KNX channel once for multiple platforms ([@farmio] - [#196317]) ([knx docs])\r\n- Use display_name for Roborock water_box_mode select options ([@allenporter] - [#191300]) ([roborock docs])\r\n- Bump python-homewizard-energy to 10.4.1 ([@lexpostma] - [#195759]) ([homewizard docs]) (dependency)\r\n- Bump aioipp to 0.22.0 ([@brianegge] - [#195833]) ([ipp docs]) (dependency)\r\n- Explain TLS failures in the IPP config flow ([@brianegge] - [#195834]) ([ipp docs])\r\n- Fix UniFi device temperature scaling ([@Kane610] - [#196762]) ([unifi docs])\r\n- Fix Alexa Devices to-do items added by voice showing last ([@ApocalypseMike] - [#196769]) ([alexa_devices docs])\r\n- Bump DoorBirdPy to 3.0.14 ([@pierrenicolasr] - [#196805]) ([doorbird docs]) (dependency)\r\n- Bump python-duco-connectivity to 0.19.0 ([@ronaldvdmeer] - [#196803]) ([duco docs]) (dependency)\r\n- Fix Xbox storage sensors when a console is removed ([@scardus] - [#196870]) ([xbox docs])\r\n- Bump pyEmby to 1.11 ([@mezz64] - [#196861]) ([emby docs]) (dependency)\r\n- Bump python-picnic-api2 to 2.0.4 and store a device ID per config entry ([@codesalatdev] - [#196856]) ([picnic docs]) (dependency)\r\n- Bump solarlog_cli to 0.7.4 ([@dontinelli] - [#196834]) ([solarlog docs]) (dependency)\r\n- Add new LG TV codes to LG Infrared ([@abmantis] - [#195536]) ([lg_infrared docs])\r\n- Fall back to older TLS cipher suites for IPPS printers that need them ([@brianegge] - [#195628]) ([ipp docs])\r\n- Fix MQTT losing all subscriptions after a wildcard unsubscribe race ([@pcc0x] - [#196903]) ([mqtt docs])\r\n- Bump aioswitcher to 6.8.0 ([@thecode] - [#197015]) ([switcher_kis docs]) (dependency)\r\n- Bump aioshelly to 14.8.0 ([@thecode] - [#197013]) ([shelly docs]) (dependency)\r\n- Update Shelly RPC cover position support when calibration changes ([@thecode] - [#196788]) ([shelly docs])\r\n- Avoid Telldus per-device info requests during discovery ([@ToBPower] - [#190901]) ([tellduslive docs])\r\n- Fix IoTaWatt power factor sensor crashing without a value ([@jyavenard] - [#197010]) ([iotawatt docs])\r\n- Bump aioimmich to 0.19.0 ([@mib1185] - [#196940]) ([immich docs]) (dependency)\r\n- Bump reolink_aio to 0.23.3 ([@starkillerOG] - [#197086]) ([reolink docs]) (dependency)\r\n- Update infrared-protocols to 10.9.0 (@renovatebot - [#196621]) ([infrared docs]) (dependency)\r\n- Fix CI failure caused by obsolete Kodi dependency exception ([@BookCatKid] - [#196775])\r\n\r\n[#190901]: https://github.com/home-assistant/core/pull/190901\r\n[#191300]: https://github.com/home-assistant/core/pull/191300\r\n[#192013]: https://github.com/home-assistant/core/pull/192013\r\n[#193834]: https://github.com/home-assistant/core/pull/193834\r\n[#194535]: https://github.com/home-assistant/core/pull/194535\r\n[#195276]: https://github.com/home-assistant/core/pull/195276\r\n[#195428]: https://github.com/home-assistant/core/pull/195428\r\n[#195536]: https://github.com/home-assistant/core/pull/195536\r\n[#195628]: https://github.com/home-assistant/core/pull/195628\r\n[#195759]: https://github.com/home-assistant/core/pull/195759\r\n[#195784]: https://github.com/home-assistant/core/pull/195784\r\n[#195833]: https://github.com/home-assistant/core/pull/195833\r\n[#195834]: https://github.com/home-assistant/core/pull/195834\r\n[#195880]: https://github.com/home-assistant/core/pull/195880\r\n[#195948]: https://github.com/home-assistant/core/pull/195948\r\n[#195950]: https://github.com/home-assistant/core/pull/195950\r\n[#196133]: https://github.com/home-assistant/core/pull/196133\r\n[#196207]: https://github.com/home-assistant/core/pull/196207\r\n[#196227]: https://github.com/home-assistant/core/pull/196227\r\n[#196231]: https://github.com/home-assistant/core/pull/196231\r\n[#196233]: https://github.com/home-assistant/core/pull/196233\r\n[#196251]: https://github.com/home-assistant/core/pull/196251\r\n[#196268]: https://github.com/home-assistant/core/pull/196268\r\n[#196289]: https://github.com/home-assistant/core/pull/196289\r\n[#196301]: https://github.com/home-assistant/core/pull/196301\r\n[#196317]: https://github.com/home-assistant/core/pull/196317\r\n[#196334]: https://github.com/home-assistant/core/pull/196334\r\n[#196345]: https://github.com/home-assistant/core/pull/196345\r\n[#196350]: https://github.com/home-assistant/core/pull/196350\r\n[#196364]: https://github.com/home-assistant/core/pull/196364\r\n[#196375]: https://github.com/home-assistant/core/pull/196375\r\n[#196378]: https://github.com/home-assistant/core/pull/196378\r\n[#196432]: https://github.com/home-assistant/core/pull/196432\r\n[#196491]: https://github.com/home-assistant/core/pull/196491\r\n[#196495]: https://github.com/home-assistant/core/pull/196495\r\n[#196511]: https://github.com/home-assistant/core/pull/196511\r\n[#196529]: https://github.com/home-assistant/core/pull/196529\r\n[#196603]: https://github.com/home-assistant/core/pull/196603\r\n[#196621]: https://github.com/home-assistant/core/pull/196621\r\n[#196663]: https://github.com/home-assistant/core/pull/196663\r\n[#196762]: https://github.com/home-assistant/core/pull/196762\r\n[#196769]: https://github.com/home-assistant/core/pull/196769\r\n[#196775]: https://github.com/home-assistant/core/pull/196775\r\n[#196788]: https://github.com/home-assistant/core/pull/196788\r\n[#196803]: https://github.com/home-assistant/core/pull/196803\r\n[#196805]: https://github.com/home-assistant/core/pull/196805\r\n[#196834]: https://github.com/home-assistant/core/pull/196834\r\n[#196856]: https://github.com/home-assistant/core/pull/196856\r\n[#196861]: https://github.com/home-assistant/core/pull/196861\r\n[#196870]: https://github.com/home-assistant/core/pull/196870\r\n[#196903]: https://github.com/home-assistant/core/pull/196903\r\n[#196940]: https://github.com/home-assistant/core/pull/196940\r\n[#197010]: https://github.com/home-assistant/core/pull/197010\r\n[#197013]: https://github.com/home-assistant/core/pull/197013\r\n[#197015]: https://github.com/home-assistant/core/pull/197015\r\n[#197086]: https://github.com/home-assistant/core/pull/197086\r\n[@ApocalypseMike]: https://github.com/ApocalypseMike\r\n[@BookCatKid]: https://github.com/BookCatKid\r\n[@Bre77]: https://github.com/Bre77\r\n[@CoMPaTech]: https://github.com/CoMPaTech\r\n[@DigoArj]: https://github.com/DigoArj\r\n[@Kane610]: https://github.com/Kane610\r\n[@Mieoin]: https://github.com/Mieoin\r\n[@Moustachauve]: https://github.com/Moustachauve\r\n[@Petro31]: https://github.com/Petro31\r\n[@ToBPower]: https://github.com/ToBPower\r\n[@XiaoLing-git]: https://github.com/XiaoLing-git\r\n[@abmantis]: https://github.com/abmantis\r\n[@allenporter]: https://github.com/allenporter\r\n[@balloob]: https://github.com/balloob\r\n[@balloobbot]: https://github.com/balloobbot\r\n[@bramkragten]: https://github.com/bramkragten\r\n[@brianegge]: https://github.com/brianegge\r\n[@chvogel]: https://github.com/chvogel\r\n[@codesalatdev]: https://github.com/codesalatdev\r\n[@cpruijsen]: https://github.com/cpruijsen\r\n[@dontinelli]: https://github.com/dontinelli\r\n[@emontnemery]: https://github.com/emontnemery\r\n[@farmio]: https://github.com/farmio\r\n[@ghidosoft]: https://github.com/ghidosoft\r\n[@gjohansson-ST]: https://github.com/gjohansson-ST\r\n[@gmann14]: https://github.com/gmann14\r\n[@jlclarkrx]: https://github.com/jlclarkrx\r\n[@joostlek]: https://github.com/joostlek\r\n[@jyavenard]: https://github.com/jyavenard\r\n[@lboue]: https://github.com/lboue\r\n[@lexpostma]: https://github.com/lexpostma\r\n[@marcelveldt]: https://github.com/marcelveldt\r\n[@mezz64]: https://github.com/mezz64\r\n[@mib1185]: https://github.com/mib1185\r\n[@mosandlt]: https://github.com/mosandlt\r\n[@pcc0x]: https://github.com/pcc0x\r\n[@pierrenicolasr]: https://github.com/pierrenicolasr\r\n[@ronaldvdmeer]: https://github.com/ronaldvdmeer\r\n[@scardus]: https://github.com/scardus\r\n[@somansch]: https://github.com/somansch\r\n[@starkillerOG]: https://github.com/starkillerOG\r\n[@thecode]: https://github.com/thecode\r\n[@timlaing]: https://github.com/timlaing\r\n[alexa_devices docs]: https://www.home-assistant.io/integrations/alexa_devices/\r\n[ambient_station docs]: https://www.home-assistant.io/integrations/ambient_station/\r\n[backup docs]: https://www.home-assistant.io/integrations/backup/\r\n[bosch_smart_camera docs]: https://www.home-assistant.io/integrations/bosch_smart_camera/\r\n[doorbird docs]: https://www.home-assistant.io/integrations/doorbird/\r\n[duco docs]: https://www.home-assistant.io/integrations/duco/\r\n[emby docs]: https://www.home-assistant.io/integrations/emby/\r\n[eufy docs]: https://www.home-assistant.io/integrations/eufy/\r\n[freebox docs]: https://www.home-assistant.io/integrations/freebox/\r\n[frontend docs]: https://www.home-assistant.io/integrations/frontend/\r\n[go2rtc docs]: https://www.home-assistant.io/integrations/go2rtc/\r\n[homeassistant docs]: https://www.home-assistant.io/integrations/homeassistant/\r\n[homewizard docs]: https://www.home-assistant.io/integrations/homewizard/\r\n[hotspring docs]: https://www.home-assistant.io/integrations/hotspring/\r\n[hue docs]: https://www.home-assistant.io/integrations/hue/\r\n[icloud docs]: https://www.home-assistant.io/integrations/icloud/\r\n[immich docs]: https://www.home-assistant.io/integrations/immich/\r\n[infrared docs]: https://www.home-assistant.io/integrations/infrared/\r\n[iotawatt docs]: https://www.home-assistant.io/integrations/iotawatt/\r\n[ipp docs]: https://www.home-assistant.io/integrations/ipp/\r\n[knx docs]: https://www.home-assistant.io/integrations/knx/\r\n[lg_infrared docs]: https://www.home-assistant.io/integrations/lg_infrared/\r\n[light docs]: https://www.home-assistant.io/integrations/light/\r\n[llama_cpp docs]: https://www.home-assistant.io/integrations/llama_cpp/\r\n[matter docs]: https://www.home-assistant.io/integrations/matter/\r\n[motion_blinds docs]: https://www.home-assistant.io/integrations/motion_blinds/\r\n[mqtt docs]: https://www.home-assistant.io/integrations/mqtt/\r\n[music_assistant docs]: https://www.home-assistant.io/integrations/music_assistant/\r\n[nintendo_parental_controls docs]: https://www.home-assistant.io/integrations/nintendo_parental_controls/\r\n[picnic docs]: https://www.home-assistant.io/integrations/picnic/\r\n[proxmoxve docs]: https://www.home-assistant.io/integrations/proxmoxve/\r\n[reolink docs]: https://www.home-assistant.io/integrations/reolink/\r\n[roborock docs]: https://www.home-assistant.io/integrations/roborock/\r\n[shelly docs]: https://www.home-assistant.io/integrations/shelly/\r\n[solarlog docs]: https://www.home-assistant.io/integrations/solarlog/\r\n[switchbot_cloud docs]: https://www.home-assistant.io/integrations/switchbot_cloud/\r\n[switcher_kis docs]: https://www.home-assistant.io/integrations/switcher_kis/\r\n[tellduslive docs]: https://www.home-assistant.io/integrations/tellduslive/\r\n[template docs]: https://www.home-assistant.io/integrations/template/\r\n[teslemetry docs]: https://www.home-assistant.io/integrations/teslemetry/\r\n[unifi docs]: https://www.home-assistant.io/integrations/unifi/\r\n[waze_travel_time docs]: https://www.home-assistant.io/integrations/waze_travel_time/\r\n[withings docs]: https://www.home-assistant.io/integrations/withings/\r\n[xbox docs]: https://www.home-assistant.io/integrations/xbox/"
+        },
         {
           "version": "2026.12.0",
           "name": "2026.12.0",
@@ -2819,19 +2840,12 @@
           "releaseDate": "2026-08-05T15:23:11Z",
           "releaseUrl": "https://github.com/home-assistant/core/releases/tag/2026.8.0",
           "releaseNotes": "https://www.home-assistant.io/blog/2026/08/05/release-20268/"
-        },
-        {
-          "version": "2026.7.4",
-          "name": "2026.7.4",
-          "releaseDate": "2026-07-24T07:32:30Z",
-          "releaseUrl": "https://github.com/home-assistant/core/releases/tag/2026.7.4",
-          "releaseNotes": "- Fix for ProxmoxVE compoenent failing authentication with realms containg upper case letters. ([@crmason2] - [#176742]) ([proxmoxve docs])\r\n- Bump yoto-api to 4.3.2 ([@piitaya] - [#176987]) ([yoto docs]) (dependency)\r\n- Fix Envoy diagnostics fixture download on non-UTF-8 responses ([@genestealer] - [#177008]) ([enphase_envoy docs])\r\n- Bump pybravia to 0.5.1 ([@Drafteed] - [#177076]) ([braviatv docs]) (dependency)\r\n- Bump yarl to 1.24.5 ([@bdraco] - [#177097]) (dependency)\r\n- Bump aiohttp to 3.14.3 ([@bdraco] - [#177105]) (dependency)\r\n- Bump pylamarzocco to 2.4.3 ([@zweckj] - [#177151]) ([lamarzocco docs]) (dependency)\r\n\r\n[#175548]: https://github.com/home-assistant/core/pull/175548\r\n[#176241]: https://github.com/home-assistant/core/pull/176241\r\n[#176742]: https://github.com/home-assistant/core/pull/176742\r\n[#176987]: https://github.com/home-assistant/core/pull/176987\r\n[#177008]: https://github.com/home-assistant/core/pull/177008\r\n[#177021]: https://github.com/home-assistant/core/pull/177021\r\n[#177076]: https://github.com/home-assistant/core/pull/177076\r\n[#177097]: https://github.com/home-assistant/core/pull/177097\r\n[#177105]: https://github.com/home-assistant/core/pull/177105\r\n[#177151]: https://github.com/home-assistant/core/pull/177151\r\n[@Drafteed]: https://github.com/Drafteed\r\n[@bdraco]: https://github.com/bdraco\r\n[@crmason2]: https://github.com/crmason2\r\n[@frenck]: https://github.com/frenck\r\n[@genestealer]: https://github.com/genestealer\r\n[@piitaya]: https://github.com/piitaya\r\n[@zweckj]: https://github.com/zweckj\r\n[braviatv docs]: https://www.home-assistant.io/integrations/braviatv/\r\n[enphase_envoy docs]: https://www.home-assistant.io/integrations/enphase_envoy/\r\n[lamarzocco docs]: https://www.home-assistant.io/integrations/lamarzocco/\r\n[proxmoxve docs]: https://www.home-assistant.io/integrations/proxmoxve/\r\n[yoto docs]: https://www.home-assistant.io/integrations/yoto/"
         }
       ]
     },
     "jellyfin": {
       "name": "Jellyfin",
-      "lastFetch": "2026-12-06T15:51:39.988Z",
+      "lastFetch": "2026-12-07T19:58:21.907Z",
       "sourceUrl": "https://api.github.com/repos/jellyfin/jellyfin/releases",
       "releases": [
         {
@@ -2978,7 +2992,7 @@
     },
     "memos": {
       "name": "Memos",
-      "lastFetch": "2026-12-06T15:51:40.727Z",
+      "lastFetch": "2026-12-07T19:58:22.600Z",
       "sourceUrl": "https://api.github.com/repos/usememos/memos/releases",
       "releases": [
         {
@@ -3125,7 +3139,7 @@
     },
     "minio": {
       "name": "MinIO",
-      "lastFetch": "2026-12-06T15:51:43.068Z",
+      "lastFetch": "2026-12-07T19:58:25.206Z",
       "sourceUrl": "https://api.github.com/repos/minio/minio/releases",
       "releases": [
         {
@@ -3272,7 +3286,7 @@
     },
     "nextcloud-server": {
       "name": "Nextcloud Server",
-      "lastFetch": "2026-12-06T15:51:43.474Z",
+      "lastFetch": "2026-12-07T19:58:25.787Z",
       "sourceUrl": "https://api.github.com/repos/nextcloud/server/releases",
       "releases": [
         {
@@ -3419,7 +3433,7 @@
     },
     "openproject": {
       "name": "OpenProject",
-      "lastFetch": "2026-12-06T15:51:43.979Z",
+      "lastFetch": "2026-12-07T19:58:26.413Z",
       "sourceUrl": "https://api.github.com/repos/opf/openproject/releases",
       "releases": [
         {
@@ -3566,7 +3580,7 @@
     },
     "owncast": {
       "name": "Owncast",
-      "lastFetch": "2026-12-06T15:51:44.379Z",
+      "lastFetch": "2026-12-07T19:58:26.890Z",
       "sourceUrl": "https://api.github.com/repos/owncast/owncast/releases",
       "releases": [
         {
@@ -3713,7 +3727,7 @@
     },
     "owncloud-ocis": {
       "name": "ownCloud oCIS",
-      "lastFetch": "2026-12-06T15:51:45.702Z",
+      "lastFetch": "2026-12-07T19:58:28.434Z",
       "sourceUrl": "https://api.github.com/repos/owncloud/ocis/releases",
       "releases": [
         {
@@ -3860,7 +3874,7 @@
     },
     "peertube": {
       "name": "PeerTube",
-      "lastFetch": "2026-12-06T15:51:46.372Z",
+      "lastFetch": "2026-12-07T19:58:29.179Z",
       "sourceUrl": "https://api.github.com/repos/Chocobozzz/PeerTube/releases",
       "releases": [
         {
@@ -4007,7 +4021,7 @@
     },
     "pixelfed": {
       "name": "Pixelfed",
-      "lastFetch": "2026-12-06T15:51:46.735Z",
+      "lastFetch": "2026-12-07T19:58:29.611Z",
       "sourceUrl": "https://api.github.com/repos/pixelfed/pixelfed/releases",
       "releases": [
         {
@@ -4154,7 +4168,7 @@
     },
     "runtipi": {
       "name": "Runtipi",
-      "lastFetch": "2026-12-06T15:51:47.467Z",
+      "lastFetch": "2026-12-07T19:58:30.588Z",
       "sourceUrl": "https://api.github.com/repos/meienberger/runtipi/releases",
       "releases": [
         {
@@ -4301,7 +4315,7 @@
     },
     "seafile": {
       "name": "Seafile",
-      "lastFetch": "2026-12-06T15:51:47.765Z",
+      "lastFetch": "2026-12-07T19:58:30.948Z",
       "sourceUrl": "https://api.github.com/repos/haiwen/seafile/releases",
       "releases": [
         {
@@ -4448,9 +4462,30 @@
     },
     "traefik": {
       "name": "Traefik",
-      "lastFetch": "2026-12-06T15:51:49.052Z",
+      "lastFetch": "2026-12-07T19:58:32.692Z",
       "sourceUrl": "https://api.github.com/repos/traefik/traefik/releases",
       "releases": [
+        {
+          "version": "v3.8.1",
+          "name": "v3.8.1",
+          "releaseDate": "2026-12-07T07:47:04Z",
+          "releaseUrl": "https://github.com/traefik/traefik/releases/tag/v3.8.1",
+          "releaseNotes": "**Important:** Please read the [migration guide](https://doc.traefik.io/traefik/v3.8/migrate/v3/#v381).\r\n\r\n**Bug fixes:**\r\n- **[acme]** Bump github.com/go-acme/lego/v5 to v5.8.2 ([#14413](https://github.com/traefik/traefik/pull/14413) @ldez)\r\n- **[fastproxy]** Do not block FastProxy requests waiting for the response headers ([#14308](https://github.com/traefik/traefik/pull/14308) @kevinpollet)\r\n- **[http3]** Bump github.com/quic-go/quic-go to v0.66.0 ([#14373](https://github.com/traefik/traefik/pull/14373) @jnoordsij)\r\n- **[k8s/crd, k8s/gatewayapi]** Consider endpoints with a nil ready condition as ready ([#14223](https://github.com/traefik/traefik/pull/14223) @zl86790)\r\n- **[k8s/ingress]** Fallback to ClusterIP when published service has no ExternalIPs ([#13357](https://github.com/traefik/traefik/pull/13357) @goingforstudying-ctrl)\r\n- **[k8s/ingress, k8s/crd, k8s/gatewayapi]** Reject cross-provider references when crossProviderNamespaces is empty ([#14384](https://github.com/traefik/traefik/pull/14384) @youkoulayley)\r\n- **[kv]** Bump go.etcd.io/etcd modules to v3.7.4 ([#14429](https://github.com/traefik/traefik/pull/14429) @amazon7737)\r\n- **[metrics]** Fix open connections gauge with StatsD and InfluxDB2 ([#14374](https://github.com/traefik/traefik/pull/14374) @rtribotte)\r\n- **[plugins]** Resolve WASM plugin mounts with os.Root ([#14435](https://github.com/traefik/traefik/pull/14435) @juliens)\r\n- **[server]** Fix TLS options shared across routers on the same entry point ([#14421](https://github.com/traefik/traefik/pull/14421) @kevinpollet)\r\n- **[service]** Warn when a mirroring service has no maxBodySize limit ([#14416](https://github.com/traefik/traefik/pull/14416) @kunalvirwal)\r\n- **[tls]** Support post-quantum curve preferences and warn when none is set ([#14453](https://github.com/traefik/traefik/pull/14453) @rtribotte)\r\n- **[tls]** Fix panic when serving a nil default TLS certificate ([#14407](https://github.com/traefik/traefik/pull/14407) @lingyicute)\r\n- **[tls, file]** Do not ignore unreadable CA files ([#14430](https://github.com/traefik/traefik/pull/14430) @youkoulayley)\r\n\r\n**Documentation:**\r\n- **[k8s]** Fix crossProviderNamespaces default in documentation ([#14399](https://github.com/traefik/traefik/pull/14399) @kevinpollet)\r\n- **[middleware, service]** Warn on unlimited body buffering in mirroring, failover and forwardAuth ([#14415](https://github.com/traefik/traefik/pull/14415) @kunalvirwal)\r\n- **[plugins]** Document Yaegi v2 opt-in on the Extend Traefik page ([#14368](https://github.com/traefik/traefik/pull/14368) @nmengin)\r\n- Add v3.8 to supported version docs ([#14369](https://github.com/traefik/traefik/pull/14369) @jnoordsij)\r\n- Document that the Forwarded header is passed through unchanged ([#14385](https://github.com/traefik/traefik/pull/14385) @emilevauge)\r\n- Update active support end date for v3.7 ([#14370](https://github.com/traefik/traefik/pull/14370) @kevinpollet)"
+        },
+        {
+          "version": "v3.7.21",
+          "name": "v3.7.21",
+          "releaseDate": "2026-12-07T07:46:28Z",
+          "releaseUrl": "https://github.com/traefik/traefik/releases/tag/v3.7.21",
+          "releaseNotes": "**Important:** Please read the [migration guide](https://doc.traefik.io/traefik/v3.7/migrate/v3/#v3721).\r\n\r\n**Bug fixes:**\r\n- **[k8s/ingress, k8s/crd, k8s/gatewayapi]** Reject cross-provider references when crossProviderNamespaces is empty ([#14384](https://github.com/traefik/traefik/pull/14384) @youkoulayley)\r\n- **[plugins]** Resolve WASM plugin mounts with os.Root ([#14435](https://github.com/traefik/traefik/pull/14435) @juliens)\r\n- **[server]** Fix TLS options shared across routers on the same entry point ([#14421](https://github.com/traefik/traefik/pull/14421) @kevinpollet)\r\n- **[service]** Warn when a mirroring service has no maxBodySize limit ([#14416](https://github.com/traefik/traefik/pull/14416) @kunalvirwal)\r\n- **[tls]** Support post-quantum curve preferences and warn when none is set ([#14453](https://github.com/traefik/traefik/pull/14453) @rtribotte)\r\n- **[tls, file]** Do not ignore unreadable CA files ([#14430](https://github.com/traefik/traefik/pull/14430) @youkoulayley)\r\n\r\n**Documentation:**\r\n- **[k8s]** Fix crossProviderNamespaces default in documentation ([#14399](https://github.com/traefik/traefik/pull/14399) @kevinpollet)\r\n- **[middleware, service]** Warn on unlimited body buffering in mirroring, failover and forwardAuth ([#14415](https://github.com/traefik/traefik/pull/14415) @kunalvirwal)\r\n- Update active support end date for v3.7 ([#14370](https://github.com/traefik/traefik/pull/14370) @kevinpollet)\r\n"
+        },
+        {
+          "version": "v2.11.65",
+          "name": "v2.11.65",
+          "releaseDate": "2026-12-07T07:45:27Z",
+          "releaseUrl": "https://github.com/traefik/traefik/releases/tag/v2.11.65",
+          "releaseNotes": "**Important:** Please read the [migration guide](https://doc.traefik.io/traefik/v2.11/migration/v2/#v21165).\r\n\r\n**Bug fixes:**\r\n- **[k8s/ingress, k8s/crd, k8s/gatewayapi]** Reject cross-provider references when crossProviderNamespaces is empty ([#14384](https://github.com/traefik/traefik/pull/14384) @youkoulayley)\r\n- **[server]** Fix TLS options shared across routers on the same entry point ([#14421](https://github.com/traefik/traefik/pull/14421) @kevinpollet)\r\n- **[service]** Warn when a mirroring service has no maxBodySize limit ([#14416](https://github.com/traefik/traefik/pull/14416) @kunalvirwal)\r\n- **[tls]** Support post-quantum curve preferences and warn when none is set ([#14453](https://github.com/traefik/traefik/pull/14453) @rtribotte)\r\n- **[tls, file]** Do not ignore unreadable CA files ([#14430](https://github.com/traefik/traefik/pull/14430) @youkoulayley)\r\n"
+        },
         {
           "version": "v3.8.0",
           "name": "v3.8.0",
@@ -4569,33 +4604,12 @@
           "releaseDate": "2026-09-04T12:23:52Z",
           "releaseUrl": "https://github.com/traefik/traefik/releases/tag/v2.11.57",
           "releaseNotes": "**Important:** Please read the [migration guide](https://doc.traefik.io/traefik/v2.11/migration/v2/#v21157).\n\n**CVE fixed:**\n- Advisory [GHSA-qqjf-53cj-pwvv](https://github.com/traefik/traefik/security/advisories/GHSA-qqjf-53cj-pwvv)\n- Advisory [GHSA-f52w-8j3h-j724](https://github.com/traefik/traefik/security/advisories/GHSA-f52w-8j3h-j724)\n- Advisory [GHSA-w4v4-9rw7-5326](https://github.com/traefik/traefik/security/advisories/GHSA-w4v4-9rw7-5326)\n\n**Bug fixes:**\n- **[acme]** Disable recursive nss propagation by default for DNS challenge ([#13830](https://github.com/traefik/traefik/pull/13830) @rtribotte)\n- **[http3]** Dedicate a transport per HTTP/3 client connection ([#13812](https://github.com/traefik/traefik/pull/13812) @sdelicata)\n- **[server]** Deny request with an opaque request target ([#13796](https://github.com/traefik/traefik/pull/13796) @sdelicata)\n- **[server]** Do not forward h2c upgrade headers to the backend ([#13797](https://github.com/traefik/traefik/pull/13797) @sdelicata)\n\n"
-        },
-        {
-          "version": "v3.7.12",
-          "name": "v3.7.12",
-          "releaseDate": "2026-08-26T13:42:21Z",
-          "releaseUrl": "https://github.com/traefik/traefik/releases/tag/v3.7.12",
-          "releaseNotes": "**Important:** Please read the [migration guide](https://doc.traefik.io/traefik/v3.7/migrate/v3/#v3712).\n\n**CVE fixed:**\n- Advisory [GHSA-cjr6-pf59-jq29](https://github.com/traefik/traefik/security/advisories/GHSA-cjr6-pf59-jq29)\n- Advisory [GHSA-7ghq-v6jf-g56c](https://github.com/traefik/traefik/security/advisories/GHSA-7ghq-v6jf-g56c)\n- Advisory [GHSA-rf44-j88r-hh8c](https://github.com/traefik/traefik/security/advisories/GHSA-rf44-j88r-hh8c)\n\n**Bug fixes:**\n- **[fastproxy]** Bump github.com/valyala/fasthttp to v1.73.0 ([#13769](https://github.com/traefik/traefik/pull/13769) @mmatur)\n- **[file]** Include the filename in file provider configuration errors ([#13527](https://github.com/traefik/traefik/pull/13527) @lazerg)\n- **[http3]** Apply read timeout, idle timeout, and max header bytes for HTTP/3 ([#13717](https://github.com/traefik/traefik/pull/13717) @gndz07)\n- **[k8s]** Fix typos in docs and an OCSP log message ([#13722](https://github.com/traefik/traefik/pull/13722) @MsfPablo)\n- **[k8s, k8s/ingress-nginx]** Fix redirect www host with a non-numeric port ([#13708](https://github.com/traefik/traefik/pull/13708) @mmatur)\n- **[k8s/ingress-nginx]** Fix TLS option name collision across namespaces in the ingress-nginx provider ([#13721](https://github.com/traefik/traefik/pull/13721) @gndz07)\n- **[server]** Add an entry point option to handle request headers with aliasing names ([#13720](https://github.com/traefik/traefik/pull/13720) @rtribotte)\n- **[tcp, udp]** Reject negative weights in TCP and UDP weighted services ([#13749](https://github.com/traefik/traefik/pull/13749) @rtribotte)\n- Bump etcd client modules to v3.5.33 ([#13756](https://github.com/traefik/traefik/pull/13756) @mmatur)\n\n**Documentation:**\n- **[k8s]** Update redirections block reference in basic.md ([#13723](https://github.com/traefik/traefik/pull/13723) @Larzenegger)\n- **[k8s]** Fix formatting in Kubernetes setup guide ([#13742](https://github.com/traefik/traefik/pull/13742) @stefkiourk)\n- **[security]** Document the security threat model and settled security decisions ([#13740](https://github.com/traefik/traefik/pull/13740) @emilevauge)\n- **[service]** Clarify ServersTransport behavior for the errors middleware in Kubernetes ([#13531](https://github.com/traefik/traefik/pull/13531) @lazerg)\n- Fix v3.7.11 migration guide ([#13730](https://github.com/traefik/traefik/pull/13730) @gndz07)\n- Move Jean-Baptiste Doumenjou and Mathieu Lonjaret to past maintainers ([#13736](https://github.com/traefik/traefik/pull/13736) @emilevauge)\n- Reduce SECURITY.md to a pointer to the security documentation ([#13732](https://github.com/traefik/traefik/pull/13732) @emilevauge)\n- Update end of support dates ([#13712](https://github.com/traefik/traefik/pull/13712) @nmengin)\n\n"
-        },
-        {
-          "version": "v2.11.56",
-          "name": "v2.11.56",
-          "releaseDate": "2026-08-26T13:40:05Z",
-          "releaseUrl": "https://github.com/traefik/traefik/releases/tag/v2.11.56",
-          "releaseNotes": "**Important:** Please read the [migration guide](https://doc.traefik.io/traefik/v2.11/migration/v2/#v21156).\n\n**CVE fixed:**\n- Advisory [GHSA-7ghq-v6jf-g56c](https://github.com/traefik/traefik/security/advisories/GHSA-7ghq-v6jf-g56c)\n- Advisory [GHSA-rf44-j88r-hh8c](https://github.com/traefik/traefik/security/advisories/GHSA-rf44-j88r-hh8c)\n\n**Bug fixes:**\n- **[http3]** Apply read timeout, idle timeout, and max header bytes for HTTP/3 ([#13717](https://github.com/traefik/traefik/pull/13717) @gndz07)\n- **[server]** Add an entry point option to handle request headers with aliasing names ([#13720](https://github.com/traefik/traefik/pull/13720) @rtribotte)\n- **[tcp, udp]** Reject negative weights in TCP and UDP weighted services ([#13749](https://github.com/traefik/traefik/pull/13749) @rtribotte)\n- Bump etcd client modules to v3.5.33 ([#13756](https://github.com/traefik/traefik/pull/13756) @mmatur)\n\n"
-        },
-        {
-          "version": "v3.7.11",
-          "name": "v3.7.11",
-          "releaseDate": "2026-08-19T06:44:44Z",
-          "releaseUrl": "https://github.com/traefik/traefik/releases/tag/v3.7.11",
-          "releaseNotes": "**Important:** Please read the [migration guide](https://doc.traefik.io/traefik/v3.7/migrate/v3/#v3711).\n\n**CVE fixed:**\n- Advisory [GHSA-5w68-77r2-r64c](https://github.com/traefik/traefik/security/advisories/GHSA-5w68-77r2-r64c)\n- Advisory [GHSA-g55h-rg46-x9c5](https://github.com/traefik/traefik/security/advisories/GHSA-g55h-rg46-x9c5)\n- Advisory [GHSA-j994-9gqj-9hwq](https://github.com/traefik/traefik/security/advisories/GHSA-j994-9gqj-9hwq)\n- Advisory [GHSA-m6wx-622r-48r9](https://github.com/traefik/traefik/security/advisories/GHSA-m6wx-622r-48r9)\n\n**Bug fixes:**\r\n- **[fastproxy]** Reject out-of-range status codes from backends when using FastProxy ([#13635](https://github.com/traefik/traefik/pull/13635) @gndz07)\r\n- **[http3]** Bump github.com/quic-go/quic-go to v0.61.0 ([#13688](https://github.com/traefik/traefik/pull/13688) @jnoordsij)\r\n- **[k8s/crd]** Prevent generated name collisions in the Kubernetes CRD provider ([#13656](https://github.com/traefik/traefik/pull/13656) @rtribotte)\r\n- **[k8s/crd]** Add an option to restrict the namespace of the default TLS resources ([#13665](https://github.com/traefik/traefik/pull/13665) @rtribotte)\r\n- **[k8s/crd]** Scope generated Kubernetes Service names to their parent in the CRD provider ([#13668](https://github.com/traefik/traefik/pull/13668) @rtribotte)\r\n- **[k8s/crd]** Name failover generated services after the referenced Kubernetes Service ([#13677](https://github.com/traefik/traefik/pull/13677) @rtribotte)\r\n- **[k8s/crd]** Add safe naming option to avoid collisions for Kubernetes CRD provider ([#13689](https://github.com/traefik/traefik/pull/13689) @gndz07)\r\n- **[k8s/gatewayapi]** Preserve encoded path segments in Gateway API URLRewrite and RequestRedirect ([#13641](https://github.com/traefik/traefik/pull/13641) @gndz07)\r\n- **[k8s/gatewayapi]** Fix Gateway API router rules ([#13645](https://github.com/traefik/traefik/pull/13645) @rtribotte)\r\n- **[k8s/ingress-nginx]** Dedupe client-auth TLS options across ingresses sharing a host for ingress-nginx provider ([#13638](https://github.com/traefik/traefik/pull/13638) @gndz07)\r\n- **[k8s/ingress-nginx]** Apply auth, custom-headers, custom errors and ssl-redirect to ingress default backend ([#13575](https://github.com/traefik/traefik/pull/13575) @rtribotte)\r\n- **[k8s/ingress-nginx]** Honor asDefault and exclude internal entrypoints from default selection for ingress-nginx provider ([#13629](https://github.com/traefik/traefik/pull/13629) @gndz07)\r\n- **[k8s/ingress]** Enforce crossProviderNamespace for Kubernetes Ingress service middleware ([#13670](https://github.com/traefik/traefik/pull/13670) @gndz07)\r\n- **[middleware, authentication]** Bump github.com/containous/go-http-auth to b975dcaa8c48 ([#13636](https://github.com/traefik/traefik/pull/13636) @kevinpollet)\r\n- **[tls]** Add an option to disable the fallback to the default TLS options ([#13639](https://github.com/traefik/traefik/pull/13639) @rtribotte)\r\n- Bump golang.org/x dependencies ([#13699](https://github.com/traefik/traefik/pull/13699) @mmatur)\r\n\r\n**Documentation:**\r\n- **[accesslogs]** Clarify OriginStatus and DownstreamStatus in access logs documentation ([#13609](https://github.com/traefik/traefik/pull/13609) @rtribotte)\r\n- **[api]** Fix doubled word in API/dashboard reference docs ([#13663](https://github.com/traefik/traefik/pull/13663) @latent-9)\r\n- **[docker]** Remove :ro from docker.sock ([#12656](https://github.com/traefik/traefik/pull/12656) @bluepuma77)\r\n- **[k8s/gatewayapi]** Clarify v3.7.10 migration guide for Gateway API 1.6.1 ([#13628](https://github.com/traefik/traefik/pull/13628) @rtribotte)\r\n- **[k8s/gatewayapi]** Document the Experimental Channel CRDs requirement of the Kubernetes Gateway provider ([#13634](https://github.com/traefik/traefik/pull/13634) @rtribotte)\r\n- **[k8s/ingress-nginx]** Docs: Update supported server snippet directives ([#13687](https://github.com/traefik/traefik/pull/13687) @rtsui-harmonicinc)\r\n- **[middleware]** Add rejectStatusCode to the ipAllowList middleware configuration example ([#13664](https://github.com/traefik/traefik/pull/13664) @amazon7737)\r\n- **[middleware]** Mark the errors middleware service option as required ([#13684](https://github.com/traefik/traefik/pull/13684) @lazerg)\r\n- **[tls]** Document the TLS options conflict resolution ([#13640](https://github.com/traefik/traefik/pull/13640) @rtribotte)\r\n- **[tls]** Clarify router TLS replaces entrypoint TLS ([#13630](https://github.com/traefik/traefik/pull/13630) @sornapudisuresh)\r\n- Document Redis keyspace notifications requirement ([#13691](https://github.com/traefik/traefik/pull/13691) @omkar619-dev)\r\n- Remove retired Go Report Card badge ([#13637](https://github.com/traefik/traefik/pull/13637) @yardenshoham)\r\n- Restore the systemd socket activation documentation ([#13701](https://github.com/traefik/traefik/pull/13701) @lazerg)\r\n- Update version support policy starting with v3.6 ([#13627](https://github.com/traefik/traefik/pull/13627) @nmengin)\n\n"
         }
       ]
     },
     "vikunja": {
       "name": "Vikunja",
-      "lastFetch": "2026-12-06T15:51:49.701Z",
+      "lastFetch": "2026-12-07T19:58:33.526Z",
       "sourceUrl": "https://api.github.com/repos/go-vikunja/vikunja/releases",
       "releases": [
         {
@@ -4693,7 +4707,7 @@
     },
     "wallabag": {
       "name": "Wallabag",
-      "lastFetch": "2026-12-06T15:51:50.357Z",
+      "lastFetch": "2026-12-07T19:58:34.127Z",
       "sourceUrl": "https://api.github.com/repos/wallabag/wallabag/releases",
       "releases": [
         {
@@ -4840,7 +4854,7 @@
     },
     "akkoma": {
       "name": "Akkoma",
-      "lastFetch": "2026-12-06T15:51:50.962Z",
+      "lastFetch": "2026-12-07T19:58:34.635Z",
       "sourceUrl": "https://akkoma.dev/api/v1/repos/AkkomaGang/akkoma/releases",
       "releases": [
         {
@@ -4987,7 +5001,7 @@
     },
     "bigbluebutton": {
       "name": "BigBlueButton",
-      "lastFetch": "2026-12-06T15:51:51.811Z",
+      "lastFetch": "2026-12-07T19:58:35.233Z",
       "sourceUrl": "https://api.github.com/repos/bigbluebutton/bigbluebutton/releases",
       "releases": [
         {
@@ -5134,7 +5148,7 @@
     },
     "chatwoot": {
       "name": "Chatwoot",
-      "lastFetch": "2026-12-06T15:51:52.223Z",
+      "lastFetch": "2026-12-07T19:58:35.763Z",
       "sourceUrl": "https://api.github.com/repos/chatwoot/chatwoot/releases",
       "releases": [
         {
@@ -5281,7 +5295,7 @@
     },
     "conversations": {
       "name": "Conversations",
-      "lastFetch": "2026-12-06T15:51:52.766Z",
+      "lastFetch": "2026-12-07T19:58:36.300Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/iNPUTmice/Conversations/releases",
       "releases": [
         {
@@ -5330,7 +5344,7 @@
     },
     "element": {
       "name": "Element",
-      "lastFetch": "2026-12-06T15:51:53.474Z",
+      "lastFetch": "2026-12-07T19:58:37.039Z",
       "sourceUrl": "https://api.github.com/repos/element-hq/element-desktop/releases",
       "releases": [
         {
@@ -5477,7 +5491,7 @@
     },
     "firefish": {
       "name": "Firefish",
-      "lastFetch": "2026-12-06T15:51:53.953Z",
+      "lastFetch": "2026-12-07T19:58:38.030Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/firefish/firefish/releases",
       "releases": [
         {
@@ -5624,7 +5638,7 @@
     },
     "gotify": {
       "name": "Gotify",
-      "lastFetch": "2026-12-06T15:51:54.577Z",
+      "lastFetch": "2026-12-07T19:58:38.705Z",
       "sourceUrl": "https://api.github.com/repos/gotify/server/releases",
       "releases": [
         {
@@ -5771,7 +5785,7 @@
     },
     "jitsi-meet": {
       "name": "Jitsi Meet",
-      "lastFetch": "2026-12-06T15:51:55.066Z",
+      "lastFetch": "2026-12-07T19:58:39.285Z",
       "sourceUrl": "https://api.github.com/repos/jitsi/jitsi-meet/releases",
       "releases": [
         {
@@ -5918,7 +5932,7 @@
     },
     "mastodon": {
       "name": "Mastodon",
-      "lastFetch": "2026-12-06T15:51:55.497Z",
+      "lastFetch": "2026-12-07T19:58:39.790Z",
       "sourceUrl": "https://api.github.com/repos/mastodon/mastodon/releases",
       "releases": [
         {
@@ -6065,7 +6079,7 @@
     },
     "mattermost": {
       "name": "Mattermost",
-      "lastFetch": "2026-12-06T15:51:55.957Z",
+      "lastFetch": "2026-12-07T19:58:40.327Z",
       "sourceUrl": "https://api.github.com/repos/mattermost/mattermost/releases",
       "releases": [
         {
@@ -6212,7 +6226,7 @@
     },
     "misskey": {
       "name": "Misskey",
-      "lastFetch": "2026-12-06T15:51:56.398Z",
+      "lastFetch": "2026-12-07T19:58:40.881Z",
       "sourceUrl": "https://api.github.com/repos/misskey-dev/misskey/releases",
       "releases": [
         {
@@ -6331,7 +6345,7 @@
     },
     "movim": {
       "name": "Movim",
-      "lastFetch": "2026-12-06T15:51:56.703Z",
+      "lastFetch": "2026-12-07T19:58:41.248Z",
       "sourceUrl": "https://api.github.com/repos/movim/movim/releases",
       "releases": [
         {
@@ -6478,7 +6492,7 @@
     },
     "nextcloud-talk": {
       "name": "Nextcloud Talk",
-      "lastFetch": "2026-12-06T15:51:57.270Z",
+      "lastFetch": "2026-12-07T19:58:41.866Z",
       "sourceUrl": "https://api.github.com/repos/nextcloud/spreed/releases",
       "releases": [
         {
@@ -6625,7 +6639,7 @@
     },
     "openfire": {
       "name": "Openfire",
-      "lastFetch": "2026-12-06T15:51:58.416Z",
+      "lastFetch": "2026-12-07T19:58:42.982Z",
       "sourceUrl": "https://api.github.com/repos/igniterealtime/Openfire/releases",
       "releases": [
         {
@@ -6772,7 +6786,7 @@
     },
     "profanity": {
       "name": "Profanity",
-      "lastFetch": "2026-12-06T15:51:58.750Z",
+      "lastFetch": "2026-12-07T19:58:43.481Z",
       "sourceUrl": "https://api.github.com/repos/profanity-im/profanity/releases",
       "releases": [
         {
@@ -6919,7 +6933,7 @@
     },
     "rocket-chat": {
       "name": "Rocket.Chat",
-      "lastFetch": "2026-12-06T15:51:59.324Z",
+      "lastFetch": "2026-12-07T19:58:44.111Z",
       "sourceUrl": "https://api.github.com/repos/RocketChat/Rocket.Chat/releases",
       "releases": [
         {
@@ -7066,7 +7080,7 @@
     },
     "signal": {
       "name": "Signal",
-      "lastFetch": "2026-12-06T15:51:59.706Z",
+      "lastFetch": "2026-12-07T19:58:44.523Z",
       "sourceUrl": "https://api.github.com/repos/signalapp/Signal-Desktop/releases",
       "releases": [
         {
@@ -7213,7 +7227,7 @@
     },
     "telegram-desktop": {
       "name": "Telegram Desktop",
-      "lastFetch": "2026-12-06T15:52:00.394Z",
+      "lastFetch": "2026-12-07T19:58:45.533Z",
       "sourceUrl": "https://api.github.com/repos/telegramdesktop/tdesktop/releases",
       "releases": [
         {
@@ -7360,7 +7374,7 @@
     },
     "wire": {
       "name": "Wire",
-      "lastFetch": "2026-12-06T15:52:00.950Z",
+      "lastFetch": "2026-12-07T19:58:46.149Z",
       "sourceUrl": "https://api.github.com/repos/wireapp/wire-desktop/releases",
       "releases": [
         {
@@ -7507,7 +7521,7 @@
     },
     "zulip": {
       "name": "Zulip",
-      "lastFetch": "2026-12-06T15:52:01.400Z",
+      "lastFetch": "2026-12-07T19:58:46.739Z",
       "sourceUrl": "https://api.github.com/repos/zulip/zulip/releases",
       "releases": [
         {
@@ -7654,7 +7668,7 @@
     },
     "brl-cad": {
       "name": "BRL-CAD",
-      "lastFetch": "2026-12-06T15:52:02.200Z",
+      "lastFetch": "2026-12-07T19:58:47.464Z",
       "sourceUrl": "https://api.github.com/repos/BRL-CAD/brlcad/releases",
       "releases": [
         {
@@ -7801,7 +7815,7 @@
     },
     "freecad": {
       "name": "FreeCAD",
-      "lastFetch": "2026-12-06T15:52:03.499Z",
+      "lastFetch": "2026-12-07T19:58:49.001Z",
       "sourceUrl": "https://api.github.com/repos/FreeCAD/FreeCAD/releases",
       "releases": [
         {
@@ -7863,7 +7877,7 @@
     },
     "ghdl": {
       "name": "GHDL",
-      "lastFetch": "2026-12-06T15:52:04.278Z",
+      "lastFetch": "2026-12-07T19:58:49.955Z",
       "sourceUrl": "https://api.github.com/repos/ghdl/ghdl/releases",
       "releases": [
         {
@@ -7975,7 +7989,7 @@
     },
     "horizon-eda": {
       "name": "Horizon EDA",
-      "lastFetch": "2026-12-06T15:52:04.553Z",
+      "lastFetch": "2026-12-07T19:58:50.409Z",
       "sourceUrl": "https://api.github.com/repos/horizon-eda/horizon/releases",
       "releases": [
         {
@@ -8108,7 +8122,7 @@
     },
     "iverilog": {
       "name": "Icarus Verilog",
-      "lastFetch": "2026-12-06T15:52:04.829Z",
+      "lastFetch": "2026-12-07T19:58:50.669Z",
       "sourceUrl": "https://api.github.com/repos/steveicarus/iverilog/releases",
       "releases": [
         {
@@ -8136,7 +8150,7 @@
     },
     "klayout": {
       "name": "KLayout",
-      "lastFetch": "2026-12-06T15:52:05.235Z",
+      "lastFetch": "2026-12-07T19:58:51.105Z",
       "sourceUrl": "https://api.github.com/repos/KLayout/klayout/releases",
       "releases": [
         {
@@ -8283,7 +8297,7 @@
     },
     "librecad": {
       "name": "LibreCAD",
-      "lastFetch": "2026-12-06T15:52:05.609Z",
+      "lastFetch": "2026-12-07T19:58:51.535Z",
       "sourceUrl": "https://api.github.com/repos/LibreCAD/LibreCAD/releases",
       "releases": [
         {
@@ -8381,7 +8395,7 @@
     },
     "librepcb": {
       "name": "LibrePCB",
-      "lastFetch": "2026-12-06T15:52:05.938Z",
+      "lastFetch": "2026-12-07T19:58:51.854Z",
       "sourceUrl": "https://api.github.com/repos/LibrePCB/LibrePCB/releases",
       "releases": [
         {
@@ -8500,7 +8514,7 @@
     },
     "linuxcnc": {
       "name": "LinuxCNC",
-      "lastFetch": "2026-12-06T15:52:06.310Z",
+      "lastFetch": "2026-12-07T19:58:52.333Z",
       "sourceUrl": "https://api.github.com/repos/LinuxCNC/linuxcnc/releases",
       "releases": [
         {
@@ -8542,7 +8556,7 @@
     },
     "nextpnr": {
       "name": "nextpnr",
-      "lastFetch": "2026-12-06T15:52:06.542Z",
+      "lastFetch": "2026-12-07T19:58:52.591Z",
       "sourceUrl": "https://api.github.com/repos/YosysHQ/nextpnr/releases",
       "releases": [
         {
@@ -8633,7 +8647,7 @@
     },
     "octoprint": {
       "name": "OctoPrint",
-      "lastFetch": "2026-12-06T15:52:07.089Z",
+      "lastFetch": "2026-12-07T19:58:53.234Z",
       "sourceUrl": "https://api.github.com/repos/OctoPrint/OctoPrint/releases",
       "releases": [
         {
@@ -8786,7 +8800,7 @@
     },
     "openscad": {
       "name": "OpenSCAD",
-      "lastFetch": "2026-12-06T15:52:07.651Z",
+      "lastFetch": "2026-12-07T19:58:53.900Z",
       "sourceUrl": "https://api.github.com/repos/openscad/openscad/releases",
       "releases": [
         {
@@ -8870,7 +8884,7 @@
     },
     "prusaslicer": {
       "name": "PrusaSlicer",
-      "lastFetch": "2026-12-06T15:52:08.606Z",
+      "lastFetch": "2026-12-07T19:58:54.771Z",
       "sourceUrl": "https://api.github.com/repos/prusa3d/PrusaSlicer/releases",
       "releases": [
         {
@@ -9017,7 +9031,7 @@
     },
     "qucs-s": {
       "name": "Qucs-S",
-      "lastFetch": "2026-12-06T15:52:09.162Z",
+      "lastFetch": "2026-12-07T19:58:55.316Z",
       "sourceUrl": "https://api.github.com/repos/ra3xdh/qucs_s/releases",
       "releases": [
         {
@@ -9164,7 +9178,7 @@
     },
     "slic3r": {
       "name": "Slic3r",
-      "lastFetch": "2026-12-06T15:52:09.395Z",
+      "lastFetch": "2026-12-07T19:58:55.626Z",
       "sourceUrl": "https://api.github.com/repos/slic3r/Slic3r/releases",
       "releases": [
         {
@@ -9178,7 +9192,7 @@
     },
     "solvespace": {
       "name": "SolveSpace",
-      "lastFetch": "2026-12-06T15:52:09.868Z",
+      "lastFetch": "2026-12-07T19:58:56.005Z",
       "sourceUrl": "https://api.github.com/repos/solvespace/solvespace/releases",
       "releases": [
         {
@@ -9247,7 +9261,7 @@
     },
     "yosys": {
       "name": "Yosys",
-      "lastFetch": "2026-12-06T15:52:10.677Z",
+      "lastFetch": "2026-12-07T19:58:57.023Z",
       "sourceUrl": "https://api.github.com/repos/YosysHQ/yosys/releases",
       "releases": [
         {
@@ -9394,7 +9408,7 @@
     },
     "bat": {
       "name": "bat",
-      "lastFetch": "2026-12-06T15:52:11.389Z",
+      "lastFetch": "2026-12-07T19:58:57.743Z",
       "sourceUrl": "https://api.github.com/repos/sharkdp/bat/releases",
       "releases": [
         {
@@ -9541,7 +9555,7 @@
     },
     "curl": {
       "name": "curl",
-      "lastFetch": "2026-12-06T15:52:12.153Z",
+      "lastFetch": "2026-12-07T19:58:58.715Z",
       "sourceUrl": "https://api.github.com/repos/curl/curl/releases",
       "releases": [
         {
@@ -9688,7 +9702,7 @@
     },
     "eza": {
       "name": "eza",
-      "lastFetch": "2026-12-06T15:52:13.056Z",
+      "lastFetch": "2026-12-07T19:58:59.700Z",
       "sourceUrl": "https://api.github.com/repos/eza-community/eza/releases",
       "releases": [
         {
@@ -9835,7 +9849,7 @@
     },
     "fd": {
       "name": "fd",
-      "lastFetch": "2026-12-06T15:52:13.744Z",
+      "lastFetch": "2026-12-07T19:59:00.565Z",
       "sourceUrl": "https://api.github.com/repos/sharkdp/fd/releases",
       "releases": [
         {
@@ -9982,7 +9996,7 @@
     },
     "fzf": {
       "name": "fzf",
-      "lastFetch": "2026-12-06T15:52:14.784Z",
+      "lastFetch": "2026-12-07T19:59:01.884Z",
       "sourceUrl": "https://api.github.com/repos/junegunn/fzf/releases",
       "releases": [
         {
@@ -10129,7 +10143,7 @@
     },
     "geany": {
       "name": "Geany",
-      "lastFetch": "2026-12-06T15:52:15.106Z",
+      "lastFetch": "2026-12-07T19:59:02.311Z",
       "sourceUrl": "https://api.github.com/repos/geany/geany/releases",
       "releases": [
         {
@@ -10276,7 +10290,7 @@
     },
     "helix": {
       "name": "Helix",
-      "lastFetch": "2026-12-06T15:52:15.564Z",
+      "lastFetch": "2026-12-07T19:59:02.810Z",
       "sourceUrl": "https://api.github.com/repos/helix-editor/helix/releases",
       "releases": [
         {
@@ -10423,7 +10437,7 @@
     },
     "kakoune": {
       "name": "Kakoune",
-      "lastFetch": "2026-12-06T15:52:15.930Z",
+      "lastFetch": "2026-12-07T19:59:03.190Z",
       "sourceUrl": "https://api.github.com/repos/mawww/kakoune/releases",
       "releases": [
         {
@@ -10570,7 +10584,7 @@
     },
     "lapce": {
       "name": "Lapce",
-      "lastFetch": "2026-12-06T15:52:16.514Z",
+      "lastFetch": "2026-12-07T19:59:03.799Z",
       "sourceUrl": "https://api.github.com/repos/lapce/lapce/releases",
       "releases": [
         {
@@ -10717,7 +10731,7 @@
     },
     "lazydocker": {
       "name": "lazydocker",
-      "lastFetch": "2026-12-06T15:52:17.237Z",
+      "lastFetch": "2026-12-07T19:59:04.354Z",
       "sourceUrl": "https://api.github.com/repos/jesseduffield/lazydocker/releases",
       "releases": [
         {
@@ -10864,7 +10878,7 @@
     },
     "lazygit": {
       "name": "lazygit",
-      "lastFetch": "2026-12-06T15:52:18.121Z",
+      "lastFetch": "2026-12-07T19:59:05.480Z",
       "sourceUrl": "https://api.github.com/repos/jesseduffield/lazygit/releases",
       "releases": [
         {
@@ -11011,7 +11025,7 @@
     },
     "lite-xl": {
       "name": "Lite XL",
-      "lastFetch": "2026-12-06T15:52:19.041Z",
+      "lastFetch": "2026-12-07T19:59:06.488Z",
       "sourceUrl": "https://api.github.com/repos/lite-xl/lite-xl/releases",
       "releases": [
         {
@@ -11158,7 +11172,7 @@
     },
     "micro": {
       "name": "micro",
-      "lastFetch": "2026-12-06T15:52:19.856Z",
+      "lastFetch": "2026-12-07T19:59:07.515Z",
       "sourceUrl": "https://api.github.com/repos/zyedidia/micro/releases",
       "releases": [
         {
@@ -11305,7 +11319,7 @@
     },
     "neovim": {
       "name": "Neovim",
-      "lastFetch": "2026-12-06T15:52:20.696Z",
+      "lastFetch": "2026-12-07T19:59:08.213Z",
       "sourceUrl": "https://api.github.com/repos/neovim/neovim/releases",
       "releases": [
         {
@@ -11452,7 +11466,7 @@
     },
     "ripgrep": {
       "name": "ripgrep",
-      "lastFetch": "2026-12-06T15:52:21.333Z",
+      "lastFetch": "2026-12-07T19:59:09.131Z",
       "sourceUrl": "https://api.github.com/repos/BurntSushi/ripgrep/releases",
       "releases": [
         {
@@ -11599,7 +11613,7 @@
     },
     "spyder": {
       "name": "Spyder",
-      "lastFetch": "2026-12-06T15:52:22.056Z",
+      "lastFetch": "2026-12-07T19:59:09.927Z",
       "sourceUrl": "https://api.github.com/repos/spyder-ide/spyder/releases",
       "releases": [
         {
@@ -11746,7 +11760,7 @@
     },
     "tmux": {
       "name": "tmux",
-      "lastFetch": "2026-12-06T15:52:22.352Z",
+      "lastFetch": "2026-12-07T19:59:10.340Z",
       "sourceUrl": "https://api.github.com/repos/tmux/tmux/releases",
       "releases": [
         {
@@ -11899,7 +11913,7 @@
     },
     "vscodium": {
       "name": "VSCodium",
-      "lastFetch": "2026-12-06T15:52:31.691Z",
+      "lastFetch": "2026-12-07T19:59:17.338Z",
       "sourceUrl": "https://api.github.com/repos/VSCodium/vscodium/releases",
       "releases": [
         {
@@ -12046,7 +12060,7 @@
     },
     "zoxide": {
       "name": "zoxide",
-      "lastFetch": "2026-12-06T15:52:32.324Z",
+      "lastFetch": "2026-12-07T19:59:17.997Z",
       "sourceUrl": "https://api.github.com/repos/ajeetdsouza/zoxide/releases",
       "releases": [
         {
@@ -12193,7 +12207,7 @@
     },
     "actual-budget": {
       "name": "Actual Budget",
-      "lastFetch": "2026-12-06T15:52:32.856Z",
+      "lastFetch": "2026-12-07T19:59:18.693Z",
       "sourceUrl": "https://api.github.com/repos/actualbudget/actual/releases",
       "releases": [
         {
@@ -12346,7 +12360,7 @@
     },
     "bisq": {
       "name": "Bisq",
-      "lastFetch": "2026-12-06T15:52:34.272Z",
+      "lastFetch": "2026-12-07T19:59:20.487Z",
       "sourceUrl": "https://api.github.com/repos/bisq-network/bisq/releases",
       "releases": [
         {
@@ -12493,7 +12507,7 @@
     },
     "bitcoin-core": {
       "name": "Bitcoin Core",
-      "lastFetch": "2026-12-06T15:52:34.597Z",
+      "lastFetch": "2026-12-07T19:59:20.924Z",
       "sourceUrl": "https://api.github.com/repos/bitcoin/bitcoin/releases",
       "releases": [
         {
@@ -12640,7 +12654,7 @@
     },
     "btcpay-server": {
       "name": "BTCPay Server",
-      "lastFetch": "2026-12-06T15:52:35.117Z",
+      "lastFetch": "2026-12-07T19:59:21.513Z",
       "sourceUrl": "https://api.github.com/repos/btcpayserver/btcpayserver/releases",
       "releases": [
         {
@@ -12787,7 +12801,7 @@
     },
     "decred": {
       "name": "Decred",
-      "lastFetch": "2026-12-06T15:52:35.726Z",
+      "lastFetch": "2026-12-07T19:59:22.113Z",
       "sourceUrl": "https://api.github.com/repos/decred/dcrd/releases",
       "releases": [
         {
@@ -12940,7 +12954,7 @@
     },
     "gnucash": {
       "name": "GnuCash",
-      "lastFetch": "2026-12-06T15:52:36.837Z",
+      "lastFetch": "2026-12-07T19:59:23.354Z",
       "sourceUrl": "https://api.github.com/repos/GnuCash/gnucash/releases",
       "releases": [
         {
@@ -13087,7 +13101,7 @@
     },
     "go-ethereum": {
       "name": "Go-Ethereum",
-      "lastFetch": "2026-12-06T15:52:37.287Z",
+      "lastFetch": "2026-12-07T19:59:23.876Z",
       "sourceUrl": "https://api.github.com/repos/ethereum/go-ethereum/releases",
       "releases": [
         {
@@ -13234,7 +13248,7 @@
     },
     "hledger": {
       "name": "hledger",
-      "lastFetch": "2026-12-06T15:52:38.143Z",
+      "lastFetch": "2026-12-07T19:59:24.809Z",
       "sourceUrl": "https://api.github.com/repos/simonmichael/hledger/releases",
       "releases": [
         {
@@ -13381,7 +13395,7 @@
     },
     "joinmarket": {
       "name": "JoinMarket",
-      "lastFetch": "2026-12-06T15:52:38.638Z",
+      "lastFetch": "2026-12-07T19:59:25.303Z",
       "sourceUrl": "https://api.github.com/repos/JoinMarket-Org/joinmarket-clientserver/releases",
       "releases": [
         {
@@ -13528,7 +13542,7 @@
     },
     "kmymoney": {
       "name": "KMyMoney",
-      "lastFetch": "2026-12-06T15:52:39.332Z",
+      "lastFetch": "2026-12-07T19:59:25.889Z",
       "sourceUrl": "https://invent.kde.org/api/v4/projects/office%2Fkmymoney/releases",
       "releases": [
         {
@@ -13556,7 +13570,7 @@
     },
     "ledger": {
       "name": "Ledger",
-      "lastFetch": "2026-12-06T15:52:39.614Z",
+      "lastFetch": "2026-12-07T19:59:26.245Z",
       "sourceUrl": "https://api.github.com/repos/ledger/ledger/releases",
       "releases": [
         {
@@ -13703,7 +13717,7 @@
     },
     "lighthouse": {
       "name": "Lighthouse",
-      "lastFetch": "2026-12-06T15:52:40.727Z",
+      "lastFetch": "2026-12-07T19:59:27.728Z",
       "sourceUrl": "https://api.github.com/repos/sigp/lighthouse/releases",
       "releases": [
         {
@@ -13850,9 +13864,16 @@
     },
     "monero-gui": {
       "name": "Monero GUI Wallet",
-      "lastFetch": "2026-12-06T15:52:41.116Z",
+      "lastFetch": "2026-12-07T19:59:28.177Z",
       "sourceUrl": "https://api.github.com/repos/monero-project/monero-gui/releases",
       "releases": [
+        {
+          "version": "v0.18.5.5",
+          "name": "Fluorine Fermi, GUI, Point Release 5.5",
+          "releaseDate": "2026-12-07T15:35:00Z",
+          "releaseUrl": "https://github.com/monero-project/monero-gui/releases/tag/v0.18.5.5",
+          "releaseNotes": "# Overview\r\n\r\nThis is the v0.18.5.5 release of the Monero GUI software. This is a minor release that includes bug fixes.\r\n\r\n[The latest CLI release notes and downloads can be found on the release page here.](https://github.com/monero-project/monero/releases/tag/v0.18.5.5)\r\n\r\nSome highlights of this minor release are:\r\n\r\n- Fix signed transactions being reported as failed when only the key image import failed (#4805)\r\n- Distinguish spend proofs from payment proofs (#4763)\r\n- Fix potential hangs when scanning QR codes from the screen (#4760)\r\n- Verify the printable seed template before opening it (#4752)\r\n- Reject extra arguments in Monero links on Windows (#4801)\r\n- Minor bug fixes\r\n\r\n# Contributors for this Release\r\n\r\nThis release was the direct result of 3 people who worked to put out 10 commits containing 134 new lines of code. We'd like to thank them very much for their time and effort. In no particular order, they are:\r\n\r\n- selsta\r\n- plowsof\r\n- tobtoht\r\n\r\n# Official Download Links\r\n\r\n[Windows, 64-bit](https://downloads.getmonero.org/gui/monero-gui-win-x64-v0.18.5.5.zip)\r\n[Windows, 64-bit (Installer)](https://downloads.getmonero.org/gui/monero-gui-install-win-x64-v0.18.5.5.exe)\r\n[macOS, Intel](https://downloads.getmonero.org/gui/monero-gui-mac-x64-v0.18.5.5.dmg)\r\n[macOS, ARM](https://downloads.getmonero.org/gui/monero-gui-mac-armv8-v0.18.5.5.dmg)\r\n[Linux, 64-bit](https://downloads.getmonero.org/gui/monero-gui-linux-x64-v0.18.5.5.tar.bz2)\r\n\r\n# Download Hashes\r\n\r\nIf you would like to verify that you have downloaded the correct file, please use the following SHA256 hashes:\r\n\r\n```\r\nmonero-gui-win-x64-v0.18.5.5.zip, 78a3242d5dd0f637545469fc5dbf1be7d33fb5a46bef0b3dde020f9ec0bb3ee4\r\nmonero-gui-install-win-x64-v0.18.5.5.exe, 1b264788e8519d4f0816b33ab872f4671c3a8c7bf897a1de7356d82c9b58e366\r\nmonero-gui-mac-x64-v0.18.5.5.dmg, 066b0816cb3164cd9c2bc9b196872cafda17c036c890144f9abdb00e8b166e0c\r\nmonero-gui-mac-armv8-v0.18.5.5.dmg, a11f5ad23d4d68f2abd94eff9a00e637dd3c43d23a87c6f96389f9f126e38393\r\nmonero-gui-linux-x64-v0.18.5.5.tar.bz2, b2fd59fae651cc55f89abbeb8b96aaea0813d48d049e9530b6db0097283ca0ba\r\n```\r\n\r\nA GPG-signed list of the hashes is at [https://getmonero.org/downloads/hashes.txt](https://getmonero.org/downloads/hashes.txt) and should be treated as canonical, with the signature checked against the appropriate GPG key in the source code (in `/utils/gpg_keys`)"
+        },
         {
           "version": "v0.18.5.4",
           "name": "Fluorine Fermi, GUI, Point Release 5.4",
@@ -13985,19 +14006,12 @@
           "releaseDate": "2022-09-30T18:07:39Z",
           "releaseUrl": "https://github.com/monero-project/monero-gui/releases/tag/v0.18.1.2",
           "releaseNotes": "# Overview\r\n\r\nThis is the v0.18.1.2 release of the Monero GUI software. This release fixes an incorrect error message while being disconnected from a node.\r\n\r\n[The latest CLI release notes and downloads can be found on the release page here.](https://github.com/monero-project/monero/releases/tag/v0.18.1.2)\r\n\r\nSome highlights of this release are:\r\n\r\n- Fix a bug that causes the wallet to display \"wrong version\"\r\n- Improve behavior when switching nodes (#4036)\r\n- Use different colors for different subaccounts (#4040)\r\n- Minor bug fixes and UI improvements\r\n\r\n# Contributors for this Release\r\n\r\nThis release was the direct result of 5 people who worked, largely unpaid and altruistically, to put out 16 commits containing 87 new lines of code. We'd like to thank them very much for their time and effort. In no particular order they are:\r\n\r\n- selsta\r\n- luigi1111\r\n- j-berman\r\n- Malinero\r\n- rating89us\r\n\r\n# Official Download Links\r\n\r\n[Windows, 64-bit](https://downloads.getmonero.org/gui/monero-gui-win-x64-v0.18.1.2.zip)\r\n[Windows, 64-bit (Installer)](https://downloads.getmonero.org/gui/monero-gui-install-win-x64-v0.18.1.2.exe)\r\n[macOS, 64-bit](https://downloads.getmonero.org/gui/monero-gui-mac-x64-v0.18.1.2.dmg)\r\n[Linux, 64-bit](https://downloads.getmonero.org/gui/monero-gui-linux-x64-v0.18.1.2.tar.bz2)\r\n\r\n# Download Hashes\r\n\r\nIf you would like to verify that you have downloaded the correct file, please use the following SHA256 hashes:\r\n\r\n```\r\nmonero-gui-win-x64-v0.18.1.2.zip, c57cd8f27dacf64a11a4f86911a99116ab54438c37c87fb7ccb3c616d9a64b6a\r\nmonero-gui-install-win-x64-v0.18.1.2.exe, c5dbf3e8fca7341dea1194e57b22f233ceb9471aca8692da6ffd0b4bc3a54a1b\r\nmonero-gui-mac-x64-v0.18.1.2.dmg, 0e2e79471ffcc25b939de1937d54610510eaed0cbb19bbdc21a7aa64a2e9ec73\r\nmonero-gui-linux-x64-v0.18.1.2.tar.bz2, 1f9406044434eea770f1548a5bad5708f326f7295fb7c12d6c607ff783018a08\r\n```\r\n\r\nA GPG-signed list of the hashes is at [https://getmonero.org/downloads/hashes.txt](https://getmonero.org/downloads/hashes.txt) and should be treated as canonical, with the signature checked against the appropriate GPG key in the source code (in /utils/gpg_keys)"
-        },
-        {
-          "version": "v0.18.1.1",
-          "name": "Fluorine Fermi, GUI, Point Release 1.1",
-          "releaseDate": "2022-09-19T22:19:29Z",
-          "releaseUrl": "https://github.com/monero-project/monero-gui/releases/tag/v0.18.1.1",
-          "releaseNotes": "# Overview\r\n\r\nThis is the v0.18.1.1 release of the Monero GUI software. This release adds improvements to simple mode.\r\n\r\n[The latest CLI release notes can be found on the precedent blog post](https://www.getmonero.org/2022/09/19/monero-0.18.1.1-released.html)\r\n\r\nSome highlights of this release are:\r\n\r\n- Skip nodes that are behind last checkpoint in Simple Mode\r\n- Warn when connecting to an outdated node\r\n- Update Qt to 5.15.6 on Windows and Linux (#[4025](https://github.com/monero-project/monero-gui/pull/4025))\r\n- Allow to use Windows Installer on ARM64 systems (#[4026](https://github.com/monero-project/monero-gui/pull/4026))\r\n- Update translations (#[4031](https://github.com/monero-project/monero-gui/pull/4031))\r\n- Minor bug fixes and UI improvements\r\n\r\nThe complete list of changes is [available on GitHub](https://github.com/monero-project/monero-gui/compare/v0.18.1.0...v0.18.1.1), along with [the source code](https://github.com/monero-project/monero-gui/tree/v0.18.1.1).\r\n\r\n# Contributors for this Release\r\n\r\nThis release was the direct result of 24 people who worked, largely unpaid and altruistically, to put out 16 commits containing 6549 new lines of code. We'd like to thank them very much for their time and effort. In no particular order they are:\r\n\r\n- selsta\r\n- luigi1111\r\n- tobtoht\r\n- netrik182\r\n\r\nA special thanks to translators\r\n\r\ncastorp, foresle, 12, W4ikiky, juanda-097, Miguel Medina, John Lee, vaa red, MahtiAnkka, Jiri, Tony Nguyen, Tabula Rasa, Lafudoci, cryptoouob, awdfffr, v1docq47, tedtei, ZeoZ, Kareem, ZeoZ\r\n\r\n# Download\r\n\r\nThe new binaries can be downloaded from the [Downloads page]({{ site.baseurl }}/downloads/#gui) or from the direct links below.\r\n\r\n- [Windows, 64-bit](https://downloads.getmonero.org/gui/monero-gui-win-x64-v0.18.1.1.zip)\r\n- [Windows, 64-bit (Installer)](https://downloads.getmonero.org/gui/monero-gui-install-win-x64-v0.18.1.1.exe)\r\n- [macOS, 64-bit](https://downloads.getmonero.org/gui/monero-gui-mac-x64-v0.18.1.1.dmg)\r\n- [Linux, 64-bit](https://downloads.getmonero.org/gui/monero-gui-linux-x64-v0.18.1.1.tar.bz2)\r\n\r\nA complete guide for the GUI wallet is included in the archives, but [an online version is available](https://github.com/monero-ecosystem/monero-GUI-guide/blob/master/monero-GUI-guide.md).\r\n\r\n# Download Hashes\r\n\r\nIf you would like to verify that you have downloaded the correct file, please use the following SHA256 hashes:\r\n\r\n```\r\nmonero-gui-win-x64-v0.18.1.1.zip, 4efb0009e97c3a4d97139f3a4ba9b149e5707695569bc60b465a943741a64aa0\r\nmonero-gui-install-win-x64-v0.18.1.1.exe, bf1261059ad0086cc3fd5cdaa47afef12508a70d4eae144e1e40ca36e047551c\r\nmonero-gui-mac-x64-v0.18.1.1.dmg, ed2a74739e2a01185712af5f898a3341f09d58195e22f03a6e4630e8e1e17fc0\r\nmonero-gui-linux-x64-v0.18.1.1.tar.bz2, 2dedc03de5c3d77aaf9be2ea19786c603db1f9596e4b38beeef4b7eb0acd473c\r\n```\r\n\r\nA GPG-signed list of the hashes is at [https://www.getmonero.org/downloads/hashes.txt](https://www.getmonero.org/downloads/hashes.txt) and should be treated as canonical, with the signature checked against the appropriate GPG key in the source code (in /utils/gpg_keys). To ensure that the files you download are those originally posted by the maintainers, you should both check that the hashes of your files match those on the signed list, and that the signature on the list is valid.\r\n\r\nTwo guides are available to guide you through the verification process: [Verify binaries on Windows (beginner)](https://www.getmonero.org/resources/user-guides/verification-windows-beginner.html) and [Verify binaries on Linux, Mac, or Windows command line (advanced)](https://www.getmonero.org/resources/user-guides/verification-allos-advanced.html)."
         }
       ]
     },
     "money-manager-ex": {
       "name": "Money Manager Ex",
-      "lastFetch": "2026-12-06T15:52:41.577Z",
+      "lastFetch": "2026-12-07T19:59:28.844Z",
       "sourceUrl": "https://api.github.com/repos/moneymanagerex/moneymanagerex/releases",
       "releases": [
         {
@@ -14144,7 +14158,7 @@
     },
     "skrooge": {
       "name": "Skrooge",
-      "lastFetch": "2026-12-06T15:52:41.850Z",
+      "lastFetch": "2026-12-07T19:59:29.076Z",
       "sourceUrl": "https://invent.kde.org/api/v4/projects/office%2Fskrooge/releases",
       "releases": [
         {
@@ -14193,7 +14207,7 @@
     },
     "sparrow-wallet": {
       "name": "Sparrow Wallet",
-      "lastFetch": "2026-12-06T15:52:42.710Z",
+      "lastFetch": "2026-12-07T19:59:29.992Z",
       "sourceUrl": "https://api.github.com/repos/sparrowwallet/sparrow/releases",
       "releases": [
         {
@@ -14340,7 +14354,7 @@
     },
     "specter-desktop": {
       "name": "Specter Desktop",
-      "lastFetch": "2026-12-06T15:52:43.576Z",
+      "lastFetch": "2026-12-07T19:59:31.041Z",
       "sourceUrl": "https://api.github.com/repos/cryptoadvance/specter-desktop/releases",
       "releases": [
         {
@@ -14487,7 +14501,7 @@
     },
     "zcash": {
       "name": "Zcash",
-      "lastFetch": "2026-12-06T15:52:43.966Z",
+      "lastFetch": "2026-12-07T19:59:31.739Z",
       "sourceUrl": "https://api.github.com/repos/zcash/zcash/releases",
       "releases": [
         {
@@ -14634,7 +14648,7 @@
     },
     "blender": {
       "name": "Blender",
-      "lastFetch": "2026-12-06T15:52:55.825Z",
+      "lastFetch": "2026-12-07T19:59:42.741Z",
       "sourceUrl": "https://www.blender.org/feed/",
       "releases": [
         {
@@ -14774,7 +14788,7 @@
     },
     "darktable": {
       "name": "darktable",
-      "lastFetch": "2026-12-06T15:52:56.588Z",
+      "lastFetch": "2026-12-07T19:59:43.889Z",
       "sourceUrl": "https://api.github.com/repos/darktable-org/darktable/releases",
       "releases": [
         {
@@ -14921,7 +14935,7 @@
     },
     "flameshot": {
       "name": "Flameshot",
-      "lastFetch": "2026-12-06T15:52:57.248Z",
+      "lastFetch": "2026-12-07T19:59:44.607Z",
       "sourceUrl": "https://api.github.com/repos/flameshot-org/flameshot/releases",
       "releases": [
         {
@@ -15068,7 +15082,7 @@
     },
     "gimp": {
       "name": "GIMP",
-      "lastFetch": "2026-12-06T15:52:57.968Z",
+      "lastFetch": "2026-12-07T19:59:45.290Z",
       "sourceUrl": "https://gitlab.gnome.org/api/v4/projects/GNOME%2Fgimp/releases",
       "releases": [
         {
@@ -15215,7 +15229,7 @@
     },
     "gpick": {
       "name": "GPick",
-      "lastFetch": "2026-12-06T15:52:58.211Z",
+      "lastFetch": "2026-12-07T19:59:45.633Z",
       "sourceUrl": "https://api.github.com/repos/thezbyg/gpick/releases",
       "releases": [
         {
@@ -15236,7 +15250,7 @@
     },
     "inkscape": {
       "name": "Inkscape",
-      "lastFetch": "2026-12-06T15:52:58.823Z",
+      "lastFetch": "2026-12-07T19:59:46.383Z",
       "sourceUrl": "https://gitlab.com/api/v4/projects/inkscape%2Finkscape/releases",
       "releases": [
         {
@@ -15347,7 +15361,7 @@
     },
     "ksnip": {
       "name": "ksnip",
-      "lastFetch": "2026-12-06T15:52:59.776Z",
+      "lastFetch": "2026-12-07T19:59:47.224Z",
       "sourceUrl": "https://api.github.com/repos/ksnip/ksnip/releases",
       "releases": [
         {
@@ -15494,7 +15508,7 @@
     },
     "makehuman": {
       "name": "MakeHuman",
-      "lastFetch": "2026-12-06T15:52:59.996Z",
+      "lastFetch": "2026-12-07T19:59:47.535Z",
       "sourceUrl": "https://api.github.com/repos/makehumancommunity/makehuman/releases",
       "releases": [
         {
@@ -15515,7 +15529,7 @@
     },
     "mypaint": {
       "name": "MyPaint",
-      "lastFetch": "2026-12-06T15:53:00.414Z",
+      "lastFetch": "2026-12-07T19:59:48.003Z",
       "sourceUrl": "https://api.github.com/repos/mypaint/mypaint/releases",
       "releases": [
         {
@@ -15662,7 +15676,7 @@
     },
     "nomacs": {
       "name": "nomacs",
-      "lastFetch": "2026-12-06T15:53:00.792Z",
+      "lastFetch": "2026-12-07T19:59:48.426Z",
       "sourceUrl": "https://api.github.com/repos/nomacs/nomacs/releases",
       "releases": [
         {
@@ -15809,7 +15823,7 @@
     },
     "opentoonz": {
       "name": "OpenToonz",
-      "lastFetch": "2026-12-06T15:53:01.135Z",
+      "lastFetch": "2026-12-07T19:59:48.840Z",
       "sourceUrl": "https://api.github.com/repos/opentoonz/opentoonz/releases",
       "releases": [
         {
@@ -15956,7 +15970,7 @@
     },
     "pencil2d": {
       "name": "Pencil2D",
-      "lastFetch": "2026-12-06T15:53:01.413Z",
+      "lastFetch": "2026-12-07T19:59:49.159Z",
       "sourceUrl": "https://api.github.com/repos/pencil2d/pencil/releases",
       "releases": [
         {
@@ -16040,7 +16054,7 @@
     },
     "penpot": {
       "name": "Penpot",
-      "lastFetch": "2026-12-06T15:53:01.915Z",
+      "lastFetch": "2026-12-07T19:59:49.814Z",
       "sourceUrl": "https://api.github.com/repos/penpot/penpot/releases",
       "releases": [
         {
@@ -16187,7 +16201,7 @@
     },
     "photoflare": {
       "name": "PhotoFlare",
-      "lastFetch": "2026-12-06T15:53:02.370Z",
+      "lastFetch": "2026-12-07T19:59:50.255Z",
       "sourceUrl": "https://api.github.com/repos/PhotoFlare/photoflare/releases",
       "releases": [
         {
@@ -16334,7 +16348,7 @@
     },
     "pinta": {
       "name": "Pinta",
-      "lastFetch": "2026-12-06T15:53:02.681Z",
+      "lastFetch": "2026-12-07T19:59:50.674Z",
       "sourceUrl": "https://api.github.com/repos/PintaProject/Pinta/releases",
       "releases": [
         {
@@ -16474,7 +16488,7 @@
     },
     "qview": {
       "name": "qView",
-      "lastFetch": "2026-12-06T15:53:03.048Z",
+      "lastFetch": "2026-12-07T19:59:51.071Z",
       "sourceUrl": "https://api.github.com/repos/jurplel/qView/releases",
       "releases": [
         {
@@ -16544,7 +16558,7 @@
     },
     "rawtherapee": {
       "name": "RawTherapee",
-      "lastFetch": "2026-12-06T15:53:03.828Z",
+      "lastFetch": "2026-12-07T19:59:52.394Z",
       "sourceUrl": "https://api.github.com/repos/Beep6581/RawTherapee/releases",
       "releases": [
         {
@@ -16683,7 +16697,7 @@
     },
     "synfig": {
       "name": "Synfig Studio",
-      "lastFetch": "2026-12-06T15:53:04.539Z",
+      "lastFetch": "2026-12-07T19:59:53.201Z",
       "sourceUrl": "https://api.github.com/repos/synfig/synfig/releases",
       "releases": [
         {
@@ -16830,7 +16844,7 @@
     },
     "aria2": {
       "name": "aria2",
-      "lastFetch": "2026-12-06T15:53:04.918Z",
+      "lastFetch": "2026-12-07T19:59:53.620Z",
       "sourceUrl": "https://api.github.com/repos/aria2/aria2/releases",
       "releases": [
         {
@@ -16977,7 +16991,7 @@
     },
     "firefox": {
       "name": "Firefox",
-      "lastFetch": "2026-12-06T15:53:04.990Z",
+      "lastFetch": "2026-12-07T19:59:53.807Z",
       "sourceUrl": "https://product-details.mozilla.org/1.0/firefox.json",
       "releases": [
         {
@@ -17124,7 +17138,7 @@
     },
     "fluent-reader": {
       "name": "Fluent Reader",
-      "lastFetch": "2026-12-06T15:53:05.354Z",
+      "lastFetch": "2026-12-07T19:59:54.295Z",
       "sourceUrl": "https://api.github.com/repos/yang991178/fluent-reader/releases",
       "releases": [
         {
@@ -17277,7 +17291,7 @@
     },
     "freshrss": {
       "name": "FreshRSS",
-      "lastFetch": "2026-12-06T15:53:07.106Z",
+      "lastFetch": "2026-12-07T19:59:56.560Z",
       "sourceUrl": "https://api.github.com/repos/FreshRSS/FreshRSS/releases",
       "releases": [
         {
@@ -17424,7 +17438,7 @@
     },
     "gallery-dl": {
       "name": "gallery-dl",
-      "lastFetch": "2026-12-06T15:53:07.796Z",
+      "lastFetch": "2026-12-07T19:59:57.512Z",
       "sourceUrl": "https://api.github.com/repos/mikf/gallery-dl/releases",
       "releases": [
         {
@@ -17571,7 +17585,7 @@
     },
     "hexchat": {
       "name": "Hexchat",
-      "lastFetch": "2026-12-06T15:53:08.064Z",
+      "lastFetch": "2026-12-07T19:59:57.831Z",
       "sourceUrl": "https://api.github.com/repos/hexchat/hexchat/releases",
       "releases": [
         {
@@ -17683,7 +17697,7 @@
     },
     "invidious": {
       "name": "Invidious",
-      "lastFetch": "2026-12-06T15:53:08.420Z",
+      "lastFetch": "2026-12-07T19:59:58.222Z",
       "sourceUrl": "https://api.github.com/repos/iv-org/invidious/releases",
       "releases": [
         {
@@ -17830,7 +17844,7 @@
     },
     "min-browser": {
       "name": "Min Browser",
-      "lastFetch": "2026-12-06T15:53:09.047Z",
+      "lastFetch": "2026-12-07T19:59:59.123Z",
       "sourceUrl": "https://api.github.com/repos/minbrowser/min/releases",
       "releases": [
         {
@@ -17977,7 +17991,7 @@
     },
     "miniflux": {
       "name": "Miniflux",
-      "lastFetch": "2026-12-06T15:53:09.937Z",
+      "lastFetch": "2026-12-07T20:00:00.133Z",
       "sourceUrl": "https://api.github.com/repos/miniflux/v2/releases",
       "releases": [
         {
@@ -18124,7 +18138,7 @@
     },
     "newpipe": {
       "name": "NewPipe",
-      "lastFetch": "2026-12-06T15:53:10.466Z",
+      "lastFetch": "2026-12-07T20:00:00.664Z",
       "sourceUrl": "https://api.github.com/repos/TeamNewPipe/NewPipe/releases",
       "releases": [
         {
@@ -18271,7 +18285,7 @@
     },
     "nyxt": {
       "name": "Nyxt",
-      "lastFetch": "2026-12-06T15:53:10.991Z",
+      "lastFetch": "2026-12-07T20:00:01.420Z",
       "sourceUrl": "https://api.github.com/repos/atlas-engineer/nyxt/releases",
       "releases": [
         {
@@ -18418,7 +18432,7 @@
     },
     "qbittorrent": {
       "name": "qBittorrent",
-      "lastFetch": "2026-12-06T15:53:11.352Z",
+      "lastFetch": "2026-12-07T20:00:01.938Z",
       "sourceUrl": "https://api.github.com/repos/qbittorrent/qBittorrent/releases",
       "releases": [
         {
@@ -18474,7 +18488,7 @@
     },
     "qutebrowser": {
       "name": "qutebrowser",
-      "lastFetch": "2026-12-06T15:53:12.274Z",
+      "lastFetch": "2026-12-07T20:00:02.965Z",
       "sourceUrl": "https://api.github.com/repos/qutebrowser/qutebrowser/releases",
       "releases": [
         {
@@ -18621,7 +18635,7 @@
     },
     "rss-guard": {
       "name": "RSS Guard",
-      "lastFetch": "2026-12-06T15:53:13.360Z",
+      "lastFetch": "2026-12-07T20:00:04.223Z",
       "sourceUrl": "https://api.github.com/repos/martinrotter/rssguard/releases",
       "releases": [
         {
@@ -18768,7 +18782,7 @@
     },
     "thunderbird-android": {
       "name": "Thunderbird for Android",
-      "lastFetch": "2026-12-06T15:53:13.916Z",
+      "lastFetch": "2026-12-07T20:00:04.957Z",
       "sourceUrl": "https://api.github.com/repos/thunderbird/thunderbird-android/releases",
       "releases": [
         {
@@ -18915,7 +18929,7 @@
     },
     "transmission": {
       "name": "Transmission",
-      "lastFetch": "2026-12-06T15:53:14.402Z",
+      "lastFetch": "2026-12-07T20:00:05.626Z",
       "sourceUrl": "https://api.github.com/repos/transmission/transmission/releases",
       "releases": [
         {
@@ -19062,7 +19076,7 @@
     },
     "tusky": {
       "name": "Tusky",
-      "lastFetch": "2026-12-06T15:53:15.059Z",
+      "lastFetch": "2026-12-07T20:00:06.511Z",
       "sourceUrl": "https://api.github.com/repos/tuskyapp/Tusky/releases",
       "releases": [
         {
@@ -19209,7 +19223,7 @@
     },
     "weechat": {
       "name": "WeeChat",
-      "lastFetch": "2026-12-06T15:53:15.450Z",
+      "lastFetch": "2026-12-07T20:00:07.154Z",
       "sourceUrl": "https://api.github.com/repos/weechat/weechat/releases",
       "releases": [
         {
@@ -19356,7 +19370,7 @@
     },
     "yt-dlp": {
       "name": "yt-dlp",
-      "lastFetch": "2026-12-06T15:53:16.940Z",
+      "lastFetch": "2026-12-07T20:00:08.934Z",
       "sourceUrl": "https://api.github.com/repos/yt-dlp/yt-dlp/releases",
       "releases": [
         {
@@ -19503,7 +19517,7 @@
     },
     "anki": {
       "name": "Anki",
-      "lastFetch": "2026-12-06T15:53:17.780Z",
+      "lastFetch": "2026-12-07T20:00:10.293Z",
       "sourceUrl": "https://api.github.com/repos/ankitects/anki/releases",
       "releases": [
         {
@@ -19662,7 +19676,7 @@
     },
     "celestia": {
       "name": "Celestia",
-      "lastFetch": "2026-12-06T15:53:19.491Z",
+      "lastFetch": "2026-12-07T20:00:12.314Z",
       "sourceUrl": "https://api.github.com/repos/CelestiaProject/Celestia/releases",
       "releases": [
         {
@@ -19710,7 +19724,7 @@
     },
     "dosbox-staging": {
       "name": "DOSBox Staging",
-      "lastFetch": "2026-12-06T15:53:20.060Z",
+      "lastFetch": "2026-12-07T20:00:13.029Z",
       "sourceUrl": "https://api.github.com/repos/dosbox-staging/dosbox-staging/releases",
       "releases": [
         {
@@ -19857,7 +19871,7 @@
     },
     "freenet": {
       "name": "Freenet",
-      "lastFetch": "2026-12-06T15:53:21.166Z",
+      "lastFetch": "2026-12-07T20:00:14.053Z",
       "sourceUrl": "https://api.github.com/repos/freenet/fred/releases",
       "releases": [
         {
@@ -20004,7 +20018,7 @@
     },
     "freeplane": {
       "name": "Freeplane",
-      "lastFetch": "2026-12-06T15:53:21.938Z",
+      "lastFetch": "2026-12-07T20:00:15.017Z",
       "sourceUrl": "https://api.github.com/repos/freeplane/freeplane/releases",
       "releases": [
         {
@@ -20095,7 +20109,7 @@
     },
     "ipfs-kubo": {
       "name": "IPFS (Kubo)",
-      "lastFetch": "2026-12-06T15:53:24.493Z",
+      "lastFetch": "2026-12-07T20:00:18.129Z",
       "sourceUrl": "https://api.github.com/repos/ipfs/kubo/releases",
       "releases": [
         {
@@ -20242,7 +20256,7 @@
     },
     "mame": {
       "name": "MAME",
-      "lastFetch": "2026-12-06T15:53:25.274Z",
+      "lastFetch": "2026-12-07T20:00:19.019Z",
       "sourceUrl": "https://api.github.com/repos/mamedev/mame/releases",
       "releases": [
         {
@@ -20389,7 +20403,7 @@
     },
     "manyverse": {
       "name": "Manyverse",
-      "lastFetch": "2026-12-06T15:53:25.747Z",
+      "lastFetch": "2026-12-07T20:00:19.631Z",
       "sourceUrl": "https://api.github.com/repos/staltz/manyverse/releases",
       "releases": [
         {
@@ -20536,7 +20550,7 @@
     },
     "mgba": {
       "name": "mGBA",
-      "lastFetch": "2026-12-06T15:53:26.260Z",
+      "lastFetch": "2026-12-07T20:00:20.253Z",
       "sourceUrl": "https://api.github.com/repos/mgba-emu/mgba/releases",
       "releases": [
         {
@@ -20683,7 +20697,7 @@
     },
     "openmw": {
       "name": "OpenMW",
-      "lastFetch": "2026-12-06T15:53:26.821Z",
+      "lastFetch": "2026-12-07T20:00:20.948Z",
       "sourceUrl": "https://api.github.com/repos/OpenMW/openmw/releases",
       "releases": [
         {
@@ -20830,7 +20844,7 @@
     },
     "openra": {
       "name": "OpenRA",
-      "lastFetch": "2026-12-06T15:53:27.666Z",
+      "lastFetch": "2026-12-07T20:00:21.805Z",
       "sourceUrl": "https://api.github.com/repos/OpenRA/OpenRA/releases",
       "releases": [
         {
@@ -20977,7 +20991,7 @@
     },
     "openttd": {
       "name": "OpenTTD",
-      "lastFetch": "2026-12-06T15:53:28.040Z",
+      "lastFetch": "2026-12-07T20:00:22.263Z",
       "sourceUrl": "https://api.github.com/repos/OpenTTD/OpenTTD/releases",
       "releases": [
         {
@@ -21130,7 +21144,7 @@
     },
     "ppsspp": {
       "name": "PPSSPP",
-      "lastFetch": "2026-12-06T15:53:29.117Z",
+      "lastFetch": "2026-12-07T20:00:23.781Z",
       "sourceUrl": "https://api.github.com/repos/hrydgard/ppsspp/releases",
       "releases": [
         {
@@ -21277,7 +21291,7 @@
     },
     "scummvm": {
       "name": "ScummVM",
-      "lastFetch": "2026-12-06T15:53:29.427Z",
+      "lastFetch": "2026-12-07T20:00:24.150Z",
       "sourceUrl": "https://api.github.com/repos/scummvm/scummvm/releases",
       "releases": [
         {
@@ -21389,7 +21403,7 @@
     },
     "stellarium": {
       "name": "Stellarium",
-      "lastFetch": "2026-12-06T15:53:30.233Z",
+      "lastFetch": "2026-12-07T20:00:24.985Z",
       "sourceUrl": "https://api.github.com/repos/Stellarium/stellarium/releases",
       "releases": [
         {
@@ -21536,7 +21550,7 @@
     },
     "supertuxkart": {
       "name": "SuperTuxKart",
-      "lastFetch": "2026-12-06T15:53:30.747Z",
+      "lastFetch": "2026-12-07T20:00:25.704Z",
       "sourceUrl": "https://api.github.com/repos/supertuxkart/stk-code/releases",
       "releases": [
         {
@@ -21599,7 +21613,7 @@
     },
     "adaway": {
       "name": "AdAway",
-      "lastFetch": "2026-12-06T15:53:31.086Z",
+      "lastFetch": "2026-12-07T20:00:26.215Z",
       "sourceUrl": "https://api.github.com/repos/AdAway/AdAway/releases",
       "releases": [
         {
@@ -21746,7 +21760,7 @@
     },
     "aniyomi": {
       "name": "Aniyomi",
-      "lastFetch": "2026-12-06T15:53:31.950Z",
+      "lastFetch": "2026-12-07T20:00:27.163Z",
       "sourceUrl": "https://api.github.com/repos/jmir1/aniyomi/releases",
       "releases": [
         {
@@ -21893,7 +21907,7 @@
     },
     "ankidroid": {
       "name": "AnkiDroid",
-      "lastFetch": "2026-12-06T15:53:32.769Z",
+      "lastFetch": "2026-12-07T20:00:28.076Z",
       "sourceUrl": "https://api.github.com/repos/ankidroid/Anki-Android/releases",
       "releases": [
         {
@@ -22012,7 +22026,7 @@
     },
     "antennapod": {
       "name": "AntennaPod",
-      "lastFetch": "2026-12-06T15:53:33.199Z",
+      "lastFetch": "2026-12-07T20:00:28.539Z",
       "sourceUrl": "https://api.github.com/repos/AntennaPod/AntennaPod/releases",
       "releases": [
         {
@@ -22159,7 +22173,7 @@
     },
     "audiobookshelf": {
       "name": "Audiobookshelf",
-      "lastFetch": "2026-12-06T15:53:33.635Z",
+      "lastFetch": "2026-12-07T20:00:29.013Z",
       "sourceUrl": "https://api.github.com/repos/advplyr/audiobookshelf/releases",
       "releases": [
         {
@@ -22306,7 +22320,7 @@
     },
     "blokada": {
       "name": "Blokada",
-      "lastFetch": "2026-12-06T15:53:33.873Z",
+      "lastFetch": "2026-12-07T20:00:29.324Z",
       "sourceUrl": "https://api.github.com/repos/blokadaorg/blokada/releases",
       "releases": [
         {
@@ -22334,7 +22348,7 @@
     },
     "davx5": {
       "name": "DAVx5",
-      "lastFetch": "2026-12-06T15:53:34.393Z",
+      "lastFetch": "2026-12-07T20:00:29.987Z",
       "sourceUrl": "https://api.github.com/repos/bitfireAT/davx5-ose/releases",
       "releases": [
         {
@@ -22481,7 +22495,7 @@
     },
     "f-droid": {
       "name": "F-Droid",
-      "lastFetch": "2026-12-06T15:53:34.674Z",
+      "lastFetch": "2026-12-07T20:00:30.368Z",
       "sourceUrl": "https://gitlab.com/api/v4/projects/fdroid%2Ffdroidclient/releases",
       "releases": [
         {
@@ -22530,7 +22544,7 @@
     },
     "kiss-launcher": {
       "name": "KISS Launcher",
-      "lastFetch": "2026-12-06T15:53:35.098Z",
+      "lastFetch": "2026-12-07T20:00:30.915Z",
       "sourceUrl": "https://api.github.com/repos/Neamar/KISS/releases",
       "releases": [
         {
@@ -22677,7 +22691,7 @@
     },
     "libre-tube": {
       "name": "LibreTube",
-      "lastFetch": "2026-12-06T15:53:35.657Z",
+      "lastFetch": "2026-12-07T20:00:31.613Z",
       "sourceUrl": "https://api.github.com/repos/libre-tube/LibreTube/releases",
       "releases": [
         {
@@ -22824,7 +22838,7 @@
     },
     "loop-habit-tracker": {
       "name": "Loop Habit Tracker",
-      "lastFetch": "2026-12-06T15:53:35.978Z",
+      "lastFetch": "2026-12-07T20:00:32.038Z",
       "sourceUrl": "https://api.github.com/repos/iSoron/uhabits/releases",
       "releases": [
         {
@@ -22971,7 +22985,7 @@
     },
     "markor": {
       "name": "Markor",
-      "lastFetch": "2026-12-06T15:53:36.391Z",
+      "lastFetch": "2026-12-07T20:00:32.657Z",
       "sourceUrl": "https://api.github.com/repos/gsantner/markor/releases",
       "releases": [
         {
@@ -23118,7 +23132,7 @@
     },
     "netguard": {
       "name": "NetGuard",
-      "lastFetch": "2026-12-06T15:53:36.690Z",
+      "lastFetch": "2026-12-07T20:00:33.067Z",
       "sourceUrl": "https://api.github.com/repos/M66B/NetGuard/releases",
       "releases": [
         {
@@ -23265,7 +23279,7 @@
     },
     "opentracks": {
       "name": "OpenTracks",
-      "lastFetch": "2026-12-06T15:53:37.084Z",
+      "lastFetch": "2026-12-07T20:00:33.629Z",
       "sourceUrl": "https://api.github.com/repos/OpenTracksApp/OpenTracks/releases",
       "releases": [
         {
@@ -23412,7 +23426,7 @@
     },
     "orbot": {
       "name": "Orbot",
-      "lastFetch": "2026-12-06T15:53:37.919Z",
+      "lastFetch": "2026-12-07T20:00:34.857Z",
       "sourceUrl": "https://api.github.com/repos/guardianproject/orbot/releases",
       "releases": [
         {
@@ -23559,7 +23573,7 @@
     },
     "organic-maps": {
       "name": "Organic Maps",
-      "lastFetch": "2026-12-06T15:53:38.563Z",
+      "lastFetch": "2026-12-07T20:00:35.660Z",
       "sourceUrl": "https://api.github.com/repos/organicmaps/organicmaps/releases",
       "releases": [
         {
@@ -23706,7 +23720,7 @@
     },
     "orgzly": {
       "name": "Orgzly",
-      "lastFetch": "2026-12-06T15:53:39.031Z",
+      "lastFetch": "2026-12-07T20:00:36.201Z",
       "sourceUrl": "https://api.github.com/repos/orgzly/orgzly-android/releases",
       "releases": [
         {
@@ -23853,7 +23867,7 @@
     },
     "seal": {
       "name": "Seal",
-      "lastFetch": "2026-12-06T15:53:39.533Z",
+      "lastFetch": "2026-12-07T20:00:36.759Z",
       "sourceUrl": "https://api.github.com/repos/JunkFood02/Seal/releases",
       "releases": [
         {
@@ -24000,7 +24014,7 @@
     },
     "shelter": {
       "name": "Shelter",
-      "lastFetch": "2026-12-06T15:53:39.777Z",
+      "lastFetch": "2026-12-07T20:00:37.028Z",
       "sourceUrl": "https://api.github.com/repos/PeterCxy/Shelter/releases",
       "releases": [
         {
@@ -24014,7 +24028,7 @@
     },
     "spotube": {
       "name": "Spotube",
-      "lastFetch": "2026-12-06T15:53:40.668Z",
+      "lastFetch": "2026-12-07T20:00:38.050Z",
       "sourceUrl": "https://api.github.com/repos/KRTirtho/spotube/releases",
       "releases": [
         {
@@ -24161,7 +24175,7 @@
     },
     "bookstack": {
       "name": "BookStack",
-      "lastFetch": "2026-12-06T15:53:41.557Z",
+      "lastFetch": "2026-12-07T20:00:49.124Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/BookStack/BookStack/releases",
       "releases": [
         {
@@ -24308,7 +24322,7 @@
     },
     "calibre": {
       "name": "calibre",
-      "lastFetch": "2026-12-06T15:53:41.918Z",
+      "lastFetch": "2026-12-07T20:00:49.829Z",
       "sourceUrl": "https://api.github.com/repos/kovidgoyal/calibre/releases",
       "releases": [
         {
@@ -24455,7 +24469,7 @@
     },
     "cherrytree": {
       "name": "CherryTree",
-      "lastFetch": "2026-12-06T15:53:42.396Z",
+      "lastFetch": "2026-12-07T20:00:50.555Z",
       "sourceUrl": "https://api.github.com/repos/giuspen/cherrytree/releases",
       "releases": [
         {
@@ -24602,7 +24616,7 @@
     },
     "etherpad": {
       "name": "Etherpad",
-      "lastFetch": "2026-12-06T15:53:43.260Z",
+      "lastFetch": "2026-12-07T20:00:51.692Z",
       "sourceUrl": "https://api.github.com/repos/ether/etherpad-lite/releases",
       "releases": [
         {
@@ -24749,7 +24763,7 @@
     },
     "ghost": {
       "name": "Ghost",
-      "lastFetch": "2026-12-06T15:53:43.778Z",
+      "lastFetch": "2026-12-07T20:00:52.313Z",
       "sourceUrl": "https://api.github.com/repos/TryGhost/Ghost/releases",
       "releases": [
         {
@@ -24896,7 +24910,7 @@
     },
     "hedgedoc": {
       "name": "HedgeDoc",
-      "lastFetch": "2026-12-06T15:53:44.125Z",
+      "lastFetch": "2026-12-07T20:00:52.756Z",
       "sourceUrl": "https://api.github.com/repos/hedgedoc/hedgedoc/releases",
       "releases": [
         {
@@ -25043,7 +25057,7 @@
     },
     "jabref": {
       "name": "JabRef",
-      "lastFetch": "2026-12-06T15:53:44.781Z",
+      "lastFetch": "2026-12-07T20:00:53.692Z",
       "sourceUrl": "https://api.github.com/repos/JabRef/jabref/releases",
       "releases": [
         {
@@ -25190,7 +25204,7 @@
     },
     "joplin": {
       "name": "Joplin",
-      "lastFetch": "2026-12-06T15:53:45.950Z",
+      "lastFetch": "2026-12-07T20:00:55.207Z",
       "sourceUrl": "https://api.github.com/repos/laurent22/joplin/releases",
       "releases": [
         {
@@ -25337,7 +25351,7 @@
     },
     "libreoffice": {
       "name": "LibreOffice",
-      "lastFetch": "2026-12-06T15:53:47.177Z",
+      "lastFetch": "2026-12-07T20:00:56.014Z",
       "sourceUrl": "https://download.documentfoundation.org/libreoffice/stable/",
       "releases": [
         {
@@ -25372,7 +25386,7 @@
     },
     "logseq": {
       "name": "Logseq",
-      "lastFetch": "2026-12-06T15:53:48.329Z",
+      "lastFetch": "2026-12-07T20:00:57.227Z",
       "sourceUrl": "https://api.github.com/repos/logseq/logseq/releases",
       "releases": [
         {
@@ -25519,7 +25533,7 @@
     },
     "marktext": {
       "name": "MarkText",
-      "lastFetch": "2026-12-06T15:53:49.194Z",
+      "lastFetch": "2026-12-07T20:00:58.378Z",
       "sourceUrl": "https://api.github.com/repos/marktext/marktext/releases",
       "releases": [
         {
@@ -25672,7 +25686,7 @@
     },
     "pandoc": {
       "name": "pandoc",
-      "lastFetch": "2026-12-06T15:53:50.500Z",
+      "lastFetch": "2026-12-07T20:00:59.959Z",
       "sourceUrl": "https://api.github.com/repos/jgm/pandoc/releases",
       "releases": [
         {
@@ -25819,7 +25833,7 @@
     },
     "pdfarranger": {
       "name": "PDF Arranger",
-      "lastFetch": "2026-12-06T15:53:50.848Z",
+      "lastFetch": "2026-12-07T20:01:00.373Z",
       "sourceUrl": "https://api.github.com/repos/pdfarranger/pdfarranger/releases",
       "releases": [
         {
@@ -25966,7 +25980,7 @@
     },
     "pdfsam": {
       "name": "PDFsam",
-      "lastFetch": "2026-12-06T15:53:52.299Z",
+      "lastFetch": "2026-12-07T20:01:01.406Z",
       "sourceUrl": "https://api.github.com/repos/torakiki/pdfsam/releases",
       "releases": [
         {
@@ -26113,7 +26127,7 @@
     },
     "simplenote": {
       "name": "Simplenote",
-      "lastFetch": "2026-12-06T15:53:54.025Z",
+      "lastFetch": "2026-12-07T20:01:03.224Z",
       "sourceUrl": "https://api.github.com/repos/Automattic/simplenote-electron/releases",
       "releases": [
         {
@@ -26260,7 +26274,7 @@
     },
     "stirling-pdf": {
       "name": "Stirling-PDF",
-      "lastFetch": "2026-12-06T15:53:55.037Z",
+      "lastFetch": "2026-12-07T20:01:04.295Z",
       "sourceUrl": "https://api.github.com/repos/Stirling-Tools/Stirling-PDF/releases",
       "releases": [
         {
@@ -26407,7 +26421,7 @@
     },
     "trilium": {
       "name": "Trilium Notes",
-      "lastFetch": "2026-12-06T15:53:56.461Z",
+      "lastFetch": "2026-12-07T20:01:05.626Z",
       "sourceUrl": "https://api.github.com/repos/zadam/trilium/releases",
       "releases": [
         {
@@ -26554,7 +26568,7 @@
     },
     "xournalpp": {
       "name": "Xournal++",
-      "lastFetch": "2026-12-06T15:53:57.035Z",
+      "lastFetch": "2026-12-07T20:01:06.307Z",
       "sourceUrl": "https://api.github.com/repos/xournalpp/xournalpp/releases",
       "releases": [
         {
@@ -26707,9 +26721,16 @@
     },
     "etcher": {
       "name": "balenaEtcher",
-      "lastFetch": "2026-12-06T15:53:58.499Z",
+      "lastFetch": "2026-12-07T20:01:08.207Z",
       "sourceUrl": "https://api.github.com/repos/balena-io/etcher/releases",
       "releases": [
+        {
+          "version": "v2.1.12",
+          "name": "v2.1.12",
+          "releaseDate": "2026-12-07T13:48:05Z",
+          "releaseUrl": "https://github.com/balena-io/etcher/releases/tag/v2.1.12",
+          "releaseNotes": "Following the rebrand of Balena, this is the rebrand of Etcher.\r\nIt's back to it's original name, and has a new skin; but besides that, it's the same Etcher we know and love.\r\n\r\nae3b7aff (naming, 2026-12-02)\r\n906befdd (styling, 2026-12-02)\r\n24270071 (font, 2026-12-02)\r\n5ac94f57 (styling, 2026-12-03)\r\n357e75a8 (styling adjustments, 2026-12-03)\r\nc56672fd (patch fix naming, 2026-12-03)\r\n488bbe94 (dmg background, 2026-12-03)\r\n0fba0e0f (icons, 2026-12-03)\r\nef389d7e (patch fix naming for linux, 2026-12-04)\r\nc112b7bd (fix flash another button, 2026-12-07)\r\n124b6401 (Merge pull request #4696 from balena-io/reskin, 2026-12-07)\r\n2eaed08b (v2.1.11, 2026-12-07)\r\nd6b6014d (patch: reskin following new bran, 2026-12-07)"
+        },
         {
           "version": "v2.1.9",
           "name": "v2.1.9",
@@ -26847,7 +26868,7 @@
     },
     "bedrock-linux": {
       "name": "Bedrock Linux",
-      "lastFetch": "2026-12-06T15:53:59.375Z",
+      "lastFetch": "2026-12-07T20:01:09.370Z",
       "sourceUrl": "https://api.github.com/repos/bedrocklinux/bedrocklinux-userland/releases",
       "releases": [
         {
@@ -26994,7 +27015,7 @@
     },
     "dietpi": {
       "name": "DietPi",
-      "lastFetch": "2026-12-06T15:53:59.679Z",
+      "lastFetch": "2026-12-07T20:01:09.786Z",
       "sourceUrl": "https://api.github.com/repos/MichaIng/DietPi/releases",
       "releases": [
         {
@@ -27133,7 +27154,7 @@
     },
     "elementary-os": {
       "name": "elementary OS",
-      "lastFetch": "2026-12-06T15:54:00.190Z",
+      "lastFetch": "2026-12-07T20:01:10.501Z",
       "sourceUrl": "https://api.github.com/repos/elementary/os/releases",
       "releases": [
         {
@@ -27286,7 +27307,7 @@
     },
     "libreelec": {
       "name": "LibreELEC",
-      "lastFetch": "2026-12-06T15:54:00.875Z",
+      "lastFetch": "2026-12-07T20:01:11.304Z",
       "sourceUrl": "https://api.github.com/repos/LibreELEC/LibreELEC.tv/releases",
       "releases": [
         {
@@ -27439,7 +27460,7 @@
     },
     "openwrt": {
       "name": "OpenWrt",
-      "lastFetch": "2026-12-06T15:54:01.454Z",
+      "lastFetch": "2026-12-07T20:01:12.179Z",
       "sourceUrl": "https://api.github.com/repos/openwrt/openwrt/releases",
       "releases": [
         {
@@ -27598,7 +27619,7 @@
     },
     "puppy-linux": {
       "name": "Puppy Linux",
-      "lastFetch": "2026-12-06T15:54:02.205Z",
+      "lastFetch": "2026-12-07T20:01:13.190Z",
       "sourceUrl": "https://api.github.com/repos/puppylinux-woof-CE/woof-CE/releases",
       "releases": [
         {
@@ -27633,7 +27654,7 @@
     },
     "raspberry-pi-imager": {
       "name": "Raspberry Pi Imager",
-      "lastFetch": "2026-12-06T15:54:02.690Z",
+      "lastFetch": "2026-12-07T20:01:13.940Z",
       "sourceUrl": "https://api.github.com/repos/raspberrypi/rpi-imager/releases",
       "releases": [
         {
@@ -27780,7 +27801,7 @@
     },
     "reactos": {
       "name": "ReactOS",
-      "lastFetch": "2026-12-06T15:54:02.934Z",
+      "lastFetch": "2026-12-07T20:01:14.257Z",
       "sourceUrl": "https://api.github.com/repos/reactos/reactos/releases",
       "releases": [
         {
@@ -27857,7 +27878,7 @@
     },
     "redox-os": {
       "name": "Redox OS",
-      "lastFetch": "2026-12-06T15:54:03.259Z",
+      "lastFetch": "2026-12-07T20:01:14.686Z",
       "sourceUrl": "https://api.github.com/repos/redox-os/redox/releases",
       "releases": [
         {
@@ -27989,7 +28010,7 @@
     },
     "ubuntu": {
       "name": "Ubuntu",
-      "lastFetch": "2026-12-06T15:54:05.501Z",
+      "lastFetch": "2026-12-07T20:01:16.592Z",
       "sourceUrl": "https://cloud-images.ubuntu.com/releases/streams/v1/com.ubuntu.cloud:released:download.json",
       "releases": [
         {
@@ -28136,7 +28157,7 @@
     },
     "ventoy": {
       "name": "Ventoy",
-      "lastFetch": "2026-12-06T15:54:06.252Z",
+      "lastFetch": "2026-12-07T20:01:17.339Z",
       "sourceUrl": "https://api.github.com/repos/ventoy/Ventoy/releases",
       "releases": [
         {
@@ -28295,9 +28316,16 @@
     },
     "adguard-home": {
       "name": "AdGuard Home",
-      "lastFetch": "2026-12-06T15:54:08.391Z",
+      "lastFetch": "2026-12-07T20:01:19.599Z",
       "sourceUrl": "https://api.github.com/repos/AdguardTeam/AdGuardHome/releases",
       "releases": [
+        {
+          "version": "v1.0.2",
+          "name": "AdGuard Home v1.0.2",
+          "releaseDate": "2026-12-07T16:07:49Z",
+          "releaseUrl": "https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.2",
+          "releaseNotes": "Dealing with panic attacks is bad enough in real life.  You certainly don’t need any panic in your AdGuard Home, that’s why we fixed an easily triggered panic vulnerability and added robust defenses against similar issues.  No more panic, stay calm and filter traffic! 🙅‍♀️\r\n\r\n## Acknowledgements\r\n\r\nA special thanks to @DicksonWu654 for reporting the vulnerability, @olsh for the contribution, our community moderators team, as well as to everyone who filed and inspected issues, added translations, and helped us test this release!\r\n\r\n## Full changelog\r\n\r\nSee also the [v1.0.2 GitHub milestone][ms-v1.0.2].\r\n\r\n### Security\r\n\r\n- Fixed potential panics and added a more robust defence against them.\r\n\r\n  This is [GHSA-8xv2-p3c9-j63f]. We thank @DicksonWu654 for reporting this security issue.\r\n\r\n### Fixed\r\n\r\n- Request statistics in parallel mode, when receiving a `SERVFAIL` response.\r\n\r\n- HTTPS upstreams leaving the TLS handshake timeout unset.\r\n\r\n[GHSA-8xv2-p3c9-j63f]: https://github.com/AdguardTeam/golibs/security/advisories/GHSA-8xv2-p3c9-j63f\r\n[ms-v1.0.2]:           https://github.com/AdguardTeam/AdGuardHome/milestone/118?closed=1"
+        },
         {
           "version": "v1.0.1",
           "name": "AdGuard Home v1.0.1",
@@ -28430,19 +28458,12 @@
           "releaseDate": "2025-07-28T14:24:56Z",
           "releaseUrl": "https://github.com/AdguardTeam/AdGuardHome/releases/tag/v0.107.64",
           "releaseNotes": "Unlike with chickens and eggs, with bugs and bugfixes, unfortunately, the bugs always come first. At least the new update is here to fix them all! :egg: :chicken:\r\nToday we have bugfixes for every taste: security bugfixes, cache responses TTL bugfixes, even DNSCrypt certificates bugfixes. And you don't even have to choose — you can have them all with this new version of AdGuard Home.\r\n\r\n## Acknowledgments\r\n\r\nA special thanks our community moderators team and to everyone who filed and inspected issues, added translations, and helped us test this release!\r\n\r\n## Full changelog\r\n\r\nSee also the [v0.107.64 GitHub milestone][ms-v0.107.64].\r\n\r\n### Security\r\n\r\n- Go version has been updated to prevent the possibility of exploiting the Go vulnerabilities fixed in [1.24.5][go-1.24.5].\r\n\r\n### Fixed\r\n\r\n- TTL override calculation (#7903).\r\n- Validation process for DNSCrypt settings (#7856).\r\n\r\n[go-1.24.5]: https://groups.google.com/g/golang-announce/c/gTNJnDXmn34\r\n[ms-v0.107.64]: https://github.com/AdguardTeam/AdGuardHome/milestone/99?closed=1"
-        },
-        {
-          "version": "v0.107.63",
-          "name": "AdGuard Home v0.107.63",
-          "releaseDate": "2025-06-26T14:34:19Z",
-          "releaseUrl": "https://github.com/AdguardTeam/AdGuardHome/releases/tag/v0.107.63",
-          "releaseNotes": "It’s not always the big issues: sometimes what you need is a few fixes and tweaks to pump up the overall stability 🔩\r\n\r\n## Acknowledgments\r\n\r\nA special thanks our community moderators team and to everyone who filed and inspected issues, added translations, and helped us test this release!\r\n\r\n## Full changelog\r\n\r\nSee also the [v0.107.63 GitHub milestone][ms-v0.107.63].\r\n\r\n### Security\r\n\r\n- Go version has been updated to prevent the possibility of exploiting the Go vulnerabilities fixed in [1.24.4][go-1.24.4].\r\n\r\n### Fixed\r\n\r\n- The hostnames of DHCP clients with multiple labels not being recognized.\r\n\r\n- Status reported by the systemd service implementation in cases of auto-restart after a failed start.\r\n\r\n[go-1.24.4]: https://groups.google.com/g/golang-announce/c/ufZ8WpEsA3A\r\n[ms-v0.107.63]: https://github.com/AdguardTeam/AdGuardHome/milestone/98?closed=1\r\n"
         }
       ]
     },
     "aircrack-ng": {
       "name": "Aircrack-ng",
-      "lastFetch": "2026-12-06T15:54:08.657Z",
+      "lastFetch": "2026-12-07T20:01:19.955Z",
       "sourceUrl": "https://api.github.com/repos/aircrack-ng/aircrack-ng/releases",
       "releases": [
         {
@@ -28512,7 +28533,7 @@
     },
     "certbot": {
       "name": "Certbot",
-      "lastFetch": "2026-12-06T15:54:09.308Z",
+      "lastFetch": "2026-12-07T20:01:20.936Z",
       "sourceUrl": "https://api.github.com/repos/certbot/certbot/releases",
       "releases": [
         {
@@ -28659,7 +28680,7 @@
     },
     "endlessh": {
       "name": "endlessh",
-      "lastFetch": "2026-12-06T15:54:09.575Z",
+      "lastFetch": "2026-12-07T20:01:21.286Z",
       "sourceUrl": "https://api.github.com/repos/skeeto/endlessh/releases",
       "releases": [
         {
@@ -28673,7 +28694,7 @@
     },
     "fail2ban": {
       "name": "Fail2ban",
-      "lastFetch": "2026-12-06T15:54:09.953Z",
+      "lastFetch": "2026-12-07T20:01:21.759Z",
       "sourceUrl": "https://api.github.com/repos/fail2ban/fail2ban/releases",
       "releases": [
         {
@@ -28820,7 +28841,7 @@
     },
     "gobuster": {
       "name": "Gobuster",
-      "lastFetch": "2026-12-06T15:54:10.373Z",
+      "lastFetch": "2026-12-07T20:01:22.214Z",
       "sourceUrl": "https://api.github.com/repos/OJ/gobuster/releases",
       "releases": [
         {
@@ -28918,7 +28939,7 @@
     },
     "hashcat": {
       "name": "Hashcat",
-      "lastFetch": "2026-12-06T15:54:10.700Z",
+      "lastFetch": "2026-12-07T20:01:22.646Z",
       "sourceUrl": "https://api.github.com/repos/hashcat/hashcat/releases",
       "releases": [
         {
@@ -29065,7 +29086,7 @@
     },
     "keepassxc": {
       "name": "KeePassXC",
-      "lastFetch": "2026-12-06T15:54:11.440Z",
+      "lastFetch": "2026-12-07T20:01:23.684Z",
       "sourceUrl": "https://api.github.com/repos/keepassxreboot/keepassxc/releases",
       "releases": [
         {
@@ -29212,7 +29233,7 @@
     },
     "masscan": {
       "name": "Masscan",
-      "lastFetch": "2026-12-06T15:54:11.728Z",
+      "lastFetch": "2026-12-07T20:01:24.019Z",
       "sourceUrl": "https://api.github.com/repos/robertdavidgraham/masscan/releases",
       "releases": [
         {
@@ -29275,7 +29296,7 @@
     },
     "onionshare": {
       "name": "OnionShare",
-      "lastFetch": "2026-12-06T15:54:12.300Z",
+      "lastFetch": "2026-12-07T20:01:24.621Z",
       "sourceUrl": "https://api.github.com/repos/onionshare/onionshare/releases",
       "releases": [
         {
@@ -29422,7 +29443,7 @@
     },
     "owasp-zap": {
       "name": "OWASP ZAP",
-      "lastFetch": "2026-12-06T15:54:12.702Z",
+      "lastFetch": "2026-12-07T20:01:25.093Z",
       "sourceUrl": "https://api.github.com/repos/zaproxy/zaproxy/releases",
       "releases": [
         {
@@ -29457,7 +29478,7 @@
     },
     "pi-hole": {
       "name": "Pi-hole",
-      "lastFetch": "2026-12-06T15:54:13.060Z",
+      "lastFetch": "2026-12-07T20:01:25.558Z",
       "sourceUrl": "https://api.github.com/repos/pi-hole/pi-hole/releases",
       "releases": [
         {
@@ -29604,7 +29625,7 @@
     },
     "privacy-badger": {
       "name": "Privacy Badger",
-      "lastFetch": "2026-12-06T15:54:13.410Z",
+      "lastFetch": "2026-12-07T20:01:26.035Z",
       "sourceUrl": "https://api.github.com/repos/EFForg/privacybadger/releases",
       "releases": [
         {
@@ -29751,7 +29772,7 @@
     },
     "sqlmap": {
       "name": "sqlmap",
-      "lastFetch": "2026-12-06T15:54:13.686Z",
+      "lastFetch": "2026-12-07T20:01:26.334Z",
       "sourceUrl": "https://api.github.com/repos/sqlmapproject/sqlmap/releases",
       "releases": [
         {
@@ -29835,7 +29856,7 @@
     },
     "suricata": {
       "name": "Suricata",
-      "lastFetch": "2026-12-06T15:54:14.102Z",
+      "lastFetch": "2026-12-07T20:01:26.943Z",
       "sourceUrl": "https://api.github.com/repos/OISF/suricata/releases",
       "releases": [
         {
@@ -29982,7 +30003,7 @@
     },
     "ublock-origin": {
       "name": "uBlock Origin",
-      "lastFetch": "2026-12-06T15:54:14.775Z",
+      "lastFetch": "2026-12-07T20:01:27.713Z",
       "sourceUrl": "https://api.github.com/repos/gorhill/uBlock/releases",
       "releases": [
         {
@@ -30129,7 +30150,7 @@
     },
     "vaultwarden": {
       "name": "Vaultwarden",
-      "lastFetch": "2026-12-06T15:54:15.246Z",
+      "lastFetch": "2026-12-07T20:01:28.236Z",
       "sourceUrl": "https://api.github.com/repos/dani-garcia/vaultwarden/releases",
       "releases": [
         {
@@ -30276,7 +30297,7 @@
     },
     "veracrypt": {
       "name": "VeraCrypt",
-      "lastFetch": "2026-12-06T15:54:16.090Z",
+      "lastFetch": "2026-12-07T20:01:29.118Z",
       "sourceUrl": "https://api.github.com/repos/veracrypt/VeraCrypt/releases",
       "releases": [
         {
@@ -30423,7 +30444,7 @@
     },
     "wazuh": {
       "name": "Wazuh",
-      "lastFetch": "2026-12-06T15:54:16.536Z",
+      "lastFetch": "2026-12-07T20:01:29.719Z",
       "sourceUrl": "https://api.github.com/repos/wazuh/wazuh/releases",
       "releases": [
         {
@@ -30570,7 +30591,7 @@
     },
     "zeek": {
       "name": "Zeek",
-      "lastFetch": "2026-12-06T15:54:17.287Z",
+      "lastFetch": "2026-12-07T20:01:30.558Z",
       "sourceUrl": "https://api.github.com/repos/zeek/zeek/releases",
       "releases": [
         {
@@ -30717,7 +30738,7 @@
     },
     "bleachbit": {
       "name": "BleachBit",
-      "lastFetch": "2026-12-06T15:54:17.744Z",
+      "lastFetch": "2026-12-07T20:01:31.086Z",
       "sourceUrl": "https://api.github.com/repos/bleachbit/bleachbit/releases",
       "releases": [
         {
@@ -30850,7 +30871,7 @@
     },
     "borgbackup": {
       "name": "BorgBackup",
-      "lastFetch": "2026-12-06T15:54:18.598Z",
+      "lastFetch": "2026-12-07T20:01:32.210Z",
       "sourceUrl": "https://api.github.com/repos/borgbackup/borg/releases",
       "releases": [
         {
@@ -30997,7 +31018,7 @@
     },
     "btop": {
       "name": "btop",
-      "lastFetch": "2026-12-06T15:54:19.177Z",
+      "lastFetch": "2026-12-07T20:01:32.901Z",
       "sourceUrl": "https://api.github.com/repos/aristocratos/btop/releases",
       "releases": [
         {
@@ -31144,7 +31165,7 @@
     },
     "duf": {
       "name": "duf",
-      "lastFetch": "2026-12-06T15:54:19.616Z",
+      "lastFetch": "2026-12-07T20:01:33.369Z",
       "sourceUrl": "https://api.github.com/repos/muesli/duf/releases",
       "releases": [
         {
@@ -31249,7 +31270,7 @@
     },
     "dust": {
       "name": "dust",
-      "lastFetch": "2026-12-06T15:54:20.295Z",
+      "lastFetch": "2026-12-07T20:01:34.126Z",
       "sourceUrl": "https://api.github.com/repos/bootandy/dust/releases",
       "releases": [
         {
@@ -31396,7 +31417,7 @@
     },
     "fastfetch": {
       "name": "fastfetch",
-      "lastFetch": "2026-12-06T15:54:23.062Z",
+      "lastFetch": "2026-12-07T20:01:37.214Z",
       "sourceUrl": "https://api.github.com/repos/fastfetch-cli/fastfetch/releases",
       "releases": [
         {
@@ -31543,7 +31564,7 @@
     },
     "glances": {
       "name": "Glances",
-      "lastFetch": "2026-12-06T15:54:23.413Z",
+      "lastFetch": "2026-12-07T20:01:37.629Z",
       "sourceUrl": "https://api.github.com/repos/nicolargo/glances/releases",
       "releases": [
         {
@@ -31690,7 +31711,7 @@
     },
     "headscale": {
       "name": "Headscale",
-      "lastFetch": "2026-12-06T15:54:24.449Z",
+      "lastFetch": "2026-12-07T20:01:38.685Z",
       "sourceUrl": "https://api.github.com/repos/juanfont/headscale/releases",
       "releases": [
         {
@@ -31837,7 +31858,7 @@
     },
     "htop": {
       "name": "htop",
-      "lastFetch": "2026-12-06T15:54:24.832Z",
+      "lastFetch": "2026-12-07T20:01:39.078Z",
       "sourceUrl": "https://api.github.com/repos/htop-dev/htop/releases",
       "releases": [
         {
@@ -31984,7 +32005,7 @@
     },
     "kopia": {
       "name": "Kopia",
-      "lastFetch": "2026-12-06T15:54:26.299Z",
+      "lastFetch": "2026-12-07T20:01:40.729Z",
       "sourceUrl": "https://api.github.com/repos/kopia/kopia/releases",
       "releases": [
         {
@@ -32131,7 +32152,7 @@
     },
     "lsd": {
       "name": "lsd",
-      "lastFetch": "2026-12-06T15:54:26.870Z",
+      "lastFetch": "2026-12-07T20:01:41.431Z",
       "sourceUrl": "https://api.github.com/repos/lsd-rs/lsd/releases",
       "releases": [
         {
@@ -32278,7 +32299,7 @@
     },
     "nnn": {
       "name": "nnn",
-      "lastFetch": "2026-12-06T15:54:27.305Z",
+      "lastFetch": "2026-12-07T20:01:42.117Z",
       "sourceUrl": "https://api.github.com/repos/jarun/nnn/releases",
       "releases": [
         {
@@ -32425,7 +32446,7 @@
     },
     "portainer": {
       "name": "Portainer",
-      "lastFetch": "2026-12-06T15:54:28.270Z",
+      "lastFetch": "2026-12-07T20:01:43.509Z",
       "sourceUrl": "https://api.github.com/repos/portainer/portainer/releases",
       "releases": [
         {
@@ -32572,7 +32593,7 @@
     },
     "rclone": {
       "name": "rclone",
-      "lastFetch": "2026-12-06T15:54:30.143Z",
+      "lastFetch": "2026-12-07T20:01:45.500Z",
       "sourceUrl": "https://api.github.com/repos/rclone/rclone/releases",
       "releases": [
         {
@@ -32719,7 +32740,7 @@
     },
     "restic": {
       "name": "restic",
-      "lastFetch": "2026-12-06T15:54:30.994Z",
+      "lastFetch": "2026-12-07T20:01:46.409Z",
       "sourceUrl": "https://api.github.com/repos/restic/restic/releases",
       "releases": [
         {
@@ -32866,7 +32887,7 @@
     },
     "rmlint": {
       "name": "rmlint",
-      "lastFetch": "2026-12-06T15:54:31.286Z",
+      "lastFetch": "2026-12-07T20:01:46.831Z",
       "sourceUrl": "https://api.github.com/repos/sahib/rmlint/releases",
       "releases": [
         {
@@ -33013,7 +33034,7 @@
     },
     "syncthing": {
       "name": "Syncthing",
-      "lastFetch": "2026-12-06T15:54:32.919Z",
+      "lastFetch": "2026-12-07T20:01:48.248Z",
       "sourceUrl": "https://api.github.com/repos/syncthing/syncthing/releases",
       "releases": [
         {
@@ -33160,7 +33181,7 @@
     },
     "timeshift": {
       "name": "Timeshift",
-      "lastFetch": "2026-12-06T15:54:33.207Z",
+      "lastFetch": "2026-12-07T20:01:48.566Z",
       "sourceUrl": "https://api.github.com/repos/linuxmint/timeshift/releases",
       "releases": [
         {
@@ -33209,7 +33230,7 @@
     },
     "tlp": {
       "name": "TLP",
-      "lastFetch": "2026-12-06T15:54:33.475Z",
+      "lastFetch": "2026-12-07T20:01:49.020Z",
       "sourceUrl": "https://api.github.com/repos/linrunner/TLP/releases",
       "releases": [
         {
@@ -33356,7 +33377,7 @@
     },
     "yazi": {
       "name": "yazi",
-      "lastFetch": "2026-12-06T15:54:33.982Z",
+      "lastFetch": "2026-12-07T20:01:49.743Z",
       "sourceUrl": "https://api.github.com/repos/sxyazi/yazi/releases",
       "releases": [
         {
@@ -33503,7 +33524,7 @@
     },
     "anime4k": {
       "name": "Anime4K",
-      "lastFetch": "2026-12-06T15:54:34.281Z",
+      "lastFetch": "2026-12-07T20:01:50.081Z",
       "sourceUrl": "https://api.github.com/repos/bloc97/Anime4K/releases",
       "releases": [
         {
@@ -33552,7 +33573,7 @@
     },
     "celluloid": {
       "name": "Celluloid",
-      "lastFetch": "2026-12-06T15:54:34.622Z",
+      "lastFetch": "2026-12-07T20:01:50.477Z",
       "sourceUrl": "https://api.github.com/repos/celluloid-player/celluloid/releases",
       "releases": [
         {
@@ -33699,7 +33720,7 @@
     },
     "clapper": {
       "name": "Clapper",
-      "lastFetch": "2026-12-06T15:54:34.898Z",
+      "lastFetch": "2026-12-07T20:01:50.802Z",
       "sourceUrl": "https://api.github.com/repos/Rafostar/clapper/releases",
       "releases": [
         {
@@ -33797,7 +33818,7 @@
     },
     "flowblade": {
       "name": "Flowblade",
-      "lastFetch": "2026-12-06T15:54:35.198Z",
+      "lastFetch": "2026-12-07T20:01:51.186Z",
       "sourceUrl": "https://api.github.com/repos/jliljebl/flowblade/releases",
       "releases": [
         {
@@ -33944,7 +33965,7 @@
     },
     "handbrake": {
       "name": "HandBrake",
-      "lastFetch": "2026-12-06T15:54:35.857Z",
+      "lastFetch": "2026-12-07T20:01:52.079Z",
       "sourceUrl": "https://api.github.com/repos/HandBrake/HandBrake/releases",
       "releases": [
         {
@@ -34097,7 +34118,7 @@
     },
     "losslesscut": {
       "name": "LosslessCut",
-      "lastFetch": "2026-12-06T15:54:37.324Z",
+      "lastFetch": "2026-12-07T20:01:53.655Z",
       "sourceUrl": "https://api.github.com/repos/mifi/lossless-cut/releases",
       "releases": [
         {
@@ -34244,7 +34265,7 @@
     },
     "mpv": {
       "name": "mpv",
-      "lastFetch": "2026-12-06T15:54:37.942Z",
+      "lastFetch": "2026-12-07T20:01:54.289Z",
       "sourceUrl": "https://api.github.com/repos/mpv-player/mpv/releases",
       "releases": [
         {
@@ -34391,7 +34412,7 @@
     },
     "natron": {
       "name": "Natron",
-      "lastFetch": "2026-12-06T15:54:38.384Z",
+      "lastFetch": "2026-12-07T20:01:54.980Z",
       "sourceUrl": "https://api.github.com/repos/NatronGitHub/Natron/releases",
       "releases": [
         {
@@ -34538,7 +34559,7 @@
     },
     "obs-studio": {
       "name": "OBS Studio",
-      "lastFetch": "2026-12-06T15:54:39.600Z",
+      "lastFetch": "2026-12-07T20:01:56.354Z",
       "sourceUrl": "https://api.github.com/repos/obsproject/obs-studio/releases",
       "releases": [
         {
@@ -34691,7 +34712,7 @@
     },
     "openshot": {
       "name": "OpenShot",
-      "lastFetch": "2026-12-06T15:54:40.736Z",
+      "lastFetch": "2026-12-07T20:01:57.830Z",
       "sourceUrl": "https://api.github.com/repos/OpenShot/openshot-qt/releases",
       "releases": [
         {
@@ -34838,7 +34859,7 @@
     },
     "peek": {
       "name": "Peek",
-      "lastFetch": "2026-12-06T15:54:41.013Z",
+      "lastFetch": "2026-12-07T20:01:58.214Z",
       "sourceUrl": "https://api.github.com/repos/phw/peek/releases",
       "releases": [
         {
@@ -34985,7 +35006,7 @@
     },
     "screentogif": {
       "name": "ScreenToGif",
-      "lastFetch": "2026-12-06T15:54:41.675Z",
+      "lastFetch": "2026-12-07T20:01:58.926Z",
       "sourceUrl": "https://api.github.com/repos/NickeManarin/ScreenToGif/releases",
       "releases": [
         {
@@ -35132,7 +35153,7 @@
     },
     "sharex": {
       "name": "ShareX",
-      "lastFetch": "2026-12-06T15:54:42.161Z",
+      "lastFetch": "2026-12-07T20:01:59.612Z",
       "sourceUrl": "https://api.github.com/repos/ShareX/ShareX/releases",
       "releases": [
         {
@@ -35279,7 +35300,7 @@
     },
     "shotcut": {
       "name": "Shotcut",
-      "lastFetch": "2026-12-06T15:54:43.079Z",
+      "lastFetch": "2026-12-07T20:02:00.709Z",
       "sourceUrl": "https://api.github.com/repos/mltframework/shotcut/releases",
       "releases": [
         {
@@ -35426,7 +35447,7 @@
     },
     "smplayer": {
       "name": "SMPlayer",
-      "lastFetch": "2026-12-06T15:54:43.693Z",
+      "lastFetch": "2026-12-07T20:02:01.630Z",
       "sourceUrl": "https://api.github.com/repos/smplayer-dev/smplayer/releases",
       "releases": [
         {
@@ -35496,7 +35517,7 @@
     },
     "vapoursynth": {
       "name": "VapourSynth",
-      "lastFetch": "2026-12-06T15:54:44.263Z",
+      "lastFetch": "2026-12-07T20:02:02.452Z",
       "sourceUrl": "https://api.github.com/repos/vapoursynth/vapoursynth/releases",
       "releases": [
         {
@@ -35649,7 +35670,7 @@
     },
     "vokoscreenng": {
       "name": "VokoscreenNG",
-      "lastFetch": "2026-12-06T15:54:45.670Z",
+      "lastFetch": "2026-12-07T20:02:03.537Z",
       "sourceUrl": "https://api.github.com/repos/vkohaupt/vokoscreenNG/releases",
       "releases": [
         {
