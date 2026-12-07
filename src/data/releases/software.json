@@ -4141,6 +4141,25 @@
       }
     },
     {
+      "id": "orkas",
+      "name": "Orkas",
+      "slug": "orkas",
+      "description": "Local-first desktop workspace for coordinating AI agents across research, writing and document production.",
+      "category": "Office & Productivity",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "license": "MIT",
+      "website": "https://orkas.ai/?source=gh_getfoss",
+      "sourceUrl": "https://github.com/Orkas-AI/Orkas",
+      "releaseSource": {
+        "type": "github",
+        "owner": "Orkas-AI",
+        "repository": "Orkas"
+      }
+    },
+    {
       "id": "pandoc",
       "name": "pandoc",
       "slug": "pandoc",
